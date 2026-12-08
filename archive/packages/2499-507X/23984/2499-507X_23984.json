@@ -1,0 +1,981 @@
+{
+  "source_url": "https://journals.francoangeli.it/index.php/exioa/article/view/23984",
+  "scraped_at_utc": "2026-12-07T18:26:23Z",
+  "fetched_at_utc": "2026-12-07T18:26:23Z",
+  "source_mode": "live_url",
+  "source_html_sha256": "43a677454c3b12a58f1c8505f33d8f117616c8396dd0bff4f62a66640cb10fb4",
+  "extractor_version": "0.7.9",
+  "strategy": {
+    "mode": "metadata-first, deterministic, OpenAIRE-aligned export plus richer internal JSON",
+    "priority": [
+      "citation_* meta",
+      "DC.* meta",
+      "visible DOM fallback",
+      "explicit null/[]"
+    ],
+    "title_policy": "Single export title only. Multilingual or alternative titles are preserved in internal.title_variants.",
+    "language_policy": "dc:language is treated as the resource language. Multilingual metadata literal languages are tracked separately in internal.metadata_languages.",
+    "dates_policy": "Export dates are limited to Accepted, Available, Issued. Available falls back to Issued when absent. Submitted, Created and Modified stay in internal.internal_dates.",
+    "alternate_identifier_policy": "Internal article IDs are not exported as OpenAIRE alternateIdentifiers; they are preserved only in internal.article_ID/object_ID.",
+    "description_policy": "Preserve multilingual DC.Description entries when present.",
+    "files_policy": "citation_pdf_url is preferred for oaire:file/fulltext extraction; viewer URLs are deterministically converted to download URLs for internal PDF assets and local PDF saving.",
+    "references_policy": "All citation_reference values are preserved as supplemental data; no promotion to OpenAIRE relatedIdentifier.",
+    "warning_diagnostics_policy": "If enabled, warnings can trigger an advisory OpenAI call with automatic second attempt and user-controlled further retry loop; AI output is supplemental and never mutates extracted metadata automatically."
+  },
+  "article": {
+    "title": {
+      "datacite:title": "The ALMA-DEH Project at the University of Florence: Towards a Sustainable Model for Digital Education",
+      "titleType": null,
+      "source": "EILT_Master_migrazione_SEMPLIFICATO.xlsx"
+    },
+    "creators": [
+      {
+        "sequence": 1,
+        "creatorName": "Maria Ranieri",
+        "nameType": "Personal",
+        "givenName": "Maria",
+        "familyName": "Ranieri",
+        "nameIdentifiers": [],
+        "affiliations": [
+          "University of Florence"
+        ],
+        "source": "meta:citation_author(+citation_author_institution/+citation_author_orcid)"
+      }
+    ],
+    "contributors": [],
+    "fundingReferences": [],
+    "alternateIdentifiers": [
+      {
+        "value": "https://journals.francoangeli.it/index.php/exioa/article/view/23984",
+        "alternateIdentifierType": "URL",
+        "source": "meta:citation_abstract_html_url"
+      }
+    ],
+    "relatedIdentifiers": [],
+    "dates": [
+      {
+        "value": "2026-11-04",
+        "dateType": "Available",
+        "source": "EILT_Master_migrazione_SEMPLIFICATO.xlsx"
+      },
+      {
+        "value": "2026-11-04",
+        "dateType": "Issued",
+        "source": "EILT_Master_migrazione_SEMPLIFICATO.xlsx"
+      },
+      {
+        "value": "2026-08-28",
+        "dateType": "Accepted",
+        "source": "EILT_Master_migrazione_SEMPLIFICATO.xlsx"
+      }
+    ],
+    "datesByType": {
+      "Available": "2026-11-04",
+      "Issued": "2026-11-04",
+      "Accepted": "2026-08-28"
+    },
+    "language": {
+      "value": "en",
+      "source": "EILT_Master_migrazione_SEMPLIFICATO.xlsx"
+    },
+    "publisher": {
+      "value": "FrancoAngeli.it",
+      "source": "dom:#customblock-publisher"
+    },
+    "resourceType": {
+      "value": "journal article",
+      "resourceTypeGeneral": "literature",
+      "uri": "http://purl.org/coar/resource_type/c_6501",
+      "source": "meta:DC.Type",
+      "local_article_type": "Saggi e ricerche"
+    },
+    "descriptions": [
+      {
+        "value": "L’Università di Firenze ha sviluppato, attraverso il progetto ALMA-DEH, un modello istituzionale sostenibile per l’educazione digitale, superando iniziative di digitalizzazione frammentarie per adottare un quadro strutturato per la progettazione e l’erogazione della didattica online. Basato su un modello organizzativo collaborativo, il progetto integra progettazione didattica, produzione multimediale, sviluppo professionale del personale e flussi di lavoro supportati dall’intelligenza artificiale per realizzare corsi online e MOOC scalabili. Processi produttivi standardizzati, un’architettura modulare dei corsi e iniziative partecipative hanno rafforzato l’innovazione didattica e la capacità istituzionale. L’esperienza dimostra come una governance coordinata, competenze professionali e un’integrazione mirata dell’IA possano sostenere la trasformazione di lungo periodo dell’istruzione superiore oltre la durata del finanziamento del progetto.",
+        "lang": "it",
+        "source": "EILT_Master_migrazione_SEMPLIFICATO.xlsx"
+      },
+      {
+        "value": "The University of Florence has developed a sustainable institutional model for digital education through the ALMA-DEH project, moving beyond isolated digitalisation initiatives towards a structured framework for online teaching and learning. Based on a collaborative organisational model, the project integrates instructional design, multimedia production, staff development, and AI-supported workflows to create scalable online courses and MOOCs. Standardised production processes, modular course architecture, and participatory initiatives have strengthened both educational innovation and institutional capacity. The experience demonstrates how coordinated governance, professional expertise, and selective AI integration can support the long-term transformation of higher education beyond project funding.",
+        "lang": "en",
+        "source": "EILT_Master_migrazione_SEMPLIFICATO.xlsx"
+      }
+    ],
+    "format": {
+      "value": "application/pdf",
+      "source": "meta:DC.Format"
+    },
+    "resourceIdentifier": {
+      "value": "10.3280/exioa1-2026oa23984",
+      "identifierType": "DOI",
+      "source": "EILT_Master_migrazione_SEMPLIFICATO.xlsx"
+    },
+    "accessRights": {
+      "value": "open access",
+      "rightsURI": "http://purl.org/coar/access_right/c_abf2",
+      "source": "dom:copyrightModal"
+    },
+    "source": {
+      "journal_title": "Excellence and Innovation in Learning and Teaching",
+      "journal_title_raw": "Excellence and Innovation in Learning and Teaching - Open Access",
+      "journal_title_source": "meta:citation_journal_title",
+      "journal_abbrev": "EXIOA",
+      "issn": "2499-507X",
+      "uri": "https://journals.francoangeli.it/index.php/exioa",
+      "volume": "11",
+      "issue": "S1",
+      "source_string": "Excellence and Innovation in Learning and Teaching - Open Access",
+      "source_string_source": "meta:citation_journal_title",
+      "issue_year": "2026",
+      "issue_title": "Rethinking the University in the Age of Artificial Intelligence",
+      "issue_designation": "S1",
+      "is_special_issue": true
+    },
+    "subjects": [
+      {
+        "value": "Educazione digitale",
+        "lang": "it",
+        "source": "EILT_Master_migrazione_SEMPLIFICATO.xlsx"
+      },
+      {
+        "value": "MOOC",
+        "lang": "it",
+        "source": "EILT_Master_migrazione_SEMPLIFICATO.xlsx"
+      },
+      {
+        "value": "Formazione del personale docente",
+        "lang": "it",
+        "source": "EILT_Master_migrazione_SEMPLIFICATO.xlsx"
+      },
+      {
+        "value": "Intelligenza artificiale",
+        "lang": "it",
+        "source": "EILT_Master_migrazione_SEMPLIFICATO.xlsx"
+      },
+      {
+        "value": "Istruzione superiore",
+        "lang": "it",
+        "source": "EILT_Master_migrazione_SEMPLIFICATO.xlsx"
+      },
+      {
+        "value": "MOOCs",
+        "lang": "en",
+        "source": "EILT_Master_migrazione_SEMPLIFICATO.xlsx"
+      },
+      {
+        "value": "Digital education",
+        "lang": "en",
+        "source": "EILT_Master_migrazione_SEMPLIFICATO.xlsx"
+      },
+      {
+        "value": "Faculty Development",
+        "lang": "en",
+        "source": "EILT_Master_migrazione_SEMPLIFICATO.xlsx"
+      },
+      {
+        "value": "Artificial intelligence",
+        "lang": "en",
+        "source": "EILT_Master_migrazione_SEMPLIFICATO.xlsx"
+      },
+      {
+        "value": "Higher education",
+        "lang": "en",
+        "source": "EILT_Master_migrazione_SEMPLIFICATO.xlsx"
+      }
+    ],
+    "licenseCondition": {
+      "value": "Creative Commons Attribution - Non-Commercial - No Derivatives 4.0 License (CC BY-NC-ND 4.0)",
+      "uri": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+      "source": "EILT_Master_migrazione_SEMPLIFICATO.xlsx"
+    },
+    "copyright": {
+      "holder": "FrancoAngeli",
+      "holder_source": "EILT_Master_migrazione_SEMPLIFICATO.xlsx",
+      "year": 2026,
+      "year_source": "EILT_Master_migrazione_SEMPLIFICATO.xlsx"
+    },
+    "coverage": null,
+    "size": null,
+    "geoLocation": [],
+    "resourceVersion": null,
+    "files": [
+      {
+        "url": "https://journals.francoangeli.it/index.php/exioa/article/download/23984/4618",
+        "mimeType": "application/pdf",
+        "accessRightsURI": "http://purl.org/coar/access_right/c_abf2",
+        "objectType": "fulltext",
+        "source": "EILT_Master_migrazione_SEMPLIFICATO.xlsx"
+      }
+    ],
+    "citation": {
+      "citationTitle": "Excellence and Innovation in Learning and Teaching",
+      "citationVolume": "11",
+      "citationIssue": "S1",
+      "citationStartPage": "41",
+      "citationEndPage": "44",
+      "citationEdition": null,
+      "citationConferencePlace": null,
+      "citationConferenceDate": null,
+      "citationString": "Ranieri, M. (2026). The ALMA-DEH Project at the University of Florence: Towards a Sustainable Model for Digital Education. Excellence and Innovation in Learning and Teaching - Open Access , (1). https://doi.org/10.3280/exioa1-2026oa23984",
+      "articleTitleEcho": "The ALMA-DEH Project at the University of Florence: Towards a Sustainable Model for Digital Education"
+    },
+    "audience": null,
+    "references": {
+      "items": [
+        "Gruppo di lavoro per l’Innovazione digitale della didattica, Università degli Studi di Firenze (a cura di) (2026). Dialoghi sull’intelligenza artificiale e buone pratiche per l’educazione. Signa (FI): Masso delle Fate Edizioni. -- https://www.unifi.it/sites/default/files/2026-06/booklet_dialoghi_su_IA.pdf.",
+        "Biagini G., Pezzati F., Spinu M., & Ranieri M. (2025a). Critical co-creation with Artificial Intelligence for educational content development: A Human-in-the-Loop approach to MOOC production. Paper presented at the 7th International Conference on Higher Education Learning Methodologies and Technologies Online, Naples, Italy, 23-25 September 2025.",
+        "Biagini G., Pezzati F., Spinu M., & Ranieri M. (2025b). IPAZIA as a Humans in the Loop AIED Lab: Evidence from a three webinar series on teaching, advising, and faculty development. Paper presented at the GEO-CRUI Conference, Intelligenza Artificiale all’università: Didattica, Orientamento e Formazione docenti, Rende (CS), Italy, 9-10 October 2025.",
+        "Luzzi D., Pezzati F., Spinu M., Renzini G., Battista C., Saghafi D., Shtylla J., & Gallo F. (2025). Moodle 4.5 per l’innovazione didattica: il modello Ipazia dell’Università di Firenze per MOOC e lifelong learning. Paper presented at MoodleMoot Italia 2025, Ferrara, Italy, 17-19 December 2025.",
+        "Pezzati F., Roffi A., Shtylla J., Gallo F., Spinu M. B., & Ranieri M. (2025). Empowering faculty for digital transformation: Early insights from the University of Florence’s ALMA webinars and miniMOOCs. In Proceedings of ICERI2025 Conference 10th-12th November 2025, Seville, Spain (pp. 4463-4468). IATED. Doi: 10.21125/iceri.2025.1294."
+      ],
+      "count": 5,
+      "source": "meta:citation_reference"
+    }
+  },
+  "internal": {
+    "object_ID": "2499-507X_23984",
+    "article_ID": "23984",
+    "slug": "23984",
+    "journal_key": "2499-507X",
+    "raw_identifiers": {
+      "DC.Identifier": "23984",
+      "url_slug": "23984"
+    },
+    "resource_language": "en",
+    "title_variants": [
+      {
+        "value": "The ALMA-DEH Project at the University of Florence: Towards a Sustainable Model for Digital Education",
+        "lang": "en",
+        "role": "main",
+        "source": "EILT_Master_migrazione_SEMPLIFICATO.xlsx"
+      }
+    ],
+    "metadata_languages": {
+      "resource_language": "en",
+      "title_literal_languages": [
+        "en"
+      ],
+      "description_literal_languages": [
+        "en",
+        "it"
+      ],
+      "subject_literal_languages_raw": [
+        "en",
+        "it"
+      ],
+      "all_literal_languages": [
+        "en",
+        "it"
+      ]
+    },
+    "internal_dates": {
+      "submitted": "2026-07-03",
+      "accepted": "2026-08-28",
+      "created": "2026-11-04",
+      "modified": "2026-11-04",
+      "issued": "2026-11-04",
+      "available": "2026-11-04",
+      "submitted_page": "2026-10-12",
+      "submitted_pdf": null,
+      "accepted_page": null,
+      "accepted_pdf": null
+    },
+    "resolved_metadata": {
+      "title": {
+        "field": "title",
+        "page_value": "The ALMA-DEH Project at the University of Florence: Towards a Sustainable Model for Digital Education",
+        "pdf_value": null,
+        "chosen_value": "The ALMA-DEH Project at the University of Florence: Towards a Sustainable Model for Digital Education",
+        "chosen_source": "page",
+        "discrepancy": true,
+        "ai_reason": "PDF non offre un valore utilizzabile.",
+        "confidence": 0.95,
+        "controversial": false
+      },
+      "submitted": {
+        "field": "submitted_date",
+        "page_value": "2026-10-12",
+        "pdf_value": null,
+        "chosen_value": "2026-10-12",
+        "chosen_source": "page",
+        "discrepancy": true,
+        "ai_reason": "PDF non offre un valore utilizzabile.",
+        "confidence": 0.95,
+        "controversial": false
+      },
+      "accepted": {
+        "field": "accepted_date",
+        "page_value": null,
+        "pdf_value": null,
+        "chosen_value": null,
+        "chosen_source": "none",
+        "discrepancy": false,
+        "ai_reason": "Valore assente in entrambe le fonti.",
+        "confidence": 1.0,
+        "controversial": false
+      },
+      "copyright_holder": {
+        "field": "copyright_holder",
+        "page_value": "Excellence and Innovation in Learning and Teaching - Open Access",
+        "pdf_value": "FrancoAngeli",
+        "chosen_value": "FrancoAngeli",
+        "chosen_source": "pdf",
+        "discrepancy": true,
+        "ai_reason": "Il copyright dichiarato in prima pagina PDF è normalmente più affidabile della landing page; valori tipo autori sono sospetti.",
+        "confidence": 0.97,
+        "controversial": false
+      },
+      "copyright_year": {
+        "field": "copyright_year",
+        "page_value": "2026",
+        "pdf_value": null,
+        "chosen_value": "2026",
+        "chosen_source": "page",
+        "discrepancy": true,
+        "ai_reason": "PDF non offre un valore utilizzabile.",
+        "confidence": 0.95,
+        "controversial": false
+      },
+      "license_url": {
+        "field": "license_url",
+        "page_value": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+        "pdf_value": "http://creativecommons.org",
+        "chosen_value": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+        "chosen_source": "page",
+        "discrepancy": true,
+        "ai_reason": "L'URL di licenza della landing page è in genere più pulito; il PDF aiuta solo se la pagina è vuota.",
+        "confidence": 0.9,
+        "controversial": false
+      }
+    },
+    "pdf_assets": {
+      "viewer_url": "https://journals.francoangeli.it/index.php/exioa/article/view/23984/4618",
+      "effective_download_url": "https://journals.francoangeli.it/index.php/exioa/article/download/23984/4618",
+      "local_relative_path": "2499-507X_23984.pdf",
+      "saved": true,
+      "sha256": "63621624c8f14d16ae6cc73c42dd19f03246d5641d16b672ff74561adb5ef343",
+      "mimeType": "application/pdf",
+      "http_status": 200,
+      "size_bytes": 803920,
+      "source": "meta:citation_pdf_url",
+      "error": null
+    },
+    "ben_editorial_issue": {
+      "year": "2026",
+      "volume": "11",
+      "issue": "S1",
+      "ojs_issue_id": "1759",
+      "is_special_issue": true,
+      "issue_designation": "S1",
+      "issue_id": "2026-special-issue",
+      "issue_label": "Vol. 11, S1 (2026) — Special Issue",
+      "issue_title": "Rethinking the University in the Age of Artificial Intelligence",
+      "issue_url": "https://journals.francoangeli.it/index.php/exioa/issue/view/1759"
+    },
+    "ben_migration_v3": {
+      "master": "EILT_Master_migrazione_SEMPLIFICATO.xlsx",
+      "master_sha256": "26a1eed130be7be16621597eab028fe615871809f14fa339ff2bb84c3e1fc5e5",
+      "source_json_sha256": "35b80dc3b26658ee0cded7fbd219997b9a3d789c1334c32b825e349e944e5720",
+      "generated_at_utc": "2026-12-08T12:53:55Z",
+      "original_title": "The ALMA-DEH Project at the University of Florence: Towards a Sustainable Model for Digital Education",
+      "original_citation": "Ranieri, M. (2026). The ALMA-DEH Project at the University of Florence: Towards a Sustainable Model for Digital Education. Excellence and Innovation in Learning and Teaching - Open Access , (1). https://doi.org/10.3280/exioa1-2026oa23984",
+      "title_language": "en",
+      "notes": "2026: metadati dal JSON originale; date e pagine verificate nei PDF (pagine fisiche 1–2 e sequenza marginale). Volume 11 inferito dalla serie annuale; fascicolo da censimento. Vedere Conflitti e registro EILT_2026_verificato.json.",
+      "bilingual_provenance": "{\"Titolo EN\":\"JSON originale: article/title/descriptions/subjects\",\"Abstract EN\":\"JSON originale: article/title/descriptions/subjects\",\"Keywords EN\":\"JSON originale: article/title/descriptions/subjects\",\"Abstract IT\":\"PDF originale p.1: Riassunto / Parole chiave\",\"Keywords IT\":\"PDF originale p.1: Riassunto / Parole chiave\"}",
+      "source_validation": {
+        "openaire_profile": {
+          "schema_loaded": true,
+          "schema_profile_name": "OpenAIRE Guidelines for Literature Repository Managers v4.0.0",
+          "missing_mandatory": [],
+          "compatibility_notes": [],
+          "notes": [
+            "Validation is limited to high-confidence mandatory field presence checks and export-profile compatibility checks.",
+            "The JSON may retain richer internal data outside the direct OpenAIRE export slice."
+          ]
+        },
+        "internal_output_schema": {
+          "schema_loaded": true,
+          "validator_available": true,
+          "valid": true,
+          "errors": [],
+          "schema_title": "SEA OJS/OpenAIRE extractor output profile v2.0",
+          "notes": []
+        }
+      },
+      "policy": "Reviewed Excel fields override extracted fields, including empty optional fields. Raw extraction evidence and earlier resolution logs are historical, not current validation."
+    }
+  },
+  "validation": {
+    "openaire_profile": {
+      "schema_loaded": false,
+      "notes": [
+        "Historical source validation retained in internal.ben_migration_v3; no fresh OpenAIRE validation claimed."
+      ]
+    },
+    "internal_output_schema": {
+      "schema_loaded": true,
+      "validator_available": true,
+      "valid": true,
+      "errors": [],
+      "schema_title": "SEA OJS/OpenAIRE extractor output profile v2.0",
+      "notes": [
+        "Validated during BEN migration against bundled schema v2."
+      ]
+    }
+  },
+  "unmapped": {
+    "raw_meta_snapshot": {
+      "citation_journal_title": [
+        "Excellence and Innovation in Learning and Teaching - Open Access"
+      ],
+      "citation_journal_abbrev": [
+        "EXIOA"
+      ],
+      "citation_issn": [
+        "2499-507X"
+      ],
+      "citation_author": [
+        "Maria Ranieri"
+      ],
+      "citation_author_institution": [
+        "University of Florence"
+      ],
+      "citation_author_orcid": [],
+      "citation_title": [
+        "The ALMA-DEH Project at the University of Florence: Towards a Sustainable Model for Digital Education"
+      ],
+      "citation_language": [
+        "en"
+      ],
+      "citation_date": [
+        "2026/11/04"
+      ],
+      "citation_volume": [],
+      "citation_issue": [
+        "1"
+      ],
+      "citation_doi": [
+        "10.3280/exioa1-2026oa23984"
+      ],
+      "citation_abstract_html_url": [
+        "https://journals.francoangeli.it/index.php/exioa/article/view/23984"
+      ],
+      "citation_keywords": [
+        "Digital education",
+        "MOOCs",
+        "Faculty development",
+        "Artificial Intelligence",
+        "Higher education"
+      ],
+      "citation_pdf_url": [
+        "https://journals.francoangeli.it/index.php/exioa/article/download/23984/4618"
+      ],
+      "citation_reference_count": 5,
+      "DC.Date.created": [
+        "2026-11-04"
+      ],
+      "DC.Date.dateSubmitted": [
+        "2026-10-12"
+      ],
+      "DC.Date.issued": [
+        "2026-11-04"
+      ],
+      "DC.Date.modified": [
+        "2026-11-04"
+      ],
+      "DC.Description_count": 2,
+      "DC.Format": [
+        "application/pdf"
+      ],
+      "DC.Identifier": [
+        "23984"
+      ],
+      "DC.Identifier.DOI": [
+        "10.3280/exioa1-2026oa23984"
+      ],
+      "DC.Identifier.URI": [
+        "https://journals.francoangeli.it/index.php/exioa/article/view/23984"
+      ],
+      "DC.Language": [
+        "en"
+      ],
+      "DC.Rights": [
+        "Copyright (c) 2026 Excellence and Innovation in Learning and Teaching - Open Access",
+        ""
+      ],
+      "DC.Source": [
+        "Excellence and Innovation in Learning and Teaching - Open Access"
+      ],
+      "DC.Source.ISSN": [
+        "2499-507X"
+      ],
+      "DC.Source.Volume": [],
+      "DC.Source.Issue": [
+        "1"
+      ],
+      "DC.Subject_count": 5,
+      "DC.Title": [
+        "The ALMA-DEH Project at the University of Florence: Towards a Sustainable Model for Digital Education"
+      ],
+      "DC.Title.Alternative": [
+        "The ALMA-DEH Project at the University of Florence: Towards a Sustainable Model for Digital Education"
+      ],
+      "DC.Type": [
+        "Text.Serial.Journal"
+      ],
+      "DC.Type.articleType": [
+        "Rethinking the University in the Age of Artificial Intelligence a cura di Marina De Rossi, Ettore Bolisani, Carlo Mariconda"
+      ]
+    },
+    "creator_raw": {
+      "citation_author": [
+        "Maria Ranieri"
+      ],
+      "citation_author_institution": [
+        "University of Florence"
+      ],
+      "citation_author_orcid": [],
+      "DC.Creator.PersonalName": [
+        "Maria Ranieri"
+      ]
+    },
+    "description_raw": {
+      "DC.Description": [
+        {
+          "content": "The University of Florence has developed a sustainable institutional model for digital education through the ALMA-DEH project, moving beyond isolated digitalisation initiatives towards a structured framework for online teaching and learning. Based on a collaborative organisational model, the project integrates instructional design, multimedia production, staff development, and AI-supported workflows to create scalable online courses and MOOCs. Standardised production processes, modular course architecture, and participatory initiatives have strengthened both educational innovation and institutional capacity. The experience demonstrates how coordinated governance, professional expertise, and selective AI integration can support the long-term transformation of higher education beyond project funding.",
+          "attrs": {
+            "name": "DC.Description",
+            "xml:lang": "en",
+            "content": "The University of Florence has developed a sustainable institutional model for digital education through the ALMA-DEH project, moving beyond isolated digitalisation initiatives towards a structured framework for online teaching and learning. Based on a collaborative organisational model, the project integrates instructional design, multimedia production, staff development, and AI-supported workflows to create scalable online courses and MOOCs. Standardised production processes, modular course architecture, and participatory initiatives have strengthened both educational innovation and institutional capacity. The experience demonstrates how coordinated governance, professional expertise, and selective AI integration can support the long-term transformation of higher education beyond project funding."
+          }
+        },
+        {
+          "content": "The University of Florence has developed a sustainable institutional model for digital education through the ALMA-DEH project, moving beyond isolated digitalisation initiatives towards a structured framework for online teaching and learning. Based on a collaborative organisational model, the project integrates instructional design, multimedia production, staff development, and AI-supported workflows to create scalable online courses and MOOCs. Standardised production processes, modular course architecture, and participatory initiatives have strengthened both educational innovation and institutional capacity. The experience demonstrates how coordinated governance, professional expertise, and selective AI integration can support the long-term transformation of higher education beyond project funding.",
+          "attrs": {
+            "name": "DC.Description",
+            "xml:lang": "it",
+            "content": "The University of Florence has developed a sustainable institutional model for digital education through the ALMA-DEH project, moving beyond isolated digitalisation initiatives towards a structured framework for online teaching and learning. Based on a collaborative organisational model, the project integrates instructional design, multimedia production, staff development, and AI-supported workflows to create scalable online courses and MOOCs. Standardised production processes, modular course architecture, and participatory initiatives have strengthened both educational innovation and institutional capacity. The experience demonstrates how coordinated governance, professional expertise, and selective AI integration can support the long-term transformation of higher education beyond project funding."
+          }
+        }
+      ],
+      "citation_abstract": null
+    },
+    "subject_raw": {
+      "citation_keywords": [
+        {
+          "content": "Digital education",
+          "attrs": {
+            "name": "citation_keywords",
+            "xml:lang": "it",
+            "content": "Digital education"
+          }
+        },
+        {
+          "content": "MOOCs",
+          "attrs": {
+            "name": "citation_keywords",
+            "xml:lang": "it",
+            "content": "MOOCs"
+          }
+        },
+        {
+          "content": "Faculty development",
+          "attrs": {
+            "name": "citation_keywords",
+            "xml:lang": "it",
+            "content": "Faculty development"
+          }
+        },
+        {
+          "content": "Artificial Intelligence",
+          "attrs": {
+            "name": "citation_keywords",
+            "xml:lang": "it",
+            "content": "Artificial Intelligence"
+          }
+        },
+        {
+          "content": "Higher education",
+          "attrs": {
+            "name": "citation_keywords",
+            "xml:lang": "it",
+            "content": "Higher education"
+          }
+        }
+      ],
+      "DC.Subject": []
+    },
+    "file_raw": {
+      "items": [
+        {
+          "url": "https://journals.francoangeli.it/index.php/exioa/article/download/23984/4618",
+          "mimeType": "application/pdf",
+          "accessRightsURI": "http://purl.org/coar/access_right/c_abf2",
+          "objectType": "fulltext",
+          "source": "meta:citation_pdf_url"
+        }
+      ],
+      "raw_pdf_url": "https://journals.francoangeli.it/index.php/exioa/article/download/23984/4618",
+      "raw_dom_pdf_url": "https://journals.francoangeli.it/index.php/exioa/article/view/23984/4618",
+      "viewer_url": "https://journals.francoangeli.it/index.php/exioa/article/view/23984/4618",
+      "effective_download_url": "https://journals.francoangeli.it/index.php/exioa/article/download/23984/4618",
+      "raw_dc_format": "application/pdf",
+      "effective_source": "meta:citation_pdf_url"
+    },
+    "pdf_editorial_dates": {
+      "submitted_pdf": null,
+      "accepted_pdf": null,
+      "copyright_holder_pdf": "FrancoAngeli",
+      "copyright_year_pdf": null,
+      "license_url_pdf": "http://creativecommons.org",
+      "embedded_metadata": {
+        "title": null,
+        "author": null,
+        "subject": null,
+        "creator": "Adobe InDesign CS6 (Macintosh)",
+        "producer": "Adobe PDF Library 10.0.1",
+        "keywords": null,
+        "creation_date": "2026-11-04",
+        "mod_date": "2026-11-04"
+      },
+      "front_text_excerpt": "Excellence and Innovation in Learning and Teaching (ISSNe 2499-507X), 2026, 1 Special Issue Doi: 10.3280/exioa1-2026oa23984 The ALMA-DEH Project at the University of Florence: Towards a Sustainable Model for Digital Education Maria Ranieri* Riassunto L’Università di Firenze ha sviluppato, attraverso il progetto ALMA-DEH, un modello istituzionale sostenibile per l’educazione digitale, superando iniziative di digitalizzazione frammentarie per ado ttare un quadro strutturato per la progettazione e l’erogazione della di dattica online. Basato su un modello organizzativo collaborativo, il progett o integra progettazione didattica, produzione multimediale, sviluppo professi onale del personale e flussi di lavoro supportati dall’intelligenza artific iale per realizzare corsi online e MOOC scalabili. Processi produttivi standardizzati, un’architettura modulare dei corsi e iniziative partecipative hanno rafforzato l’innovazione didattica e la capacità istituzionale. L’esperienza dimostra come una governance coordinata, competenze professionali e un’integrazione mirata dell’IA possano sostenere la trasformazione di lungo periodo dell’istruzione superiore oltre la durata del finanziamento del progetto. Parole chiave : Educazione digitale; MOOC; Formazione del personale docente; Intelligenza artificiale; Istruzione superiore Abstract The University of Florence has developed a sustainable institutional model for digital education through the ALMA-D EH project, moving beyond isolated digitalisation initiatives towards a structured framework for online teaching and learning. Based on a collaborative organisa tional model, the project integrates * University of Florence. Copyright © FrancoAngeli This work is released under Creative Commons Attribution - Non-Commercial – No Derivatives License. For terms and conditions of usage please see: http://creativecommons.org",
+      "source": "C:\\dev\\SCRAPER\\EILT_2026_acquisizione\\tentativi\\23984\\20261207_192622_53af522a\\output\\2499-507X\\23984\\2499-507X_23984.pdf",
+      "error": null
+    },
+    "page_rights": {
+      "copyright_holder_page": "Excellence and Innovation in Learning and Teaching - Open Access",
+      "copyright_year_page": 2026,
+      "raw_dc_rights": [
+        "Copyright (c) 2026 Excellence and Innovation in Learning and Teaching - Open Access"
+      ]
+    },
+    "resolution_log": {
+      "title": {
+        "field": "title",
+        "page_value": "The ALMA-DEH Project at the University of Florence: Towards a Sustainable Model for Digital Education",
+        "pdf_value": null,
+        "chosen_value": "The ALMA-DEH Project at the University of Florence: Towards a Sustainable Model for Digital Education",
+        "chosen_source": "page",
+        "discrepancy": true,
+        "ai_reason": "PDF non offre un valore utilizzabile.",
+        "confidence": 0.95,
+        "controversial": false
+      },
+      "submitted": {
+        "field": "submitted_date",
+        "page_value": "2026-10-12",
+        "pdf_value": null,
+        "chosen_value": "2026-10-12",
+        "chosen_source": "page",
+        "discrepancy": true,
+        "ai_reason": "PDF non offre un valore utilizzabile.",
+        "confidence": 0.95,
+        "controversial": false
+      },
+      "accepted": {
+        "field": "accepted_date",
+        "page_value": null,
+        "pdf_value": null,
+        "chosen_value": null,
+        "chosen_source": "none",
+        "discrepancy": false,
+        "ai_reason": "Valore assente in entrambe le fonti.",
+        "confidence": 1.0,
+        "controversial": false
+      },
+      "copyright_holder": {
+        "field": "copyright_holder",
+        "page_value": "Excellence and Innovation in Learning and Teaching - Open Access",
+        "pdf_value": "FrancoAngeli",
+        "chosen_value": "FrancoAngeli",
+        "chosen_source": "pdf",
+        "discrepancy": true,
+        "ai_reason": "Il copyright dichiarato in prima pagina PDF è normalmente più affidabile della landing page; valori tipo autori sono sospetti.",
+        "confidence": 0.97,
+        "controversial": false
+      },
+      "copyright_year": {
+        "field": "copyright_year",
+        "page_value": "2026",
+        "pdf_value": null,
+        "chosen_value": "2026",
+        "chosen_source": "page",
+        "discrepancy": true,
+        "ai_reason": "PDF non offre un valore utilizzabile.",
+        "confidence": 0.95,
+        "controversial": false
+      },
+      "license_url": {
+        "field": "license_url",
+        "page_value": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+        "pdf_value": "http://creativecommons.org",
+        "chosen_value": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+        "chosen_source": "page",
+        "discrepancy": true,
+        "ai_reason": "L'URL di licenza della landing page è in genere più pulito; il PDF aiuta solo se la pagina è vuota.",
+        "confidence": 0.9,
+        "controversial": false
+      }
+    },
+    "pdf_ai_resolution": null,
+    "raw_dc_rights": [
+      "Copyright (c) 2026 Excellence and Innovation in Learning and Teaching - Open Access"
+    ],
+    "tdm_notice": "FrancoAngeli - All rights for Text and Data Mining (TDM), AI training, and all similar technologies are reserved.",
+    "dc_context": {
+      "dc_type": "Text.Serial.Journal",
+      "dc_article_type": "Rethinking the University in the Age of Artificial Intelligence a cura di Marina De Rossi, Ettore Bolisani, Carlo Mariconda",
+      "meta_generator": "Open Journal Systems 3.3.0.16"
+    },
+    "html_title": "The ALMA-DEH Project at the University of Florence: Towards a Sustainable Model for Digital Education | Excellence and Innovation in Learning and Teaching - Open Access",
+    "warnings": [],
+    "warning_objects": [],
+    "ai_diagnostics": null,
+    "transport": {
+      "requested_url": "https://journals.francoangeli.it/index.php/exioa/article/view/23984",
+      "final_url": "https://journals.francoangeli.it/index.php/exioa/article/view/23984",
+      "http_status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "last_modified_header": null,
+      "etag_header": null,
+      "retrieved_at_utc": "2026-12-07T18:26:23Z"
+    },
+    "schema_profile_name": "OpenAIRE Guidelines for Literature Repository Managers v4.0.0",
+    "internal_schema_title": "SEA OJS/OpenAIRE extractor output profile v2.0",
+    "locale_sweep": {
+      "enabled": true,
+      "generated_at_utc": "2026-12-07T18:26:24Z",
+      "variants": [
+        {
+          "locale": "en_US",
+          "lang": "en",
+          "status": "ok",
+          "set_locale_url": "https://journals.francoangeli.it/index.php/exioa/user/setLocale/en_US?source=%2Findex.php%2Fexioa%2Farticle%2Fview%2F23984",
+          "final_url": "https://journals.francoangeli.it/index.php/exioa/article/view/23984",
+          "added_titles": 0,
+          "added_descriptions": 0,
+          "added_subjects": 5,
+          "raw_counts": {
+            "title_variants": 1,
+            "descriptions": 1,
+            "subjects": 5
+          }
+        },
+        {
+          "locale": "it_IT",
+          "lang": "it",
+          "status": "ok",
+          "set_locale_url": "https://journals.francoangeli.it/index.php/exioa/user/setLocale/it_IT?source=%2Findex.php%2Fexioa%2Farticle%2Fview%2F23984",
+          "final_url": "https://journals.francoangeli.it/index.php/exioa/article/view/23984",
+          "added_titles": 1,
+          "added_descriptions": 1,
+          "added_subjects": 0,
+          "raw_counts": {
+            "title_variants": 1,
+            "descriptions": 1,
+            "subjects": 5
+          }
+        }
+      ],
+      "policy": "Localized OJS pages are harvested through /user/setLocale links. Literal fields from localized pages are added as candidates for titles, descriptions, and subjects; hard bibliographic fields are not overwritten by locale sweep."
+    },
+    "pdf_compare_temp_path": "C:\\dev\\SCRAPER\\EILT_2026_acquisizione\\tentativi\\23984\\20261207_192622_53af522a\\temp\\2499-507X\\23984\\2499-507X_23984.pdf_compare.json",
+    "pdf_first_page_merge": {
+      "generated_at_utc": "2026-12-07T18:26:25Z",
+      "source_pdf_path": "C:\\dev\\SCRAPER\\EILT_2026_acquisizione\\tentativi\\23984\\20261207_192622_53af522a\\output\\2499-507X\\23984\\2499-507X_23984.pdf",
+      "mode": "rule_based_pdf_merge",
+      "page_candidates": {
+        "title": "The ALMA-DEH Project at the University of Florence: Towards a Sustainable Model for Digital Education",
+        "submitted_date": "2026-10-12",
+        "accepted_date": null,
+        "copyright_holder": "Excellence and Innovation in Learning and Teaching - Open Access",
+        "copyright_year": "2026",
+        "license_url": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+        "publisher": "FrancoAngeli.it",
+        "journal_title": "Excellence and Innovation in Learning and Teaching - Open Access",
+        "resource_language": "en",
+        "creator_names": [
+          "Maria Ranieri"
+        ]
+      },
+      "pdf_first_page": {
+        "pdf_path": "C:\\dev\\SCRAPER\\EILT_2026_acquisizione\\tentativi\\23984\\20261207_192622_53af522a\\output\\2499-507X\\23984\\2499-507X_23984.pdf",
+        "generated_at_utc": "2026-12-07T18:26:25Z",
+        "reader_available": true,
+        "embedded_metadata": {
+          "title": null,
+          "author": null,
+          "subject": null,
+          "creator": "Adobe InDesign CS6 (Macintosh)",
+          "producer": "Adobe PDF Library 10.0.1",
+          "keywords": null,
+          "creation_date": "2026-11-04",
+          "mod_date": "2026-11-04"
+        },
+        "front_text_excerpt": "Excellence and Innovation in Learning and Teaching (ISSNe 2499-507X), 2026, 1 Special Issue Doi: 10.3280/exioa1-2026oa23984 The ALMA-DEH Project at the University of Florence: Towards a Sustainable Model for Digital Education Maria Ranieri* Riassunto L’Università di Firenze ha sviluppato, attraverso il progetto ALMA-DEH, un modello istituzionale sostenibile per l’educazione digitale, superando iniziative di digitalizzazione frammentarie per ado ttare un quadro strutturato per la progettazione e l’erogazione della di dattica online. Basato su un modello organizzativo collaborativo, il progett o integra progettazione didattica, produzione multimediale, sviluppo professi onale del personale e flussi di lavoro supportati dall’intelligenza artific iale per realizzare corsi online e MOOC scalabili. Processi produttivi standardizzati, un’architettura modulare dei corsi e iniziative partecipative hanno rafforzato l’innovazione didattica e la capacità istituzionale. L’esperienza dimostra come una governance coordinata, competenze professionali e un’integrazione mirata dell’IA possano sostenere la trasformazione di lungo periodo dell’istruzione superiore oltre la durata del finanziamento del progetto. Parole chiave : Educazione digitale; MOOC; Formazione del personale docente; Intelligenza artificiale; Istruzione superiore Abstract The University of Florence has developed a sustainable institutional model for digital education through the ALMA-D EH project, moving beyond isolated digitalisation initiatives towards a structured framework for online teaching and learning. Based on a collaborative organisa tional model, the project integrates * University of Florence. Copyright © FrancoAngeli This work is released under Creative Commons Attribution - Non-Commercial – No Derivatives License. For terms and conditions of usage please see: http://creativecommons.org",
+        "body_language_sample_page": 3,
+        "body_text_excerpt": "43 stages ‒ content and quiz drafting, sub titling, language and accessibility revision ‒ yielding, per internal estimates, substantial time savings (Biagini, Pezzati, Spinu & Ranieri, 2025a Biagini, Pezzati, Spinu & Ranieri, 2025b). By June 2026, UNIFI had produced 36 training products ‒ 15 webinars, 8 Mini-MOOCs, 13 MOOCs ‒ generating 9.891 enrolments overall. Evaluations were consistently positive: webinar sa tisfaction averaged 4.5/5 across all surveyed dimensions, while Mini-MOOCs and MOOCs achieved overall experience ratings of 8.82 and 9.16 out of 10, respectively, with perceived professional usefulness rated particularly highly (see also Pezzati et al., 2025). Notably, the MOOC on AI literacy attracted particular interest, surpassing 800 enrolments within a few weeks of its release and resulting in approximately 305 open badges awarded, a signal of strong demand for AI-related competences among the university community. Beyond course production, the project fostered institutional reflection through participatory formats: a wo rkshop with 30 students and doctoral candidates on the university of the future, a collaborative session (“AttivIAMoci”) involving about 100 faculty members on AI-supported didactics, and a hackathon on AI liter acy with more than 400 participating students. The project has also produced a booklet titled Dialoghi sull’intelligenza artificiale e buone pr atiche per l’educazione (Dialogues on Artificial Intelligence and Best Practices for Education) (A.A.V.V., 2026), which brings together theoretical orientations and methodological and operational guidance for the use of AI in teaching. Overall, the Florence experience s hows how a PNRR-funded initiative can move beyond content generation to institutionalise a governance model for digital education ‒ combining organisational clarity, staff training, modular course design, and selective AI integration ‒ positioned to outlast the funding cycle. References Gruppo di lavoro per l’Innovazione digitale della didattica, Università degli Studi di Firenze (a cura di) (2026). Dialoghi sull’intelligenza artificiale e buone pratiche per l’educazione . Signa (FI): Masso delle Fate Edizioni. -- https://www.unifi.it/sites/default/files/2026-06/booklet_dialoghi_su_IA.pdf. Biagini G., Pezzati F., Spinu M., & Ranieri M. (2025a). Critical co-creation with Artificial Intelligence for educational content development: A Human-in-the-Loop approach to MOOC production. Paper presented at the 7th International Conference on Higher Education Learning Methodolo gies and Technologies Online, Naples, Italy, 23-25 September 2025. Copyright © FrancoAngeli This work is released under Creative Commons Attribution - Non-Commercial – No Derivatives License. For terms and conditions of usage please see: http://creativecommons.org",
+        "body_language_guess": "en",
+        "regex_candidates": {
+          "title": null,
+          "submitted_date": null,
+          "accepted_date": null,
+          "copyright_holder": "FrancoAngeli",
+          "copyright_year": null,
+          "license_url": "http://creativecommons.org"
+        },
+        "error": null
+      },
+      "pdf_fields": {
+        "title": {
+          "value": null,
+          "confidence": 0.0,
+          "evidence": null,
+          "well_formed": false,
+          "use_allowed": false
+        },
+        "submitted_date": {
+          "value": null,
+          "confidence": 0.0,
+          "evidence": null
+        },
+        "accepted_date": {
+          "value": null,
+          "confidence": 0.0,
+          "evidence": null
+        },
+        "copyright_holder": {
+          "value": "FrancoAngeli",
+          "confidence": 0.97,
+          "evidence": null
+        },
+        "copyright_year": {
+          "value": null,
+          "confidence": 0.0,
+          "evidence": null
+        },
+        "license_url": {
+          "value": "http://creativecommons.org",
+          "confidence": 0.9,
+          "evidence": null
+        }
+      },
+      "comparisons": {
+        "title": {
+          "page_value": "The ALMA-DEH Project at the University of Florence: Towards a Sustainable Model for Digital Education",
+          "pdf_value": null,
+          "preferred_source": "page",
+          "chosen_value": "The ALMA-DEH Project at the University of Florence: Towards a Sustainable Model for Digital Education",
+          "confidence": 0.95,
+          "controversial": false,
+          "reason": "PDF non offre un valore utilizzabile."
+        },
+        "submitted_date": {
+          "page_value": "2026-10-12",
+          "pdf_value": null,
+          "preferred_source": "page",
+          "chosen_value": "2026-10-12",
+          "confidence": 0.95,
+          "controversial": false,
+          "reason": "PDF non offre un valore utilizzabile."
+        },
+        "accepted_date": {
+          "page_value": null,
+          "pdf_value": null,
+          "preferred_source": "none",
+          "chosen_value": null,
+          "confidence": 1.0,
+          "controversial": false,
+          "reason": "Valore assente in entrambe le fonti."
+        },
+        "copyright_holder": {
+          "page_value": "Excellence and Innovation in Learning and Teaching - Open Access",
+          "pdf_value": "FrancoAngeli",
+          "preferred_source": "pdf",
+          "chosen_value": "FrancoAngeli",
+          "confidence": 0.97,
+          "controversial": false,
+          "reason": "Il copyright dichiarato in prima pagina PDF è normalmente più affidabile della landing page; valori tipo autori sono sospetti."
+        },
+        "copyright_year": {
+          "page_value": "2026",
+          "pdf_value": null,
+          "preferred_source": "page",
+          "chosen_value": "2026",
+          "confidence": 0.95,
+          "controversial": false,
+          "reason": "PDF non offre un valore utilizzabile."
+        },
+        "license_url": {
+          "page_value": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+          "pdf_value": "http://creativecommons.org",
+          "preferred_source": "page",
+          "chosen_value": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+          "confidence": 0.9,
+          "controversial": false,
+          "reason": "L'URL di licenza della landing page è in genere più pulito; il PDF aiuta solo se la pagina è vuota."
+        }
+      },
+      "ai_raw": null
+    },
+    "conflict_log_temp_path": "C:\\dev\\SCRAPER\\EILT_2026_acquisizione\\tentativi\\23984\\20261207_192622_53af522a\\temp\\2499-507X\\23984\\2499-507X_23984.conflicts.json",
+    "locale_quality": {
+      "canonical_language_hint": {
+        "value": "en",
+        "source": "pdf:body_language_guess",
+        "hints": {
+          "pdf_body_language": "en",
+          "article_language": "en",
+          "internal_resource_language": "en",
+          "description_language_guess": "en"
+        }
+      },
+      "resource_language_normalisation": {
+        "original_article_language": "en",
+        "original_internal_language": "en",
+        "chosen_language": "en",
+        "chosen_source": "pdf:body_language_guess",
+        "note": "Resource language normalised after comparing metadata, literal content, and PDF/body-language hints."
+      },
+      "false_multilingual_literals_removed": {
+        "title_variants": [
+          {
+            "field": "title_variants",
+            "reason": "exact_duplicate_cross_language",
+            "dropped_lang": "it",
+            "kept_lang": "en",
+            "value_preview": "The ALMA-DEH Project at the University of Florence: Towards a Sustainable Model for Digital Education",
+            "dropped_source": "locale:it_IT:meta:citation_title",
+            "kept_source": "meta:citation_title"
+          }
+        ],
+        "descriptions": [
+          {
+            "field": "descriptions",
+            "reason": "exact_duplicate_cross_language",
+            "dropped_lang": "it",
+            "kept_lang": "en",
+            "value_preview": "The University of Florence has developed a sustainable institutional model for digital education through the ALMA-DEH project, moving beyond isolated digitalisa",
+            "dropped_source": "locale:it_IT:meta:DC.Description",
+            "kept_source": "meta:DC.Description"
+          }
+        ],
+        "subjects": [
+          {
+            "field": "subjects",
+            "reason": "identical_keyword_set_cross_language",
+            "dropped_lang": "it",
+            "kept_lang": "en",
+            "values": [
+              "Digital education",
+              "MOOCs",
+              "Faculty development",
+              "Artificial Intelligence",
+              "Higher education"
+            ]
+          }
+        ]
+      }
+    }
+  }
+}

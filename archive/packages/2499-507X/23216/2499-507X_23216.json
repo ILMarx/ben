@@ -1,0 +1,1048 @@
+{
+  "source_url": "https://journals.francoangeli.it/index.php/exioa/article/view/23216",
+  "scraped_at_utc": "2026-12-07T18:25:42Z",
+  "fetched_at_utc": "2026-12-07T18:25:42Z",
+  "source_mode": "live_url",
+  "source_html_sha256": "26e05bb7e29516c426f0797b3878bedb608c1111bc01f1b335570b9796af0aba",
+  "extractor_version": "0.7.9",
+  "strategy": {
+    "mode": "metadata-first, deterministic, OpenAIRE-aligned export plus richer internal JSON",
+    "priority": [
+      "citation_* meta",
+      "DC.* meta",
+      "visible DOM fallback",
+      "explicit null/[]"
+    ],
+    "title_policy": "Single export title only. Multilingual or alternative titles are preserved in internal.title_variants.",
+    "language_policy": "dc:language is treated as the resource language. Multilingual metadata literal languages are tracked separately in internal.metadata_languages.",
+    "dates_policy": "Export dates are limited to Accepted, Available, Issued. Available falls back to Issued when absent. Submitted, Created and Modified stay in internal.internal_dates.",
+    "alternate_identifier_policy": "Internal article IDs are not exported as OpenAIRE alternateIdentifiers; they are preserved only in internal.article_ID/object_ID.",
+    "description_policy": "Preserve multilingual DC.Description entries when present.",
+    "files_policy": "citation_pdf_url is preferred for oaire:file/fulltext extraction; viewer URLs are deterministically converted to download URLs for internal PDF assets and local PDF saving.",
+    "references_policy": "All citation_reference values are preserved as supplemental data; no promotion to OpenAIRE relatedIdentifier.",
+    "warning_diagnostics_policy": "If enabled, warnings can trigger an advisory OpenAI call with automatic second attempt and user-controlled further retry loop; AI output is supplemental and never mutates extracted metadata automatically."
+  },
+  "article": {
+    "title": {
+      "datacite:title": "App di self-control come strumenti formativi per un modello di digital wellness sul lavoro",
+      "titleType": null,
+      "source": "EILT_Master_migrazione_SEMPLIFICATO.xlsx"
+    },
+    "creators": [
+      {
+        "sequence": 1,
+        "creatorName": "Corrado Petrucco",
+        "nameType": "Personal",
+        "givenName": "Corrado",
+        "familyName": "Petrucco",
+        "nameIdentifiers": [],
+        "affiliations": [
+          "Università di Padova"
+        ],
+        "source": "meta:citation_author(+citation_author_institution/+citation_author_orcid)"
+      },
+      {
+        "sequence": 2,
+        "creatorName": "Luca Lorenzon",
+        "nameType": "Personal",
+        "givenName": "Luca",
+        "familyName": "Lorenzon",
+        "nameIdentifiers": [],
+        "affiliations": [
+          "Università di Padova"
+        ],
+        "source": "meta:citation_author(+citation_author_institution/+citation_author_orcid)"
+      }
+    ],
+    "contributors": [],
+    "fundingReferences": [],
+    "alternateIdentifiers": [
+      {
+        "value": "https://journals.francoangeli.it/index.php/exioa/article/view/23216",
+        "alternateIdentifierType": "URL",
+        "source": "meta:citation_abstract_html_url"
+      }
+    ],
+    "relatedIdentifiers": [],
+    "dates": [
+      {
+        "value": "2026-07-21",
+        "dateType": "Available",
+        "source": "EILT_Master_migrazione_SEMPLIFICATO.xlsx"
+      },
+      {
+        "value": "2026-07-21",
+        "dateType": "Issued",
+        "source": "EILT_Master_migrazione_SEMPLIFICATO.xlsx"
+      },
+      {
+        "value": "2026-06-01",
+        "dateType": "Accepted",
+        "source": "EILT_Master_migrazione_SEMPLIFICATO.xlsx"
+      }
+    ],
+    "datesByType": {
+      "Available": "2026-07-21",
+      "Issued": "2026-07-21",
+      "Accepted": "2026-06-01"
+    },
+    "language": {
+      "value": "it",
+      "source": "EILT_Master_migrazione_SEMPLIFICATO.xlsx"
+    },
+    "publisher": {
+      "value": "FrancoAngeli.it",
+      "source": "dom:#customblock-publisher"
+    },
+    "resourceType": {
+      "value": "journal article",
+      "resourceTypeGeneral": "literature",
+      "uri": "http://purl.org/coar/resource_type/c_6501",
+      "source": "meta:DC.Type",
+      "local_article_type": "Saggi e ricerche"
+    },
+    "descriptions": [
+      {
+        "value": "L’uso intensivo dello smartphone nel contesto lavorativo genera fenomeni ormai ben documentati: distrazione da notifiche, ricorso al dispositivo come strategia di regolazione emotiva, difficoltà a mantenere confini chiari tra sfera professionale e personale. Quando questi comportamenti si consolidano, si configura quello che la letteratura definisce Problematic Smartphone Use (PSU), una problema diffuso che si manifesta con intensità variabile in funzione del contesto e della situazione individuale. Le risposte organizzative più comuni come i divieti o policy sull'uso dei dispositivi , agiscono sui sintomi senza intervenire sui meccanismi sottostanti né sviluppare nei dipendenti capacità durevoli di autoregolazione. Questo studio esplorativo mixed-method ha coinvolto 20 dipendenti di una cooperativa sociale del Nord Italia (10 educatori, 10 amministrativi), che per una settimana hanno utilizzato, su base volontaria, una delle due app di self-control proposte: Forest, basata sulla gamification, e AppBlock, basata sulla restrizione programmata. I dati sono stati raccolti tramite questionario post-intervento (37 item, scala Likert) e otto interviste semi-strutturate. Il coping emotivo risulta la dimensione PSU più rilevante nel campione, con valori più elevati nel personale amministrativo rispetto agli educatori. Le due app mostrano un’efficacia percepita sostanzialmente equivalente, il che orienta l’interpretazione verso il processo riflessivo attivato piuttosto che verso la specifica funzione tecnica dello strumento. Nella prospettiva del professionista riflessivo (Schön, 1983), Forest e AppBlock funzionano come mediatori della reflection-in-action, rendendo osservabili comportamenti prima automatici. La ricerca propone un modello formativo basato sulle App e discute il ruolo del formatore aziendale come facilitatore di consapevolezza digitale piuttosto che dispendatore di soluzioni tecnologiche.",
+        "lang": "it",
+        "source": "EILT_Master_migrazione_SEMPLIFICATO.xlsx"
+      },
+      {
+        "value": "Intensive smartphone use in the workplace leads to well-documented phenomena: distraction from notifications, reliance on the device as a strategy for emotional regulation, and difficulty maintaining clear boundaries between professional and personal life. When these behaviors become entrenched, they constitute what the literature refers to as Problematic Smartphone Use (PSU), a widespread problem that manifests with varying intensity depending on the context and the individual’s situation. The most common organizational responses ‒ such as bans or policies on device use ‒ address the symptoms without addressing the underlying mechanisms or helping employees develop lasting self-regulation skills. This exploratory mixed-methods study involved 20 employees of a social cooperative in Northern Italy (10 educators, 10 administrative staff), who voluntarily used one of two proposed self-control apps for one week: Forest, based on gamification, and AppBlock, based on scheduled restrictions. Data were collected via a post-intervention questionnaire (37 items, Likert scale) and eight semi-structured interviews. Emotional coping emerged as the most significant PSU dimension in the sample, with higher scores among administrative staff than among educators. The two apps showed essentially equivalent perceived effectiveness, which suggests that the interpretation should focus on the reflective process they trigger rather than on the specific technical function of the tool. From the perspective of the reflective practitioner (Schön, 1983), Forest and AppBlock function as mediators of reflection-in-action, making previously automatic behaviors observable. The study proposes an app-based training model and discusses the role of the corporate trainer as a facilitator of digital awareness rather than a purveyor of technological solutions.",
+        "lang": "en",
+        "source": "EILT_Master_migrazione_SEMPLIFICATO.xlsx"
+      }
+    ],
+    "format": {
+      "value": "application/pdf",
+      "source": "meta:DC.Format"
+    },
+    "resourceIdentifier": {
+      "value": "10.3280/exioa1-2026oa23216",
+      "identifierType": "DOI",
+      "source": "EILT_Master_migrazione_SEMPLIFICATO.xlsx"
+    },
+    "accessRights": {
+      "value": "open access",
+      "rightsURI": "http://purl.org/coar/access_right/c_abf2",
+      "source": "dom:copyrightModal"
+    },
+    "source": {
+      "journal_title": "Excellence and Innovation in Learning and Teaching",
+      "journal_title_raw": "Excellence and Innovation in Learning and Teaching - Open Access",
+      "journal_title_source": "meta:citation_journal_title",
+      "journal_abbrev": "EXIOA",
+      "issn": "2499-507X",
+      "uri": "https://journals.francoangeli.it/index.php/exioa",
+      "volume": "11",
+      "issue": "1",
+      "source_string": "Excellence and Innovation in Learning and Teaching - Open Access",
+      "source_string_source": "meta:citation_journal_title",
+      "issue_year": "2026",
+      "issue_title": "Formazione superiore per competenze digitali e trasversali: approcci innovativi",
+      "issue_designation": "1",
+      "is_special_issue": false
+    },
+    "subjects": [
+      {
+        "value": "problematic smartphone use",
+        "lang": "it",
+        "source": "EILT_Master_migrazione_SEMPLIFICATO.xlsx"
+      },
+      {
+        "value": "digital wellness",
+        "lang": "it",
+        "source": "EILT_Master_migrazione_SEMPLIFICATO.xlsx"
+      },
+      {
+        "value": "app di self-control",
+        "lang": "it",
+        "source": "EILT_Master_migrazione_SEMPLIFICATO.xlsx"
+      },
+      {
+        "value": "formazione aziendale",
+        "lang": "it",
+        "source": "EILT_Master_migrazione_SEMPLIFICATO.xlsx"
+      },
+      {
+        "value": "reflective practice",
+        "lang": "it",
+        "source": "EILT_Master_migrazione_SEMPLIFICATO.xlsx"
+      },
+      {
+        "value": "problematic smartphone use",
+        "lang": "en",
+        "source": "EILT_Master_migrazione_SEMPLIFICATO.xlsx"
+      },
+      {
+        "value": "digital wellness",
+        "lang": "en",
+        "source": "EILT_Master_migrazione_SEMPLIFICATO.xlsx"
+      },
+      {
+        "value": "reflective practice",
+        "lang": "en",
+        "source": "EILT_Master_migrazione_SEMPLIFICATO.xlsx"
+      },
+      {
+        "value": "self-control apps",
+        "lang": "en",
+        "source": "EILT_Master_migrazione_SEMPLIFICATO.xlsx"
+      },
+      {
+        "value": "corporate training",
+        "lang": "en",
+        "source": "EILT_Master_migrazione_SEMPLIFICATO.xlsx"
+      }
+    ],
+    "licenseCondition": {
+      "value": "Creative Commons Attribution - Non-Commercial - No Derivatives 4.0 License (CC BY-NC-ND 4.0)",
+      "uri": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+      "source": "EILT_Master_migrazione_SEMPLIFICATO.xlsx"
+    },
+    "copyright": {
+      "holder": "FrancoAngeli",
+      "holder_source": "EILT_Master_migrazione_SEMPLIFICATO.xlsx",
+      "year": 2026,
+      "year_source": "EILT_Master_migrazione_SEMPLIFICATO.xlsx"
+    },
+    "coverage": null,
+    "size": null,
+    "geoLocation": [],
+    "resourceVersion": null,
+    "files": [
+      {
+        "url": "https://journals.francoangeli.it/index.php/exioa/article/download/23216/4345",
+        "mimeType": "application/pdf",
+        "accessRightsURI": "http://purl.org/coar/access_right/c_abf2",
+        "objectType": "fulltext",
+        "source": "EILT_Master_migrazione_SEMPLIFICATO.xlsx"
+      }
+    ],
+    "citation": {
+      "citationTitle": "Excellence and Innovation in Learning and Teaching",
+      "citationVolume": "11",
+      "citationIssue": "1",
+      "citationStartPage": "43",
+      "citationEndPage": "59",
+      "citationEdition": null,
+      "citationConferencePlace": null,
+      "citationConferenceDate": null,
+      "citationString": "Petrucco, C., & Lorenzon, L. (2026). App di self-control come strumenti formativi per un modello di digital wellness sul lavoro. Excellence and Innovation in Learning and Teaching - Open Access , (1). https://doi.org/10.3280/exioa1-2026oa23216",
+      "articleTitleEcho": "App di self-control come strumenti formativi per un modello di digital wellness sul lavoro"
+    },
+    "audience": null,
+    "references": {
+      "items": [
+        "Al-Mansoori R., Al-Thani D., & Ali R. (2023). Designing for digital wellbeing: From theory to practice, a scoping review. ACM Computing Surveys, 56(3): 1-35. Doi: 10.1145/3571730.",
+        "Amirabdolahian S., Morin C., Saad N., & Gagnon M. P. (2025). Digital wellness programs in the workplace: A meta-review. Journal of Medical Internet Research, 27, e70982. Doi: 10.2196/70982.",
+        "Billieux J., Van der Linden M., & Rochat L. (2008). The role of impulsivity in actual and problematic use of the mobile phone. Applied Cognitive Psychology, 22(9): 1195-1210. Doi: 10.1002/acp.1429.",
+        "Blake H., Hassard J., Singh J., & Teoh K. (2024). Work-related smartphone use during off-job hours and work-life conflict: A scoping review. PLOS Digital Health, 3(7): e0000554. Doi: 10.1371/journal.pdig.0000554.",
+        "Bottaro R., De Giovanni K., & Faraci P. (2024). The extent to which technostress is related to employees’ work-life fit: A multilevel meta-analysis. Workplace Health & Safety, 72(8): 501-512. Doi: 10.1177/21650799241264317.",
+        "Brailovskaia J., Siegel J., Precht L.-M., Friedrichs S., Schillack H., & Margraf J. (2024). Less smartphone and more physical activity for a better work satisfaction, motivation, work-life balance, and mental health: An experimental intervention study. Acta Psychologica, 250, 104494. Doi: 10.1016/j.actpsy.2024.104494.",
+        "Brand M., Wegmann E., Stark R., Müller A., Wölfling K., Robbins T. W., & Potenza M. N. (2019). The Interaction of Person-Affect-Cognition-Execution (I-PACE) model for addictive behaviors: Update, generalization to addictive behaviors beyond internet-use disorders, and specification of the process character of addictive behaviors. Neuroscience & Biobehavioral Reviews, 104: 1-10. Doi: 10.1016/j.neubiorev.2019.06.032.",
+        "Braun V., & Clarke V. (2006). Using thematic analysis in psychology. Qualitative Research in Psychology, 3(2): 77-101. Doi: 10.1191/1478088706qp063oa.",
+        "Büchi M. (2024). Digital well-being theory and research. New Media & Society, 26(1): 172-189. Doi: 10.1177/14614448211056851.",
+        "Busch P. A., & McCarthy S. (2021). Antecedents and consequences of problematic smartphone use: A systematic literature review of an emerging research area. Computers in Human Behavior, 114, 106414. Doi: 10.1016/j.chb.2020.106414.",
+        "Chin B., Slutsky J., Raye J., & Creswell J. D. (2018). Mindfulness training reduces stress at work: A randomized controlled trial. Mindfulness, 10: 627-638. Doi: 10.1007/s12671-018-1022-0.",
+        "Christodoulou V., Flaxman P., Morris E., & Oliver J. E. (2024). Comparison of mindfulness training and acceptance and commitment therapy in a workplace setting: Results from a randomized controlled trial. European Journal of Work and Organizational Psychology, 33: 368-384. Doi: 10.1080/1359432X.2024.2314934.",
+        "Citton Y. (2017). The ecology of attention (B. O’Keeffe, Trans.). Polity Press.",
+        "Collins D., Harvey S. B., Lavender I., Glozier N., Christensen H., & Deady M. (2020). A pilot evaluation of a smartphone application for workplace depression. International Journal of Environmental Research and Public Health, 17. Doi: 10.3390/ijerph17186753.",
+        "Creswell J. W., & Plano Clark V. L. (2018). Designing and conducting mixed methods research (3rd ed.). SAGE.",
+        "Deci E. L., & Ryan R. M. (2000). The “what” and “why” of goal pursuits: Human needs and the self-determination of behavior. Psychological Inquiry, 11(4): 227-268. Doi: 10.1207/S15327965PLI1104_01.",
+        "Dongre A., Deshmukh P., & Pandya H. (2025). Integrating reflective practice into public health postgraduate programs to develop professional capabilities. Education for Health, 38(2): 176-183. Doi: 10.62694/efh.2025.273.",
+        "Duke É., & Montag C. (2017). Smartphone addiction, daily interruptions and self-reported productivity. Addictive Behaviors Reports, 6: 90-95. Doi: 10.1016/j.abrep.2017.07.002.",
+        "Greenhaus J. H., & Beutell N. J. (1985). Sources of conflict between work and family roles. Academy of Management Review, 10(1): 76-88. Doi: 10.2307/258214.",
+        "Kurosawa T., Adachi K., & Takizawa R. (2023). Mindful self-compassion smartphone intervention for worker mental health in Japan: Protocol for a randomized controlled trial. JMIR Research Protocols, 13. Doi: 10.2196/53541.",
+        "Lin Y., & Zhou X. (2025). Unravelling the dynamics between smartphone use and psychological well-being: A two-wave panel study. Behaviour & Information Technology, 44(16): 3935-3961. Doi: 10.1080/0144929X.2025.2455399.",
+        "Mascaro J. S., Wehrmeyer K., Mahathre V., & Darcher A. (2020). A longitudinal, randomized and controlled study of App-delivered mindfulness in the workplace. Journal of Wellness. Doi: 10.18297/jwellness/vol2/iss1/4.",
+        "Mertens L., Brockmeier L. C., Roitzheim C., Radtke T., Dingler T., & Keller J. (2026). Promoting self-regulated social media use on smartphones with a mobile intervention App (Wellspent): Randomized controlled trial. JMIR mHealth and uHealth, 14, e56824. Doi: 10.2196/56824.",
+        "Ng B., Siacor K. H., Abbas D., Yeoh C., & Goh D. (2024). Exploring an online metacognitive intervention on young and mature employees: A preliminary study. Journal of Applied Learning & Teaching, 7(2): 287-295.",
+        "Parry D. A., & Coetzee B. J. (2025). Do mindsets really matter? A second look at how perceptions of social media experiences relate to well-being. Journal of Computer-Mediated Communication. Doi: 10.1093/jcmc/zmaf011.",
+        "Roffarello A. M., & De Russis L. (2023). Achieving digital wellbeing through digital self-control tools: A systematic review and meta-analysis. ACM Transactions on Computer-Human Interaction, 30(4): 1-66. Doi: 10.1145/3571810.",
+        "Schön D. A. (1983). The reflective practitioner: How professionals think in action. Basic Books.",
+        "Star S. L., & Griesemer J. R. (1989). Institutional ecology, “translations” and boundary objects: Amateurs and professionals in Berkeley's Museum of Vertebrate Zoology, 1907-39. Social Studies of Science, 19(3): 387-420. Doi: 10.1177/030631289019003001.",
+        "Thaler R. H., & Sunstein C. R. (2008). Nudge: Improving decisions about health, wealth, and happiness. Yale University Press.",
+        "Troll E. S., Friese M., & Loschelder . D. (2021). Self-control in the digital domain: Conceptualization, measurement, and validation of a digital self-control scale. Computers in Human Behavior, 120, 106767. Doi: 10.1016/j.chb.2021.106767.",
+        "Tung S. E. H., Gan W. Y., Poon W. C., Lee L. J., Ruckwongpatr K., Kukreti S., Griffiths M. D., Pakpour A. H., & Lin C.-Y. (2025). The mediating effect of nomophobia in the relationship between problematic social media use/problematic smartphone use and psychological distress among university students. Psychology, Health and Medicine, 30(7): 1409-1425. Doi: 10.1080/13548506.2025.2478516.",
+        "Tyler J., Boldi M.-O., & Cherubini M. (2022). Contemporary self-reflective practices: A large-scale survey. Acta Psychologica, 230, 103768. Doi: 10.1016/j.actpsy.2022.103768.",
+        "Ward A. F., Duke K., Gneezy A., & Bos M. W. (2017). Brain drain: The mere presence of one's own smartphone reduces available cognitive capacity. Journal of the Association for Consumer Research, 2(2): 140-154. Doi: 10.1086/691462.",
+        "Yildirim C., & Correia A.-P. (2015). Exploring the dimensions of nomophobia: Development and validation of a self-reported questionnaire. Computers in Human Behavior, 49: 130-137. Doi: 10.1016/j.chb.2015.02.059."
+      ],
+      "count": 34,
+      "source": "meta:citation_reference"
+    }
+  },
+  "internal": {
+    "object_ID": "2499-507X_23216",
+    "article_ID": "23216",
+    "slug": "23216",
+    "journal_key": "2499-507X",
+    "raw_identifiers": {
+      "DC.Identifier": "23216",
+      "url_slug": "23216"
+    },
+    "resource_language": "it",
+    "title_variants": [
+      {
+        "value": "App di self-control come strumenti formativi per un modello di digital wellness sul lavoro",
+        "lang": "it",
+        "role": "main",
+        "source": "EILT_Master_migrazione_SEMPLIFICATO.xlsx"
+      },
+      {
+        "value": "Self-control apps as training tools for a digital wellness model in the workplace",
+        "lang": "en",
+        "role": "alternative",
+        "source": "EILT_Master_migrazione_SEMPLIFICATO.xlsx"
+      }
+    ],
+    "metadata_languages": {
+      "resource_language": "it",
+      "title_literal_languages": [
+        "en",
+        "it"
+      ],
+      "description_literal_languages": [
+        "en",
+        "it"
+      ],
+      "subject_literal_languages_raw": [
+        "en",
+        "it"
+      ],
+      "all_literal_languages": [
+        "en",
+        "it"
+      ]
+    },
+    "internal_dates": {
+      "submitted": "2026-04-13",
+      "accepted": "2026-06-01",
+      "created": "2026-07-21",
+      "modified": "2026-07-21",
+      "issued": "2026-07-21",
+      "available": "2026-07-21",
+      "submitted_page": "2026-07-06",
+      "submitted_pdf": null,
+      "accepted_page": null,
+      "accepted_pdf": null
+    },
+    "resolved_metadata": {
+      "title": {
+        "field": "title",
+        "page_value": "App di self-control come strumenti formativi per un modello di digital wellness sul lavoro",
+        "pdf_value": null,
+        "chosen_value": "App di self-control come strumenti formativi per un modello di digital wellness sul lavoro",
+        "chosen_source": "page",
+        "discrepancy": true,
+        "ai_reason": "PDF non offre un valore utilizzabile.",
+        "confidence": 0.95,
+        "controversial": false
+      },
+      "submitted": {
+        "field": "submitted_date",
+        "page_value": "2026-07-06",
+        "pdf_value": null,
+        "chosen_value": "2026-07-06",
+        "chosen_source": "page",
+        "discrepancy": true,
+        "ai_reason": "PDF non offre un valore utilizzabile.",
+        "confidence": 0.95,
+        "controversial": false
+      },
+      "accepted": {
+        "field": "accepted_date",
+        "page_value": null,
+        "pdf_value": null,
+        "chosen_value": null,
+        "chosen_source": "none",
+        "discrepancy": false,
+        "ai_reason": "Valore assente in entrambe le fonti.",
+        "confidence": 1.0,
+        "controversial": false
+      },
+      "copyright_holder": {
+        "field": "copyright_holder",
+        "page_value": "Excellence and Innovation in Learning and Teaching - Open Access",
+        "pdf_value": "FrancoAngeli",
+        "chosen_value": "FrancoAngeli",
+        "chosen_source": "pdf",
+        "discrepancy": true,
+        "ai_reason": "Il copyright dichiarato in prima pagina PDF è normalmente più affidabile della landing page; valori tipo autori sono sospetti.",
+        "confidence": 0.97,
+        "controversial": false
+      },
+      "copyright_year": {
+        "field": "copyright_year",
+        "page_value": "2026",
+        "pdf_value": null,
+        "chosen_value": "2026",
+        "chosen_source": "page",
+        "discrepancy": true,
+        "ai_reason": "PDF non offre un valore utilizzabile.",
+        "confidence": 0.95,
+        "controversial": false
+      },
+      "license_url": {
+        "field": "license_url",
+        "page_value": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+        "pdf_value": "http://creativecommons.org",
+        "chosen_value": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+        "chosen_source": "page",
+        "discrepancy": true,
+        "ai_reason": "L'URL di licenza della landing page è in genere più pulito; il PDF aiuta solo se la pagina è vuota.",
+        "confidence": 0.9,
+        "controversial": false
+      }
+    },
+    "pdf_assets": {
+      "viewer_url": "https://journals.francoangeli.it/index.php/exioa/article/view/23216/4345",
+      "effective_download_url": "https://journals.francoangeli.it/index.php/exioa/article/download/23216/4345",
+      "local_relative_path": "2499-507X_23216.pdf",
+      "saved": true,
+      "sha256": "1e4db9cc5c42779d0543950b66b1fddfb7c4a62696a4012281657a7b75afddeb",
+      "mimeType": "application/pdf",
+      "http_status": 200,
+      "size_bytes": 785796,
+      "source": "meta:citation_pdf_url",
+      "error": null
+    },
+    "ben_editorial_issue": {
+      "year": "2026",
+      "volume": "11",
+      "issue": "1",
+      "ojs_issue_id": "1713",
+      "is_special_issue": false,
+      "issue_designation": "1",
+      "issue_id": "2026-v11-n1",
+      "issue_label": "Vol. 11, No. 1 (2026)",
+      "issue_title": "Formazione superiore per competenze digitali e trasversali: approcci innovativi",
+      "issue_url": "https://journals.francoangeli.it/index.php/exioa/issue/view/1713"
+    },
+    "ben_migration_v3": {
+      "master": "EILT_Master_migrazione_SEMPLIFICATO.xlsx",
+      "master_sha256": "26a1eed130be7be16621597eab028fe615871809f14fa339ff2bb84c3e1fc5e5",
+      "source_json_sha256": "4dd8f053fabb5751c58f1deb5bc877374561501714eb6179a44a8c3d8042f860",
+      "generated_at_utc": "2026-12-08T12:53:55Z",
+      "original_title": "App di self-control come strumenti formativi per un modello di digital wellness sul lavoro",
+      "original_citation": "Petrucco, C., & Lorenzon, L. (2026). App di self-control come strumenti formativi per un modello di digital wellness sul lavoro. Excellence and Innovation in Learning and Teaching - Open Access , (1). https://doi.org/10.3280/exioa1-2026oa23216",
+      "title_language": "it",
+      "notes": "2026: metadati dal JSON originale; date e pagine verificate nei PDF (pagine fisiche 1–2 e sequenza marginale). Volume 11 inferito dalla serie annuale; fascicolo da censimento. Vedere Conflitti e registro EILT_2026_verificato.json.",
+      "bilingual_provenance": "{\"Titolo IT\":\"JSON originale: article/title/descriptions/subjects\",\"Abstract IT\":\"JSON originale: article/title/descriptions/subjects\",\"Keywords IT\":\"JSON originale: article/title/descriptions/subjects\",\"Abstract EN\":\"JSON originale: article/title/descriptions/subjects\",\"Keywords EN\":\"JSON originale: article/title/descriptions/subjects\",\"Titolo EN\":\"PDF p.1: variante inglese attestata, etichetta it errata nel JSON\"}",
+      "source_validation": {
+        "openaire_profile": {
+          "schema_loaded": true,
+          "schema_profile_name": "OpenAIRE Guidelines for Literature Repository Managers v4.0.0",
+          "missing_mandatory": [],
+          "compatibility_notes": [],
+          "notes": [
+            "Validation is limited to high-confidence mandatory field presence checks and export-profile compatibility checks.",
+            "The JSON may retain richer internal data outside the direct OpenAIRE export slice."
+          ]
+        },
+        "internal_output_schema": {
+          "schema_loaded": true,
+          "validator_available": true,
+          "valid": true,
+          "errors": [],
+          "schema_title": "SEA OJS/OpenAIRE extractor output profile v2.0",
+          "notes": []
+        }
+      },
+      "policy": "Reviewed Excel fields override extracted fields, including empty optional fields. Raw extraction evidence and earlier resolution logs are historical, not current validation."
+    }
+  },
+  "validation": {
+    "openaire_profile": {
+      "schema_loaded": false,
+      "notes": [
+        "Historical source validation retained in internal.ben_migration_v3; no fresh OpenAIRE validation claimed."
+      ]
+    },
+    "internal_output_schema": {
+      "schema_loaded": true,
+      "validator_available": true,
+      "valid": true,
+      "errors": [],
+      "schema_title": "SEA OJS/OpenAIRE extractor output profile v2.0",
+      "notes": [
+        "Validated during BEN migration against bundled schema v2."
+      ]
+    }
+  },
+  "unmapped": {
+    "raw_meta_snapshot": {
+      "citation_journal_title": [
+        "Excellence and Innovation in Learning and Teaching - Open Access"
+      ],
+      "citation_journal_abbrev": [
+        "EXIOA"
+      ],
+      "citation_issn": [
+        "2499-507X"
+      ],
+      "citation_author": [
+        "Corrado Petrucco",
+        "Luca Lorenzon"
+      ],
+      "citation_author_institution": [
+        "Università di Padova",
+        "Università di Padova"
+      ],
+      "citation_author_orcid": [],
+      "citation_title": [
+        "App di self-control come strumenti formativi per un modello di digital wellness sul lavoro"
+      ],
+      "citation_language": [
+        "it"
+      ],
+      "citation_date": [
+        "2026/07/21"
+      ],
+      "citation_volume": [],
+      "citation_issue": [
+        "1"
+      ],
+      "citation_doi": [
+        "10.3280/exioa1-2026oa23216"
+      ],
+      "citation_abstract_html_url": [
+        "https://journals.francoangeli.it/index.php/exioa/article/view/23216"
+      ],
+      "citation_keywords": [
+        "problematic smartphone use",
+        "digital wellness",
+        "app di self-control",
+        "formazione aziendale",
+        "reflective practice"
+      ],
+      "citation_pdf_url": [
+        "https://journals.francoangeli.it/index.php/exioa/article/download/23216/4345"
+      ],
+      "citation_reference_count": 34,
+      "DC.Date.created": [
+        "2026-07-21"
+      ],
+      "DC.Date.dateSubmitted": [
+        "2026-07-06"
+      ],
+      "DC.Date.issued": [
+        "2026-07-21"
+      ],
+      "DC.Date.modified": [
+        "2026-07-21"
+      ],
+      "DC.Description_count": 2,
+      "DC.Format": [
+        "application/pdf"
+      ],
+      "DC.Identifier": [
+        "23216"
+      ],
+      "DC.Identifier.DOI": [
+        "10.3280/exioa1-2026oa23216"
+      ],
+      "DC.Identifier.URI": [
+        "https://journals.francoangeli.it/index.php/exioa/article/view/23216"
+      ],
+      "DC.Language": [
+        "it"
+      ],
+      "DC.Rights": [
+        "Copyright (c) 2026 Excellence and Innovation in Learning and Teaching - Open Access",
+        ""
+      ],
+      "DC.Source": [
+        "Excellence and Innovation in Learning and Teaching - Open Access"
+      ],
+      "DC.Source.ISSN": [
+        "2499-507X"
+      ],
+      "DC.Source.Volume": [],
+      "DC.Source.Issue": [
+        "1"
+      ],
+      "DC.Subject_count": 5,
+      "DC.Title": [
+        "App di self-control come strumenti formativi per un modello di digital wellness sul lavoro"
+      ],
+      "DC.Title.Alternative": [
+        "Self-control apps as training tools for a digital wellness model in the workplace"
+      ],
+      "DC.Type": [
+        "Text.Serial.Journal"
+      ],
+      "DC.Type.articleType": [
+        "Saggi e ricerche"
+      ]
+    },
+    "creator_raw": {
+      "citation_author": [
+        "Corrado Petrucco",
+        "Luca Lorenzon"
+      ],
+      "citation_author_institution": [
+        "Università di Padova",
+        "Università di Padova"
+      ],
+      "citation_author_orcid": [],
+      "DC.Creator.PersonalName": [
+        "Corrado Petrucco",
+        "Luca Lorenzon"
+      ]
+    },
+    "description_raw": {
+      "DC.Description": [
+        {
+          "content": "Intensive smartphone use in the workplace leads to well-documented phenomena: distraction from notifications, reliance on the device as a strategy for emotional regulation, and difficulty maintaining clear boundaries between professional and personal life. When these behaviors become entrenched, they constitute what the literature refers to as Problematic Smartphone Use (PSU), a widespread problem that manifests with varying intensity depending on the context and the individual’s situation. The most common organizational responses ‒ such as bans or policies on device use ‒ address the symptoms without addressing the underlying mechanisms or helping employees develop lasting self-regulation skills. This exploratory mixed-methods study involved 20 employees of a social cooperative in Northern Italy (10 educators, 10 administrative staff), who voluntarily used one of two proposed self-control apps for one week: Forest, based on gamification, and AppBlock, based on scheduled restrictions. Data were collected via a post-intervention questionnaire (37 items, Likert scale) and eight semi-structured interviews. Emotional coping emerged as the most significant PSU dimension in the sample, with higher scores among administrative staff than among educators. The two apps showed essentially equivalent perceived effectiveness, which suggests that the interpretation should focus on the reflective process they trigger rather than on the specific technical function of the tool. From the perspective of the reflective practitioner (Schön, 1983), Forest and AppBlock function as mediators of reflection-in-action, making previously automatic behaviors observable. The study proposes an app-based training model and discusses the role of the corporate trainer as a facilitator of digital awareness rather than a purveyor of technological solutions.",
+          "attrs": {
+            "name": "DC.Description",
+            "xml:lang": "en",
+            "content": "Intensive smartphone use in the workplace leads to well-documented phenomena: distraction from notifications, reliance on the device as a strategy for emotional regulation, and difficulty maintaining clear boundaries between professional and personal life. When these behaviors become entrenched, they constitute what the literature refers to as Problematic Smartphone Use (PSU), a widespread problem that manifests with varying intensity depending on the context and the individual’s situation. The most common organizational responses ‒ such as bans or policies on device use ‒ address the symptoms without addressing the underlying mechanisms or helping employees develop lasting self-regulation skills. This exploratory mixed-methods study involved 20 employees of a social cooperative in Northern Italy (10 educators, 10 administrative staff), who voluntarily used one of two proposed self-control apps for one week: Forest, based on gamification, and AppBlock, based on scheduled restrictions. Data were collected via a post-intervention questionnaire (37 items, Likert scale) and eight semi-structured interviews. Emotional coping emerged as the most significant PSU dimension in the sample, with higher scores among administrative staff than among educators. The two apps showed essentially equivalent perceived effectiveness, which suggests that the interpretation should focus on the reflective process they trigger rather than on the specific technical function of the tool. From the perspective of the reflective practitioner (Schön, 1983), Forest and AppBlock function as mediators of reflection-in-action, making previously automatic behaviors observable. The study proposes an app-based training model and discusses the role of the corporate trainer as a facilitator of digital awareness rather than a purveyor of technological solutions."
+          }
+        },
+        {
+          "content": "L’uso intensivo dello smartphone nel contesto lavorativo genera fenomeni ormai ben documentati: distrazione da notifiche, ricorso al dispositivo come strategia di regolazione emotiva, difficoltà a mantenere confini chiari tra sfera professionale e personale. Quando questi comportamenti si consolidano, si configura quello che la letteratura definisce Problematic Smartphone Use (PSU), una problema diffuso che si manifesta con intensità variabile in funzione del contesto e della situazione individuale. Le risposte organizzative più comuni come i divieti o policy sull'uso dei dispositivi , agiscono sui sintomi senza intervenire sui meccanismi sottostanti né sviluppare nei dipendenti capacità durevoli di autoregolazione. Questo studio esplorativo mixed-method ha coinvolto 20 dipendenti di una cooperativa sociale del Nord Italia (10 educatori, 10 amministrativi), che per una settimana hanno utilizzato, su base volontaria, una delle due app di self-control proposte: Forest, basata sulla gamification, e AppBlock, basata sulla restrizione programmata. I dati sono stati raccolti tramite questionario post-intervento (37 item, scala Likert) e otto interviste semi-strutturate. Il coping emotivo risulta la dimensione PSU più rilevante nel campione, con valori più elevati nel personale amministrativo rispetto agli educatori. Le due app mostrano un’efficacia percepita sostanzialmente equivalente, il che orienta l’interpretazione verso il processo riflessivo attivato piuttosto che verso la specifica funzione tecnica dello strumento. Nella prospettiva del professionista riflessivo (Schön, 1983), Forest e AppBlock funzionano come mediatori della reflection-in-action, rendendo osservabili comportamenti prima automatici. La ricerca propone un modello formativo basato sulle App e discute il ruolo del formatore aziendale come facilitatore di consapevolezza digitale piuttosto che dispendatore di soluzioni tecnologiche.",
+          "attrs": {
+            "name": "DC.Description",
+            "xml:lang": "it",
+            "content": "L’uso intensivo dello smartphone nel contesto lavorativo genera fenomeni ormai ben documentati: distrazione da notifiche, ricorso al dispositivo come strategia di regolazione emotiva, difficoltà a mantenere confini chiari tra sfera professionale e personale. Quando questi comportamenti si consolidano, si configura quello che la letteratura definisce Problematic Smartphone Use (PSU), una problema diffuso che si manifesta con intensità variabile in funzione del contesto e della situazione individuale. Le risposte organizzative più comuni come i divieti o policy sull'uso dei dispositivi , agiscono sui sintomi senza intervenire sui meccanismi sottostanti né sviluppare nei dipendenti capacità durevoli di autoregolazione. Questo studio esplorativo mixed-method ha coinvolto 20 dipendenti di una cooperativa sociale del Nord Italia (10 educatori, 10 amministrativi), che per una settimana hanno utilizzato, su base volontaria, una delle due app di self-control proposte: Forest, basata sulla gamification, e AppBlock, basata sulla restrizione programmata. I dati sono stati raccolti tramite questionario post-intervento (37 item, scala Likert) e otto interviste semi-strutturate. Il coping emotivo risulta la dimensione PSU più rilevante nel campione, con valori più elevati nel personale amministrativo rispetto agli educatori. Le due app mostrano un’efficacia percepita sostanzialmente equivalente, il che orienta l’interpretazione verso il processo riflessivo attivato piuttosto che verso la specifica funzione tecnica dello strumento. Nella prospettiva del professionista riflessivo (Schön, 1983), Forest e AppBlock funzionano come mediatori della reflection-in-action, rendendo osservabili comportamenti prima automatici. La ricerca propone un modello formativo basato sulle App e discute il ruolo del formatore aziendale come facilitatore di consapevolezza digitale piuttosto che dispendatore di soluzioni tecnologiche."
+          }
+        }
+      ],
+      "citation_abstract": null
+    },
+    "subject_raw": {
+      "citation_keywords": [
+        {
+          "content": "problematic smartphone use",
+          "attrs": {
+            "name": "citation_keywords",
+            "xml:lang": "it",
+            "content": "problematic smartphone use"
+          }
+        },
+        {
+          "content": "digital wellness",
+          "attrs": {
+            "name": "citation_keywords",
+            "xml:lang": "it",
+            "content": "digital wellness"
+          }
+        },
+        {
+          "content": "app di self-control",
+          "attrs": {
+            "name": "citation_keywords",
+            "xml:lang": "it",
+            "content": "app di self-control"
+          }
+        },
+        {
+          "content": "formazione aziendale",
+          "attrs": {
+            "name": "citation_keywords",
+            "xml:lang": "it",
+            "content": "formazione aziendale"
+          }
+        },
+        {
+          "content": "reflective practice",
+          "attrs": {
+            "name": "citation_keywords",
+            "xml:lang": "it",
+            "content": "reflective practice"
+          }
+        }
+      ],
+      "DC.Subject": []
+    },
+    "file_raw": {
+      "items": [
+        {
+          "url": "https://journals.francoangeli.it/index.php/exioa/article/download/23216/4345",
+          "mimeType": "application/pdf",
+          "accessRightsURI": "http://purl.org/coar/access_right/c_abf2",
+          "objectType": "fulltext",
+          "source": "meta:citation_pdf_url"
+        }
+      ],
+      "raw_pdf_url": "https://journals.francoangeli.it/index.php/exioa/article/download/23216/4345",
+      "raw_dom_pdf_url": "https://journals.francoangeli.it/index.php/exioa/article/view/23216/4345",
+      "viewer_url": "https://journals.francoangeli.it/index.php/exioa/article/view/23216/4345",
+      "effective_download_url": "https://journals.francoangeli.it/index.php/exioa/article/download/23216/4345",
+      "raw_dc_format": "application/pdf",
+      "effective_source": "meta:citation_pdf_url"
+    },
+    "pdf_editorial_dates": {
+      "submitted_pdf": null,
+      "accepted_pdf": null,
+      "copyright_holder_pdf": "FrancoAngeli",
+      "copyright_year_pdf": null,
+      "license_url_pdf": "http://creativecommons.org",
+      "embedded_metadata": {
+        "title": null,
+        "author": null,
+        "subject": null,
+        "creator": "Adobe InDesign CS6 (Macintosh)",
+        "producer": "Adobe PDF Library 10.0.1",
+        "keywords": null,
+        "creation_date": "2026-07-21",
+        "mod_date": "2026-07-21"
+      },
+      "front_text_excerpt": "Saggi e ricerche Excellence and Innovation in Learning and Teaching (ISSNe 2499-507X), 2026, 1 Doi: 10.3280/exioa1-2026oa23216 App di self-control come strumenti formativi per un modello di digital wellness sul lavoro Self-control apps as training tools for a digital wellness model in the workplace Corrado Petrucco*, Luca Lorenzon^ Riassunto L’uso intensivo dello smartphone nel co ntesto lavorativo genera fenomeni or- mai ben documentati: distrazione da notifiche, ricorso al dispositivo come stra- tegia di regolazione emotiva, difficoltà a mantenere confini chiari tra sfera pro- fessionale e personale. Quando questi comportamenti si consolidano, si confi- gura quello che la letteratura definisce Problematic Smartphone Use (PSU), una problema diffuso che si manifesta con intensità variabile in funzione del conte- sto e della situazione individuale. Le risposte organizzative più comuni come i divieti o policy sull'uso dei dispositivi , agiscono sui sintomi senza intervenire sui meccanismi sottostanti né sviluppare nei dipendenti capacità durevoli di au- toregolazione. Questo studio esplorativo mixed-method ha coinvolto 20 dipen- denti di una cooperativa sociale del Nord Italia (10 educatori, 10 amministra- tivi), che per una settimana hanno utilizzato, su base volontaria, una delle due app di self-control proposte: Forest, basata sulla gamification, e AppBlock, ba- sata sulla restrizione programmata. I dati sono stati raccolti tramite questionario post-intervento (37 item, scala Likert) e o tto interviste semi-strutturate. Il co- ping emotivo risulta la dimensione PSU più rilevante nel campione, con valori più elevati nel personale amministrativo rispetto agli educatori. Le due app mo- strano un’efficacia percepita sostanzialmente equivalente, il che orienta l’inter- pretazione verso il processo riflessivo attivato piuttosto che verso la specifica funzione tecnica dello strumento. Nella prospettiva del professionista riflessivo * Dip. FISPPA, Università di Padova, e-mail: corrado.petrucco@unipd.it. ^ Dip. FISPPA, Università di Padova, e-mail: luca.lorenzon.1@studenti.unipd.it. Sebbene il lavoro derivi da un percorso di ricerca condiviso, la stes ura del testo è così ripartita: Corrado Petrucco i par. Introduzione, Metodologia, Discussione, Conclusioni. Luca Lorenzon: i par. Contesto, Modalità e Risultati. Copyright © FrancoAngeli This work is released under Creative Commons Attribution - Non-Commercial – No Derivatives License. For terms and conditions of usage please see: http://creativecommons.org",
+      "source": "C:\\dev\\SCRAPER\\EILT_2026_acquisizione\\tentativi\\23216\\20261207_192542_92fab8f4\\output\\2499-507X\\23216\\2499-507X_23216.pdf",
+      "error": null
+    },
+    "page_rights": {
+      "copyright_holder_page": "Excellence and Innovation in Learning and Teaching - Open Access",
+      "copyright_year_page": 2026,
+      "raw_dc_rights": [
+        "Copyright (c) 2026 Excellence and Innovation in Learning and Teaching - Open Access"
+      ]
+    },
+    "resolution_log": {
+      "title": {
+        "field": "title",
+        "page_value": "App di self-control come strumenti formativi per un modello di digital wellness sul lavoro",
+        "pdf_value": null,
+        "chosen_value": "App di self-control come strumenti formativi per un modello di digital wellness sul lavoro",
+        "chosen_source": "page",
+        "discrepancy": true,
+        "ai_reason": "PDF non offre un valore utilizzabile.",
+        "confidence": 0.95,
+        "controversial": false
+      },
+      "submitted": {
+        "field": "submitted_date",
+        "page_value": "2026-07-06",
+        "pdf_value": null,
+        "chosen_value": "2026-07-06",
+        "chosen_source": "page",
+        "discrepancy": true,
+        "ai_reason": "PDF non offre un valore utilizzabile.",
+        "confidence": 0.95,
+        "controversial": false
+      },
+      "accepted": {
+        "field": "accepted_date",
+        "page_value": null,
+        "pdf_value": null,
+        "chosen_value": null,
+        "chosen_source": "none",
+        "discrepancy": false,
+        "ai_reason": "Valore assente in entrambe le fonti.",
+        "confidence": 1.0,
+        "controversial": false
+      },
+      "copyright_holder": {
+        "field": "copyright_holder",
+        "page_value": "Excellence and Innovation in Learning and Teaching - Open Access",
+        "pdf_value": "FrancoAngeli",
+        "chosen_value": "FrancoAngeli",
+        "chosen_source": "pdf",
+        "discrepancy": true,
+        "ai_reason": "Il copyright dichiarato in prima pagina PDF è normalmente più affidabile della landing page; valori tipo autori sono sospetti.",
+        "confidence": 0.97,
+        "controversial": false
+      },
+      "copyright_year": {
+        "field": "copyright_year",
+        "page_value": "2026",
+        "pdf_value": null,
+        "chosen_value": "2026",
+        "chosen_source": "page",
+        "discrepancy": true,
+        "ai_reason": "PDF non offre un valore utilizzabile.",
+        "confidence": 0.95,
+        "controversial": false
+      },
+      "license_url": {
+        "field": "license_url",
+        "page_value": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+        "pdf_value": "http://creativecommons.org",
+        "chosen_value": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+        "chosen_source": "page",
+        "discrepancy": true,
+        "ai_reason": "L'URL di licenza della landing page è in genere più pulito; il PDF aiuta solo se la pagina è vuota.",
+        "confidence": 0.9,
+        "controversial": false
+      }
+    },
+    "pdf_ai_resolution": null,
+    "raw_dc_rights": [
+      "Copyright (c) 2026 Excellence and Innovation in Learning and Teaching - Open Access"
+    ],
+    "tdm_notice": "FrancoAngeli - All rights for Text and Data Mining (TDM), AI training, and all similar technologies are reserved.",
+    "dc_context": {
+      "dc_type": "Text.Serial.Journal",
+      "dc_article_type": "Saggi e ricerche",
+      "meta_generator": "Open Journal Systems 3.3.0.16"
+    },
+    "html_title": "App di self-control come strumenti formativi per un modello di digital wellness sul lavoro | Excellence and Innovation in Learning and Teaching - Open Access",
+    "warnings": [],
+    "warning_objects": [],
+    "ai_diagnostics": null,
+    "transport": {
+      "requested_url": "https://journals.francoangeli.it/index.php/exioa/article/view/23216",
+      "final_url": "https://journals.francoangeli.it/index.php/exioa/article/view/23216",
+      "http_status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "last_modified_header": null,
+      "etag_header": null,
+      "retrieved_at_utc": "2026-12-07T18:25:42Z"
+    },
+    "schema_profile_name": "OpenAIRE Guidelines for Literature Repository Managers v4.0.0",
+    "internal_schema_title": "SEA OJS/OpenAIRE extractor output profile v2.0",
+    "locale_sweep": {
+      "enabled": true,
+      "generated_at_utc": "2026-12-07T18:25:44Z",
+      "variants": [
+        {
+          "locale": "en_US",
+          "lang": "en",
+          "status": "ok",
+          "set_locale_url": "https://journals.francoangeli.it/index.php/exioa/user/setLocale/en_US?source=%2Findex.php%2Fexioa%2Farticle%2Fview%2F23216",
+          "final_url": "https://journals.francoangeli.it/index.php/exioa/article/view/23216",
+          "added_titles": 2,
+          "added_descriptions": 1,
+          "added_subjects": 5,
+          "raw_counts": {
+            "title_variants": 2,
+            "descriptions": 2,
+            "subjects": 5
+          }
+        },
+        {
+          "locale": "it_IT",
+          "lang": "it",
+          "status": "ok",
+          "set_locale_url": "https://journals.francoangeli.it/index.php/exioa/user/setLocale/it_IT?source=%2Findex.php%2Fexioa%2Farticle%2Fview%2F23216",
+          "final_url": "https://journals.francoangeli.it/index.php/exioa/article/view/23216",
+          "added_titles": 1,
+          "added_descriptions": 1,
+          "added_subjects": 0,
+          "raw_counts": {
+            "title_variants": 2,
+            "descriptions": 2,
+            "subjects": 5
+          }
+        }
+      ],
+      "policy": "Localized OJS pages are harvested through /user/setLocale links. Literal fields from localized pages are added as candidates for titles, descriptions, and subjects; hard bibliographic fields are not overwritten by locale sweep."
+    },
+    "pdf_compare_temp_path": "C:\\dev\\SCRAPER\\EILT_2026_acquisizione\\tentativi\\23216\\20261207_192542_92fab8f4\\temp\\2499-507X\\23216\\2499-507X_23216.pdf_compare.json",
+    "pdf_first_page_merge": {
+      "generated_at_utc": "2026-12-07T18:25:45Z",
+      "source_pdf_path": "C:\\dev\\SCRAPER\\EILT_2026_acquisizione\\tentativi\\23216\\20261207_192542_92fab8f4\\output\\2499-507X\\23216\\2499-507X_23216.pdf",
+      "mode": "rule_based_pdf_merge",
+      "page_candidates": {
+        "title": "App di self-control come strumenti formativi per un modello di digital wellness sul lavoro",
+        "submitted_date": "2026-07-06",
+        "accepted_date": null,
+        "copyright_holder": "Excellence and Innovation in Learning and Teaching - Open Access",
+        "copyright_year": "2026",
+        "license_url": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+        "publisher": "FrancoAngeli.it",
+        "journal_title": "Excellence and Innovation in Learning and Teaching - Open Access",
+        "resource_language": "it",
+        "creator_names": [
+          "Corrado Petrucco",
+          "Luca Lorenzon"
+        ]
+      },
+      "pdf_first_page": {
+        "pdf_path": "C:\\dev\\SCRAPER\\EILT_2026_acquisizione\\tentativi\\23216\\20261207_192542_92fab8f4\\output\\2499-507X\\23216\\2499-507X_23216.pdf",
+        "generated_at_utc": "2026-12-07T18:25:45Z",
+        "reader_available": true,
+        "embedded_metadata": {
+          "title": null,
+          "author": null,
+          "subject": null,
+          "creator": "Adobe InDesign CS6 (Macintosh)",
+          "producer": "Adobe PDF Library 10.0.1",
+          "keywords": null,
+          "creation_date": "2026-07-21",
+          "mod_date": "2026-07-21"
+        },
+        "front_text_excerpt": "Saggi e ricerche Excellence and Innovation in Learning and Teaching (ISSNe 2499-507X), 2026, 1 Doi: 10.3280/exioa1-2026oa23216 App di self-control come strumenti formativi per un modello di digital wellness sul lavoro Self-control apps as training tools for a digital wellness model in the workplace Corrado Petrucco*, Luca Lorenzon^ Riassunto L’uso intensivo dello smartphone nel co ntesto lavorativo genera fenomeni or- mai ben documentati: distrazione da notifiche, ricorso al dispositivo come stra- tegia di regolazione emotiva, difficoltà a mantenere confini chiari tra sfera pro- fessionale e personale. Quando questi comportamenti si consolidano, si confi- gura quello che la letteratura definisce Problematic Smartphone Use (PSU), una problema diffuso che si manifesta con intensità variabile in funzione del conte- sto e della situazione individuale. Le risposte organizzative più comuni come i divieti o policy sull'uso dei dispositivi , agiscono sui sintomi senza intervenire sui meccanismi sottostanti né sviluppare nei dipendenti capacità durevoli di au- toregolazione. Questo studio esplorativo mixed-method ha coinvolto 20 dipen- denti di una cooperativa sociale del Nord Italia (10 educatori, 10 amministra- tivi), che per una settimana hanno utilizzato, su base volontaria, una delle due app di self-control proposte: Forest, basata sulla gamification, e AppBlock, ba- sata sulla restrizione programmata. I dati sono stati raccolti tramite questionario post-intervento (37 item, scala Likert) e o tto interviste semi-strutturate. Il co- ping emotivo risulta la dimensione PSU più rilevante nel campione, con valori più elevati nel personale amministrativo rispetto agli educatori. Le due app mo- strano un’efficacia percepita sostanzialmente equivalente, il che orienta l’inter- pretazione verso il processo riflessivo attivato piuttosto che verso la specifica funzione tecnica dello strumento. Nella prospettiva del professionista riflessivo * Dip. FISPPA, Università di Padova, e-mail: corrado.petrucco@unipd.it. ^ Dip. FISPPA, Università di Padova, e-mail: luca.lorenzon.1@studenti.unipd.it. Sebbene il lavoro derivi da un percorso di ricerca condiviso, la stes ura del testo è così ripartita: Corrado Petrucco i par. Introduzione, Metodologia, Discussione, Conclusioni. Luca Lorenzon: i par. Contesto, Modalità e Risultati. Copyright © FrancoAngeli This work is released under Creative Commons Attribution - Non-Commercial – No Derivatives License. For terms and conditions of usage please see: http://creativecommons.org",
+        "body_language_sample_page": 3,
+        "body_text_excerpt": "45 Introduzione L’uso intensivo dello smartphone nel contesto lavorativo è diventato un fattore di rischio per il benessere dei dipendenti e per l’equilibrio tra vita professionale e vita privata. Più che un semplice strumento di lavoro, lo smartphone supera conti- nuamente i confini tra sfera professionale e personale. In questo senso può essere letto come un boundary object strutturalmente problematico, capace non di sepa- rare ma di far svanire i confini tra i due ambiti (Star & Griesemer, 1989; Greenhaus & Beutell, 1985; Blake et al., 2024). La letteratura mostra che l’uso per lavoro dello smartphone fuori orario è associato al conflitto lavoro-vita, alla riduzione del di- stacco psicologico dal lavoro e al technostress (Blake et al., 2024; Bottaro et al., 2024). Quando questa abitudine si consolida, può configurarsi come Problematic Smartphone Use (PSU), cioè una modalità d’uso compulsiva e difficilmente con- trollabile che interferisce con le attività quotidiane (Busch & McCarthy, 2021). Nel contesto italiano questi fenomeni si s ono intensificati con la diffusione del lavoro agile e con l’adozione di strumenti come WhatsApp nella comuni- cazione professionale formale e informale, rendendo più difficile per i dipen- denti stabilire confini digitali chiari tra lavoro e vita privata. Le risposte orga- nizzative a questi fenomeni sono state prevalentemente di tipo restrittivo: poli- tiche di uso accettabile dei dispositivi, divieti durante le riunioni, o protocolli di disconnessione. Anche se queste misure possano ridurre alcune manifesta- zioni del problema, non sviluppano però nei dipendenti le competenze neces- sarie per gestire autonomamente il prop rio uso dello smartphone in modo so- stenibile. La ricerca recente sul tema in dica che approcci educativi e riflessivi producono effetti più duraturi rispetto a quelli basati sulla sola restrizione (Büchi, 2024; Al-Mansoori et al., 2023; Brailovskaia et al., 2024). Questa ricerca condotta in una cooperativa sociale del Nord Italia (Veneto) ha cercato di capire se e come delle App di autocontrollo per smartphone pos- sano supportare i dipendenti nello sviluppo di consapevolezza d’uso e nell'ado- zione di strategie personali di gestione dell'attenzione e dei confini lavoro-vita. L'ipotesi di fondo è che queste App non vadano intese solo come strumenti di controllo comportamentale, ma piuttosto come veri e propri dispositivi forma- tivi che un formatore aziendale può integrare in percorsi di digital wellness orientati alla riflessione e a una gestione più autonoma del proprio comporta- mento. I risultati ci hanno permesso di proporre utili indicazioni operative per chi progetta interventi formativi sul benessere digitale in azienda. Problematic Smartphone Use e distrazione Il Problematic Smartphone Use è un costrutto multidimensionale che de- scrive modalità d’uso caratterizzate da di fficoltà di controllo, interferenza con Copyright © FrancoAngeli This work is released under Creative Commons Attribution - Non-Commercial – No Derivatives License. For terms and conditions of usage please see: http://creativecommons.org",
+        "body_language_guess": "it",
+        "regex_candidates": {
+          "title": null,
+          "submitted_date": null,
+          "accepted_date": null,
+          "copyright_holder": "FrancoAngeli",
+          "copyright_year": null,
+          "license_url": "http://creativecommons.org"
+        },
+        "error": null
+      },
+      "pdf_fields": {
+        "title": {
+          "value": null,
+          "confidence": 0.0,
+          "evidence": null,
+          "well_formed": false,
+          "use_allowed": false
+        },
+        "submitted_date": {
+          "value": null,
+          "confidence": 0.0,
+          "evidence": null
+        },
+        "accepted_date": {
+          "value": null,
+          "confidence": 0.0,
+          "evidence": null
+        },
+        "copyright_holder": {
+          "value": "FrancoAngeli",
+          "confidence": 0.97,
+          "evidence": null
+        },
+        "copyright_year": {
+          "value": null,
+          "confidence": 0.0,
+          "evidence": null
+        },
+        "license_url": {
+          "value": "http://creativecommons.org",
+          "confidence": 0.9,
+          "evidence": null
+        }
+      },
+      "comparisons": {
+        "title": {
+          "page_value": "App di self-control come strumenti formativi per un modello di digital wellness sul lavoro",
+          "pdf_value": null,
+          "preferred_source": "page",
+          "chosen_value": "App di self-control come strumenti formativi per un modello di digital wellness sul lavoro",
+          "confidence": 0.95,
+          "controversial": false,
+          "reason": "PDF non offre un valore utilizzabile."
+        },
+        "submitted_date": {
+          "page_value": "2026-07-06",
+          "pdf_value": null,
+          "preferred_source": "page",
+          "chosen_value": "2026-07-06",
+          "confidence": 0.95,
+          "controversial": false,
+          "reason": "PDF non offre un valore utilizzabile."
+        },
+        "accepted_date": {
+          "page_value": null,
+          "pdf_value": null,
+          "preferred_source": "none",
+          "chosen_value": null,
+          "confidence": 1.0,
+          "controversial": false,
+          "reason": "Valore assente in entrambe le fonti."
+        },
+        "copyright_holder": {
+          "page_value": "Excellence and Innovation in Learning and Teaching - Open Access",
+          "pdf_value": "FrancoAngeli",
+          "preferred_source": "pdf",
+          "chosen_value": "FrancoAngeli",
+          "confidence": 0.97,
+          "controversial": false,
+          "reason": "Il copyright dichiarato in prima pagina PDF è normalmente più affidabile della landing page; valori tipo autori sono sospetti."
+        },
+        "copyright_year": {
+          "page_value": "2026",
+          "pdf_value": null,
+          "preferred_source": "page",
+          "chosen_value": "2026",
+          "confidence": 0.95,
+          "controversial": false,
+          "reason": "PDF non offre un valore utilizzabile."
+        },
+        "license_url": {
+          "page_value": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+          "pdf_value": "http://creativecommons.org",
+          "preferred_source": "page",
+          "chosen_value": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+          "confidence": 0.9,
+          "controversial": false,
+          "reason": "L'URL di licenza della landing page è in genere più pulito; il PDF aiuta solo se la pagina è vuota."
+        }
+      },
+      "ai_raw": null
+    },
+    "conflict_log_temp_path": "C:\\dev\\SCRAPER\\EILT_2026_acquisizione\\tentativi\\23216\\20261207_192542_92fab8f4\\temp\\2499-507X\\23216\\2499-507X_23216.conflicts.json",
+    "locale_quality": {
+      "canonical_language_hint": {
+        "value": "it",
+        "source": "pdf:body_language_guess",
+        "hints": {
+          "pdf_body_language": "it",
+          "article_language": "it",
+          "internal_resource_language": "it",
+          "description_language_guess": "it"
+        }
+      },
+      "resource_language_normalisation": {
+        "original_article_language": "it",
+        "original_internal_language": "it",
+        "chosen_language": "it",
+        "chosen_source": "pdf:body_language_guess",
+        "note": "Resource language normalised after comparing metadata, literal content, and PDF/body-language hints."
+      },
+      "false_multilingual_literals_removed": {
+        "title_variants": [
+          {
+            "field": "title_variants",
+            "reason": "exact_duplicate_cross_language",
+            "dropped_lang": "en",
+            "kept_lang": "it",
+            "value_preview": "App di self-control come strumenti formativi per un modello di digital wellness sul lavoro",
+            "dropped_source": "locale:en_US:meta:citation_title",
+            "kept_source": "meta:citation_title"
+          },
+          {
+            "field": "title_variants",
+            "reason": "exact_duplicate_cross_language",
+            "dropped_lang": "en",
+            "kept_lang": "it",
+            "value_preview": "Self-control apps as training tools for a digital wellness model in the workplace",
+            "dropped_source": "meta:DC.Title.Alternative",
+            "kept_source": "locale:it_IT:meta:DC.Title.Alternative"
+          },
+          {
+            "field": "title_variants",
+            "reason": "exact_duplicate_cross_language",
+            "dropped_lang": "en",
+            "kept_lang": "it",
+            "value_preview": "Self-control apps as training tools for a digital wellness model in the workplace",
+            "dropped_source": "locale:en_US:meta:DC.Title",
+            "kept_source": "locale:it_IT:meta:DC.Title.Alternative"
+          }
+        ],
+        "descriptions": [
+          {
+            "field": "descriptions",
+            "reason": "exact_duplicate_cross_language",
+            "dropped_lang": "it",
+            "kept_lang": "en",
+            "value_preview": "Intensive smartphone use in the workplace leads to well-documented phenomena: distraction from notifications, reliance on the device as a strategy for emotional",
+            "dropped_source": "locale:it_IT:meta:DC.Description",
+            "kept_source": "meta:DC.Description"
+          },
+          {
+            "field": "descriptions",
+            "reason": "exact_duplicate_cross_language",
+            "dropped_lang": "en",
+            "kept_lang": "it",
+            "value_preview": "L’uso intensivo dello smartphone nel contesto lavorativo genera fenomeni ormai ben documentati: distrazione da notifiche, ricorso al dispositivo come strategia ",
+            "dropped_source": "locale:en_US:meta:DC.Description",
+            "kept_source": "meta:DC.Description"
+          }
+        ],
+        "subjects": []
+      }
+    }
+  }
+}

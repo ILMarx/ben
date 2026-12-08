@@ -1,0 +1,1037 @@
+{
+  "source_url": "https://journals.francoangeli.it/index.php/exioa/article/view/23214",
+  "scraped_at_utc": "2026-12-07T18:25:32Z",
+  "fetched_at_utc": "2026-12-07T18:25:32Z",
+  "source_mode": "live_url",
+  "source_html_sha256": "edbddf8bac483d95a82716e9b2fae5f6069d6996bdaeafb50d640af4f76cf4e1",
+  "extractor_version": "0.7.9",
+  "strategy": {
+    "mode": "metadata-first, deterministic, OpenAIRE-aligned export plus richer internal JSON",
+    "priority": [
+      "citation_* meta",
+      "DC.* meta",
+      "visible DOM fallback",
+      "explicit null/[]"
+    ],
+    "title_policy": "Single export title only. Multilingual or alternative titles are preserved in internal.title_variants.",
+    "language_policy": "dc:language is treated as the resource language. Multilingual metadata literal languages are tracked separately in internal.metadata_languages.",
+    "dates_policy": "Export dates are limited to Accepted, Available, Issued. Available falls back to Issued when absent. Submitted, Created and Modified stay in internal.internal_dates.",
+    "alternate_identifier_policy": "Internal article IDs are not exported as OpenAIRE alternateIdentifiers; they are preserved only in internal.article_ID/object_ID.",
+    "description_policy": "Preserve multilingual DC.Description entries when present.",
+    "files_policy": "citation_pdf_url is preferred for oaire:file/fulltext extraction; viewer URLs are deterministically converted to download URLs for internal PDF assets and local PDF saving.",
+    "references_policy": "All citation_reference values are preserved as supplemental data; no promotion to OpenAIRE relatedIdentifier.",
+    "warning_diagnostics_policy": "If enabled, warnings can trigger an advisory OpenAI call with automatic second attempt and user-controlled further retry loop; AI output is supplemental and never mutates extracted metadata automatically."
+  },
+  "article": {
+    "title": {
+      "datacite:title": "Artificial intelligence literacy development in preservice teachers through metacognitive reflection a mixed methods study",
+      "titleType": null,
+      "source": "EILT_Master_migrazione_SEMPLIFICATO.xlsx"
+    },
+    "creators": [
+      {
+        "sequence": 1,
+        "creatorName": "Gabriele Biagini",
+        "nameType": "Personal",
+        "givenName": "Gabriele",
+        "familyName": "Biagini",
+        "nameIdentifiers": [],
+        "affiliations": [
+          "University of Florence, Italy"
+        ],
+        "source": "meta:citation_author(+citation_author_institution/+citation_author_orcid)"
+      },
+      {
+        "sequence": 2,
+        "creatorName": "Maria Ranieri",
+        "nameType": "Personal",
+        "givenName": "Maria",
+        "familyName": "Ranieri",
+        "nameIdentifiers": [],
+        "affiliations": [
+          "University of Florence, Italy"
+        ],
+        "source": "meta:citation_author(+citation_author_institution/+citation_author_orcid)"
+      }
+    ],
+    "contributors": [],
+    "fundingReferences": [],
+    "alternateIdentifiers": [
+      {
+        "value": "https://journals.francoangeli.it/index.php/exioa/article/view/23214",
+        "alternateIdentifierType": "URL",
+        "source": "meta:citation_abstract_html_url"
+      }
+    ],
+    "relatedIdentifiers": [],
+    "dates": [
+      {
+        "value": "2026-07-21",
+        "dateType": "Available",
+        "source": "EILT_Master_migrazione_SEMPLIFICATO.xlsx"
+      },
+      {
+        "value": "2026-07-21",
+        "dateType": "Issued",
+        "source": "EILT_Master_migrazione_SEMPLIFICATO.xlsx"
+      },
+      {
+        "value": "2026-06-24",
+        "dateType": "Accepted",
+        "source": "EILT_Master_migrazione_SEMPLIFICATO.xlsx"
+      }
+    ],
+    "datesByType": {
+      "Available": "2026-07-21",
+      "Issued": "2026-07-21",
+      "Accepted": "2026-06-24"
+    },
+    "language": {
+      "value": "en",
+      "source": "EILT_Master_migrazione_SEMPLIFICATO.xlsx"
+    },
+    "publisher": {
+      "value": "FrancoAngeli.it",
+      "source": "dom:#customblock-publisher"
+    },
+    "resourceType": {
+      "value": "journal article",
+      "resourceTypeGeneral": "literature",
+      "uri": "http://purl.org/coar/resource_type/c_6501",
+      "source": "meta:DC.Type",
+      "local_article_type": "Saggi e ricerche"
+    },
+    "descriptions": [
+      {
+        "value": "This study examines how future teachers’ AI literacy develops throughout a four-module professional development program and how metacognitive reflection supports transformative learning. Sixty-three Italian teacher-learners produced short reflective diaries after each module. Using a convergent mixed-methods design, we integrated computational text analyses with qualitative coding to characterize change across cognitive, operational, critical, and ethical dimensions of AI literacy. Texts were pre-processed in Italian with spaCy (lemmatization and extended stopword filtering) and represented with TF-IDF to compute inter-section cosine similarity between phases and within-participant coherence; lexical diversity (type-token ratio), unsupervised topic modeling (LDA, k = 5), and sentiment scores complemented the analysis. Qualitative thematic analysis contextualized patterns with coder agreement and representative excerpts. Results indicate declining inter-diary similarity across modules alongside stable or rising within-participant coherence, suggesting cohort-level conceptual reorganization while individuals consolidate their understanding. Lexical diversity decreases modestly as vocabulary specializes; topic distributions shift from generic to practice-oriented themes; and sentiment evolves from uncertainty to more balanced, professionally grounded appraisals. Taken together, the findings portray a progression from initial ambiguity toward increasingly articulated AI literacy, linking computational signals with reflective evidence of transformation. We discuss implications for teacher-education curricula that aim to build sustainable, ethically aware AI capacities without presupposing technical backgrounds.",
+        "lang": "en",
+        "source": "EILT_Master_migrazione_SEMPLIFICATO.xlsx"
+      }
+    ],
+    "format": {
+      "value": "application/pdf",
+      "source": "meta:DC.Format"
+    },
+    "resourceIdentifier": {
+      "value": "10.3280/exioa1-2026oa23214",
+      "identifierType": "DOI",
+      "source": "EILT_Master_migrazione_SEMPLIFICATO.xlsx"
+    },
+    "accessRights": {
+      "value": "open access",
+      "rightsURI": "http://purl.org/coar/access_right/c_abf2",
+      "source": "dom:copyrightModal"
+    },
+    "source": {
+      "journal_title": "Excellence and Innovation in Learning and Teaching",
+      "journal_title_raw": "Excellence and Innovation in Learning and Teaching - Open Access",
+      "journal_title_source": "meta:citation_journal_title",
+      "journal_abbrev": "EXIOA",
+      "issn": "2499-507X",
+      "uri": "https://journals.francoangeli.it/index.php/exioa",
+      "volume": "11",
+      "issue": "1",
+      "source_string": "Excellence and Innovation in Learning and Teaching - Open Access",
+      "source_string_source": "meta:citation_journal_title",
+      "issue_year": "2026",
+      "issue_title": "Formazione superiore per competenze digitali e trasversali: approcci innovativi",
+      "issue_designation": "1",
+      "is_special_issue": false
+    },
+    "subjects": [
+      {
+        "value": "artificial intelligence",
+        "lang": "en",
+        "source": "EILT_Master_migrazione_SEMPLIFICATO.xlsx"
+      },
+      {
+        "value": "teacher education",
+        "lang": "en",
+        "source": "EILT_Master_migrazione_SEMPLIFICATO.xlsx"
+      },
+      {
+        "value": "transformative learning",
+        "lang": "en",
+        "source": "EILT_Master_migrazione_SEMPLIFICATO.xlsx"
+      },
+      {
+        "value": "metacognition",
+        "lang": "en",
+        "source": "EILT_Master_migrazione_SEMPLIFICATO.xlsx"
+      },
+      {
+        "value": "AI literacy",
+        "lang": "en",
+        "source": "EILT_Master_migrazione_SEMPLIFICATO.xlsx"
+      },
+      {
+        "value": "mixed methods",
+        "lang": "en",
+        "source": "EILT_Master_migrazione_SEMPLIFICATO.xlsx"
+      },
+      {
+        "value": "natural language processing",
+        "lang": "en",
+        "source": "EILT_Master_migrazione_SEMPLIFICATO.xlsx"
+      }
+    ],
+    "licenseCondition": {
+      "value": "Creative Commons Attribution - Non-Commercial - No Derivatives 4.0 License (CC BY-NC-ND 4.0)",
+      "uri": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+      "source": "EILT_Master_migrazione_SEMPLIFICATO.xlsx"
+    },
+    "copyright": {
+      "holder": "FrancoAngeli",
+      "holder_source": "EILT_Master_migrazione_SEMPLIFICATO.xlsx",
+      "year": 2026,
+      "year_source": "EILT_Master_migrazione_SEMPLIFICATO.xlsx"
+    },
+    "coverage": null,
+    "size": null,
+    "geoLocation": [],
+    "resourceVersion": null,
+    "files": [
+      {
+        "url": "https://journals.francoangeli.it/index.php/exioa/article/download/23214/4343",
+        "mimeType": "application/pdf",
+        "accessRightsURI": "http://purl.org/coar/access_right/c_abf2",
+        "objectType": "fulltext",
+        "source": "EILT_Master_migrazione_SEMPLIFICATO.xlsx"
+      }
+    ],
+    "citation": {
+      "citationTitle": "Excellence and Innovation in Learning and Teaching",
+      "citationVolume": "11",
+      "citationIssue": "1",
+      "citationStartPage": "5",
+      "citationEndPage": "24",
+      "citationEdition": null,
+      "citationConferencePlace": null,
+      "citationConferenceDate": null,
+      "citationString": "Biagini, G., & Ranieri, M. (2026). Artificial intelligence literacy development in preservice teachers through metacognitive reflection a mixed methods study. Excellence and Innovation in Learning and Teaching - Open Access , (1). https://doi.org/10.3280/exioa1-2026oa23214",
+      "articleTitleEcho": "Artificial intelligence literacy development in preservice teachers through metacognitive reflection a mixed methods study"
+    },
+    "audience": null,
+    "references": {
+      "items": [
+        "Akgun S., & Greenhow C. (2022). Artificial intelligence in education: Addressing ethical challenges in K-12 settings. AI and Ethics, 2(3): 431-440.",
+        "Ayanwale M. A., Adelana O. P., Molefi R. R., Adeeko O., & Ishola A. M. (2024). Examining artificial intelligence literacy among pre-service teachers for future classrooms. Computers and Education Open, 6, 100179.",
+        "Blei D. M., Ng A. Y., & Jordan M. I. (2003). Latent Dirichlet allocation. Journal of Machine Learning Research, 3: 993-1022.",
+        "Braun V., & Clarke V. (2006). Using thematic analysis in psychology. Qualitative Research in Psychology, 3(2): 77-101.",
+        "Brooks R. E., & Brooks A. K. (2024). An emerging transformative learning journey to foster sustainability leadership in professional development programs. Journal of Transformative Education. Doi: 10.1177/15413446241255909.",
+        "Casal-Otero L., Catala A., Fernández-Morante C., Taboada M., Cebreiro B., & Barro S. (2023). AI literacy in K-12: A systematic literature review. International Journal of STEM Education, 10(1), 29.",
+        "Creswell J. W., & Plano Clark V. L. (2011). Designing and conducting mixed methods research (2nd ed.). Sage Publications.",
+        "Devlin J., Chang M. W., Lee K., & Toutanova K. (2019). BERT: Pre-training of deep bidirectional transformers for language understanding. In Proceedings of NAACL-HLT (pp. 4171-4186).",
+        "Dilek M., Baran E., & Aleman E. (2025). AI literacy in teacher education: Empowering educators through critical co-discovery. Journal of Teacher Education, 76(1). Doi: 10.1177/00224871251325083.",
+        "Ding A. C. E., Shi L., Yang H., & Choi I. (2024). Enhancing teacher AI literacy and integration through different types of cases in teacher professional development. Computers and Education Open, 6, 100178.",
+        "Du H., Sun Y., Jiang H., Muhammad A., & Liu J. (2024). Exploring the effects of AI literacy in teacher learning: An empirical study. Humanities and Social Sciences Communications, 11, 559.",
+        "Ertmer P. A., & Ottenbreit-Leftwich A. T. (2010). Teacher technology change: How knowledge, confidence, beliefs, and culture intersect. Journal of Research on Technology in Education, 42(3), 255-284.",
+        "European Commission (2021). Digital Education Action Plan 2021-2027. Publications Office of the European Union.",
+        "Grover S., & Pea R. (2013). Computational thinking in K-12: A review of the state of the field. Educational Researcher, 42(1): 38-43.",
+        "Holmes W., Bialik M., & Fadel C. (2019). Artificial intelligence in education: Promises and implications for teaching and learning. Center for Curriculum Redesign.",
+        "Holmes W., Porayska-Pomsta K., Holstein K., Sutherland E., Baker T., Shum S. B., ... & Koedinger K. R. (2022). Ethics of AI in education: Towards a community-wide framework. International Journal of Artificial Intelligence in Education, 32(3): 504-526.",
+        "Kim C., Kim M. K., Lee C., Spector J. M., & DeMeester K. (2013). Teacher beliefs and technology integration. Teaching and Teacher Education, 29: 76-85.",
+        "Koehler M. J., Mishra P., Kereluik K., Shin T. S., & Graham C. R. (2014). The technological pedagogical content knowledge framework. In: Handbook of research on educational communications and technology (pp. 101-111). Springer.",
+        "Landis J. R., & Koch G. G. (1977). The measurement of observer agreement for categorical data. Biometrics, 33(1): 159-174.",
+        "Laupichler M. C., Aster A., Schirch J., & Raupach T. (2022). Artificial intelligence literacy in higher and adult education: A scoping literature review. Computers and Education: Artificial Intelligence, 3, 100101.",
+        "Lee D., Arnold M., Srivastava A., Plastow K., Strelan P., Ploeckl F., Lekkas D., & Palmer E. (2024). The impact of generative AI on higher education learning and teaching: A study of educators' perspectives. Computers and Education: Artificial Intelligence, 6, 100221.",
+        "Lipman M. (2003). Thinking in education (2nd ed.). Cambridge University Press.",
+        "Long D., & Magerko B. (2020). What is AI literacy? Competencies and design considerations. In: Proceedings of CHI 2020 (pp. 1-13).",
+        "Manning C. D., Raghavan P., & Schütze H. (2008). Introduction to information retrieval. Cambridge University Press.",
+        "McConnell T. J., Parker J. M., & Eberhardt J. (2019). Problem-based learning for responsive and transformative teacher professional development. Global Journal of Transformative Education, 1(1), 18-25.",
+        "Mezirow J. (1991). Transformative dimensions of adult learning. Jossey-Bass.",
+        "Mishra P., & Koehler M. J. (2006). Technological pedagogical content knowledge: A framework for teacher knowledge. Teachers College Record, 108(6): 1017-1054.",
+        "Moon J. A. (2006). Learning journals: A handbook for reflective practice and professional development (2nd ed.). Routledge.",
+        "Ng D. T. K., Leung J. K. L., Chu K. W. S., & Qiao M. S. (2021). AI literacy: Definition, teaching, evaluation and ethical issues. In: Proceedings of ITiCSE 2021 (pp. 504-509).",
+        "Röder M., Both A., & Hinneburg A. (2015). Exploring the space of topic coherence measures. In: Proceedings of WSDM (pp. 399-408).",
+        "Russell S., & Norvig P. (2020). Artificial intelligence: A modern approach (4th ed.). Pearson.",
+        "Salton G., & Buckley C. (1988). Term-weighting approaches in automatic text retrieval. Information Processing & Management, 24(5): 513-523.",
+        "Schön D. A. (1983). The reflective practitioner: How professionals think in action. Basic Books.",
+        "Su J., Zhong Y., & Ng D. T. K. (2022). A meta-review of literature on educational approaches for teaching AI at the K-12 levels in the Asia-Pacific region. Computers and Education: Artificial Intelligence, 3, 100065.",
+        "Tan Q., & Tang X. (2025). Unveiling AI literacy in K-12 education: A systematic literature review of empirical research. Interactive Learning Environments. Doi: 10.1080/10494820.2025.2482586.",
+        "Taylor E. W. (2008). Transformative learning theory. New Directions for Adult and Continuing Education, (119): 5-15.",
+        "Touretzky D., Gardner-McCune C., Martin F., & Seehorn D. (2019). Envisioning AI for K-12: What should every child know about AI? In: Proceedings of AAAI (Vol. 33, pp. 9795-9799).",
+        "Tuomi I. (2018). The impact of artificial intelligence on learning, teaching, and education. Publications Office of the European Union.",
+        "UNESCO (2019). Beijing consensus on artificial intelligence and education. United Nations Educational, Scientific and Cultural Organization.",
+        "Walter Y. (2024). Embracing the future of Artificial Intelligence in the classroom: The relevance of AI literacy, prompt engineering, and critical thinking in modern education. International Journal of Educational Technology in Higher Education, 21, 15.",
+        "Wang B., Rau P. L. P., & Yuan T. (2023). Measuring user competence in using artificial intelligence: Validity and reliability of artificial intelligence literacy scale. Behaviour & Information Technology, 42(9): 1324-1337.",
+        "Wing J. M. (2006). Computational thinking. Communications of the ACM, 49(3): 33-35.",
+        "Yim I. H. Y. (2024). A critical review of teaching and learning artificial intelligence (AI) literacy: Developing an intelligence-based AI literacy framework for primary school education. Computers and Education Open, 5, 100162.",
+        "Yim I. H. Y., & Wegerif . (2024). Teachers’ perceptions, attitudes, and acceptance of artificial intelligence (AI) educational learning tools: An exploratory study on AI literacy for young students. Future in Educational Research, 2(1), e65.",
+        "Zawacki-Richter O., Marín V. I., Bond M., & Gouverneur F. (2019). Systematic review of research on artificial intelligence applications in higher education. International Journal of Educational Technology in Higher Education, 16(1): 1-27.",
+        "Zipf G. K. (1949). Human behavior and the principle of least effort. Addison-Wesley."
+      ],
+      "count": 46,
+      "source": "meta:citation_reference"
+    }
+  },
+  "internal": {
+    "object_ID": "2499-507X_23214",
+    "article_ID": "23214",
+    "slug": "23214",
+    "journal_key": "2499-507X",
+    "raw_identifiers": {
+      "DC.Identifier": "23214",
+      "url_slug": "23214"
+    },
+    "resource_language": "en",
+    "title_variants": [
+      {
+        "value": "Artificial intelligence literacy development in preservice teachers through metacognitive reflection a mixed methods study",
+        "lang": "en",
+        "role": "main",
+        "source": "EILT_Master_migrazione_SEMPLIFICATO.xlsx"
+      }
+    ],
+    "metadata_languages": {
+      "resource_language": "en",
+      "title_literal_languages": [
+        "en"
+      ],
+      "description_literal_languages": [
+        "en"
+      ],
+      "subject_literal_languages_raw": [
+        "en"
+      ],
+      "all_literal_languages": [
+        "en"
+      ]
+    },
+    "internal_dates": {
+      "submitted": "2026-04-16",
+      "accepted": "2026-06-24",
+      "created": "2026-07-21",
+      "modified": "2026-07-21",
+      "issued": "2026-07-21",
+      "available": "2026-07-21",
+      "submitted_page": "2026-07-06",
+      "submitted_pdf": null,
+      "accepted_page": null,
+      "accepted_pdf": null
+    },
+    "resolved_metadata": {
+      "title": {
+        "field": "title",
+        "page_value": "Artificial intelligence literacy development in preservice teachers through metacognitive reflection a mixed methods study",
+        "pdf_value": null,
+        "chosen_value": "Artificial intelligence literacy development in preservice teachers through metacognitive reflection a mixed methods study",
+        "chosen_source": "page",
+        "discrepancy": true,
+        "ai_reason": "PDF non offre un valore utilizzabile.",
+        "confidence": 0.95,
+        "controversial": false
+      },
+      "submitted": {
+        "field": "submitted_date",
+        "page_value": "2026-07-06",
+        "pdf_value": null,
+        "chosen_value": "2026-07-06",
+        "chosen_source": "page",
+        "discrepancy": true,
+        "ai_reason": "PDF non offre un valore utilizzabile.",
+        "confidence": 0.95,
+        "controversial": false
+      },
+      "accepted": {
+        "field": "accepted_date",
+        "page_value": null,
+        "pdf_value": null,
+        "chosen_value": null,
+        "chosen_source": "none",
+        "discrepancy": false,
+        "ai_reason": "Valore assente in entrambe le fonti.",
+        "confidence": 1.0,
+        "controversial": false
+      },
+      "copyright_holder": {
+        "field": "copyright_holder",
+        "page_value": "Excellence and Innovation in Learning and Teaching - Open Access",
+        "pdf_value": "FrancoAngeli",
+        "chosen_value": "FrancoAngeli",
+        "chosen_source": "pdf",
+        "discrepancy": true,
+        "ai_reason": "Il copyright dichiarato in prima pagina PDF è normalmente più affidabile della landing page; valori tipo autori sono sospetti.",
+        "confidence": 0.97,
+        "controversial": false
+      },
+      "copyright_year": {
+        "field": "copyright_year",
+        "page_value": "2026",
+        "pdf_value": null,
+        "chosen_value": "2026",
+        "chosen_source": "page",
+        "discrepancy": true,
+        "ai_reason": "PDF non offre un valore utilizzabile.",
+        "confidence": 0.95,
+        "controversial": false
+      },
+      "license_url": {
+        "field": "license_url",
+        "page_value": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+        "pdf_value": "http://creativecommons.org",
+        "chosen_value": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+        "chosen_source": "page",
+        "discrepancy": true,
+        "ai_reason": "L'URL di licenza della landing page è in genere più pulito; il PDF aiuta solo se la pagina è vuota.",
+        "confidence": 0.9,
+        "controversial": false
+      }
+    },
+    "pdf_assets": {
+      "viewer_url": "https://journals.francoangeli.it/index.php/exioa/article/view/23214/4343",
+      "effective_download_url": "https://journals.francoangeli.it/index.php/exioa/article/download/23214/4343",
+      "local_relative_path": "2499-507X_23214.pdf",
+      "saved": true,
+      "sha256": "649e01debbc15d2b8b8018d07fcec6e809d7170b0962ca8d791014346a8047a6",
+      "mimeType": "application/pdf",
+      "http_status": 200,
+      "size_bytes": 888071,
+      "source": "meta:citation_pdf_url",
+      "error": null
+    },
+    "ben_editorial_issue": {
+      "year": "2026",
+      "volume": "11",
+      "issue": "1",
+      "ojs_issue_id": "1713",
+      "is_special_issue": false,
+      "issue_designation": "1",
+      "issue_id": "2026-v11-n1",
+      "issue_label": "Vol. 11, No. 1 (2026)",
+      "issue_title": "Formazione superiore per competenze digitali e trasversali: approcci innovativi",
+      "issue_url": "https://journals.francoangeli.it/index.php/exioa/issue/view/1713"
+    },
+    "ben_migration_v3": {
+      "master": "EILT_Master_migrazione_SEMPLIFICATO.xlsx",
+      "master_sha256": "26a1eed130be7be16621597eab028fe615871809f14fa339ff2bb84c3e1fc5e5",
+      "source_json_sha256": "86838de49c38c1203555197ff46da5c1c91f552ba130d7947adf7a5a55acb960",
+      "generated_at_utc": "2026-12-08T12:53:55Z",
+      "original_title": "Artificial intelligence literacy development in preservice teachers through metacognitive reflection a mixed methods study",
+      "original_citation": "Biagini, G., & Ranieri, M. (2026). Artificial intelligence literacy development in preservice teachers through metacognitive reflection a mixed methods study. Excellence and Innovation in Learning and Teaching - Open Access , (1). https://doi.org/10.3280/exioa1-2026oa23214",
+      "title_language": "en",
+      "notes": "2026: metadati dal JSON originale; date e pagine verificate nei PDF (pagine fisiche 1–2 e sequenza marginale). Volume 11 inferito dalla serie annuale; fascicolo da censimento. Vedere Conflitti e registro EILT_2026_verificato.json.",
+      "bilingual_provenance": "{\"Titolo EN\":\"JSON originale: article/title/descriptions/subjects\",\"Abstract EN\":\"JSON originale: article/title/descriptions/subjects\",\"Keywords EN\":\"JSON originale: article/title/descriptions/subjects\"}",
+      "source_validation": {
+        "openaire_profile": {
+          "schema_loaded": true,
+          "schema_profile_name": "OpenAIRE Guidelines for Literature Repository Managers v4.0.0",
+          "missing_mandatory": [],
+          "compatibility_notes": [],
+          "notes": [
+            "Validation is limited to high-confidence mandatory field presence checks and export-profile compatibility checks.",
+            "The JSON may retain richer internal data outside the direct OpenAIRE export slice."
+          ]
+        },
+        "internal_output_schema": {
+          "schema_loaded": true,
+          "validator_available": true,
+          "valid": true,
+          "errors": [],
+          "schema_title": "SEA OJS/OpenAIRE extractor output profile v2.0",
+          "notes": []
+        }
+      },
+      "policy": "Reviewed Excel fields override extracted fields, including empty optional fields. Raw extraction evidence and earlier resolution logs are historical, not current validation."
+    }
+  },
+  "validation": {
+    "openaire_profile": {
+      "schema_loaded": false,
+      "notes": [
+        "Historical source validation retained in internal.ben_migration_v3; no fresh OpenAIRE validation claimed."
+      ]
+    },
+    "internal_output_schema": {
+      "schema_loaded": true,
+      "validator_available": true,
+      "valid": true,
+      "errors": [],
+      "schema_title": "SEA OJS/OpenAIRE extractor output profile v2.0",
+      "notes": [
+        "Validated during BEN migration against bundled schema v2."
+      ]
+    }
+  },
+  "unmapped": {
+    "raw_meta_snapshot": {
+      "citation_journal_title": [
+        "Excellence and Innovation in Learning and Teaching - Open Access"
+      ],
+      "citation_journal_abbrev": [
+        "EXIOA"
+      ],
+      "citation_issn": [
+        "2499-507X"
+      ],
+      "citation_author": [
+        "Gabriele Biagini",
+        "Maria Ranieri"
+      ],
+      "citation_author_institution": [
+        "University of Florence, Italy",
+        "University of Florence, Italy"
+      ],
+      "citation_author_orcid": [],
+      "citation_title": [
+        "Artificial intelligence literacy development in preservice teachers through metacognitive reflection a mixed methods study"
+      ],
+      "citation_language": [
+        "en"
+      ],
+      "citation_date": [
+        "2026/07/21"
+      ],
+      "citation_volume": [],
+      "citation_issue": [
+        "1"
+      ],
+      "citation_doi": [
+        "10.3280/exioa1-2026oa23214"
+      ],
+      "citation_abstract_html_url": [
+        "https://journals.francoangeli.it/index.php/exioa/article/view/23214"
+      ],
+      "citation_keywords": [
+        "artificial intelligence",
+        "teacher education",
+        "transformative learning",
+        "metacognition",
+        "AI literacy",
+        "mixed methods",
+        "natural language processing"
+      ],
+      "citation_pdf_url": [
+        "https://journals.francoangeli.it/index.php/exioa/article/download/23214/4343"
+      ],
+      "citation_reference_count": 46,
+      "DC.Date.created": [
+        "2026-07-21"
+      ],
+      "DC.Date.dateSubmitted": [
+        "2026-07-06"
+      ],
+      "DC.Date.issued": [
+        "2026-07-21"
+      ],
+      "DC.Date.modified": [
+        "2026-07-21"
+      ],
+      "DC.Description_count": 2,
+      "DC.Format": [
+        "application/pdf"
+      ],
+      "DC.Identifier": [
+        "23214"
+      ],
+      "DC.Identifier.DOI": [
+        "10.3280/exioa1-2026oa23214"
+      ],
+      "DC.Identifier.URI": [
+        "https://journals.francoangeli.it/index.php/exioa/article/view/23214"
+      ],
+      "DC.Language": [
+        "en"
+      ],
+      "DC.Rights": [
+        "Copyright (c) 2026 Excellence and Innovation in Learning and Teaching - Open Access",
+        ""
+      ],
+      "DC.Source": [
+        "Excellence and Innovation in Learning and Teaching - Open Access"
+      ],
+      "DC.Source.ISSN": [
+        "2499-507X"
+      ],
+      "DC.Source.Volume": [],
+      "DC.Source.Issue": [
+        "1"
+      ],
+      "DC.Subject_count": 7,
+      "DC.Title": [
+        "Artificial intelligence literacy development in preservice teachers through metacognitive reflection a mixed methods study"
+      ],
+      "DC.Title.Alternative": [
+        "Artificial intelligence literacy development in preservice teachers through metacognitive reflection a mixed methods study"
+      ],
+      "DC.Type": [
+        "Text.Serial.Journal"
+      ],
+      "DC.Type.articleType": [
+        "Saggi e ricerche"
+      ]
+    },
+    "creator_raw": {
+      "citation_author": [
+        "Gabriele Biagini",
+        "Maria Ranieri"
+      ],
+      "citation_author_institution": [
+        "University of Florence, Italy",
+        "University of Florence, Italy"
+      ],
+      "citation_author_orcid": [],
+      "DC.Creator.PersonalName": [
+        "Gabriele Biagini",
+        "Maria Ranieri"
+      ]
+    },
+    "description_raw": {
+      "DC.Description": [
+        {
+          "content": "This study examines how future teachers’ AI literacy develops throughout a four-module professional development program and how metacognitive reflection supports transformative learning. Sixty-three Italian teacher-learners produced short reflective diaries after each module. Using a convergent mixed-methods design, we integrated computational text analyses with qualitative coding to characterize change across cognitive, operational, critical, and ethical dimensions of AI literacy. Texts were pre-processed in Italian with spaCy (lemmatization and extended stopword filtering) and represented with TF-IDF to compute inter-section cosine similarity between phases and within-participant coherence; lexical diversity (type-token ratio), unsupervised topic modeling (LDA, k = 5), and sentiment scores complemented the analysis. Qualitative thematic analysis contextualized patterns with coder agreement and representative excerpts. Results indicate declining inter-diary similarity across modules alongside stable or rising within-participant coherence, suggesting cohort-level conceptual reorganization while individuals consolidate their understanding. Lexical diversity decreases modestly as vocabulary specializes; topic distributions shift from generic to practice-oriented themes; and sentiment evolves from uncertainty to more balanced, professionally grounded appraisals. Taken together, the findings portray a progression from initial ambiguity toward increasingly articulated AI literacy, linking computational signals with reflective evidence of transformation. We discuss implications for teacher-education curricula that aim to build sustainable, ethically aware AI capacities without presupposing technical backgrounds.",
+          "attrs": {
+            "name": "DC.Description",
+            "xml:lang": "en",
+            "content": "This study examines how future teachers’ AI literacy develops throughout a four-module professional development program and how metacognitive reflection supports transformative learning. Sixty-three Italian teacher-learners produced short reflective diaries after each module. Using a convergent mixed-methods design, we integrated computational text analyses with qualitative coding to characterize change across cognitive, operational, critical, and ethical dimensions of AI literacy. Texts were pre-processed in Italian with spaCy (lemmatization and extended stopword filtering) and represented with TF-IDF to compute inter-section cosine similarity between phases and within-participant coherence; lexical diversity (type-token ratio), unsupervised topic modeling (LDA, k = 5), and sentiment scores complemented the analysis. Qualitative thematic analysis contextualized patterns with coder agreement and representative excerpts. Results indicate declining inter-diary similarity across modules alongside stable or rising within-participant coherence, suggesting cohort-level conceptual reorganization while individuals consolidate their understanding. Lexical diversity decreases modestly as vocabulary specializes; topic distributions shift from generic to practice-oriented themes; and sentiment evolves from uncertainty to more balanced, professionally grounded appraisals. Taken together, the findings portray a progression from initial ambiguity toward increasingly articulated AI literacy, linking computational signals with reflective evidence of transformation. We discuss implications for teacher-education curricula that aim to build sustainable, ethically aware AI capacities without presupposing technical backgrounds."
+          }
+        },
+        {
+          "content": "This study examines how future teachers’ AI literacy develops throughout a four-module professional development program and how metacognitive reflection supports transformative learning. Sixty-three Italian teacher-learners produced short reflective diaries after each module. Using a convergent mixed-methods design, we integrated computational text analyses with qualitative coding to characterize change across cognitive, operational, critical, and ethical dimensions of AI literacy. Texts were pre-processed in Italian with spaCy (lemmatization and extended stopword filtering) and represented with TF-IDF to compute inter-section cosine similarity between phases and within-participant coherence; lexical diversity (type-token ratio), unsupervised topic modeling (LDA, k = 5), and sentiment scores complemented the analysis. Qualitative thematic analysis contextualized patterns with coder agreement and representative excerpts. Results indicate declining inter-diary similarity across modules alongside stable or rising within-participant coherence, suggesting cohort-level conceptual reorganization while individuals consolidate their understanding. Lexical diversity decreases modestly as vocabulary specializes; topic distributions shift from generic to practice-oriented themes; and sentiment evolves from uncertainty to more balanced, professionally grounded appraisals. Taken together, the findings portray a progression from initial ambiguity toward increasingly articulated AI literacy, linking computational signals with reflective evidence of transformation. We discuss implications for teacher-education curricula that aim to build sustainable, ethically aware AI capacities without presupposing technical backgrounds.",
+          "attrs": {
+            "name": "DC.Description",
+            "xml:lang": "it",
+            "content": "This study examines how future teachers’ AI literacy develops throughout a four-module professional development program and how metacognitive reflection supports transformative learning. Sixty-three Italian teacher-learners produced short reflective diaries after each module. Using a convergent mixed-methods design, we integrated computational text analyses with qualitative coding to characterize change across cognitive, operational, critical, and ethical dimensions of AI literacy. Texts were pre-processed in Italian with spaCy (lemmatization and extended stopword filtering) and represented with TF-IDF to compute inter-section cosine similarity between phases and within-participant coherence; lexical diversity (type-token ratio), unsupervised topic modeling (LDA, k = 5), and sentiment scores complemented the analysis. Qualitative thematic analysis contextualized patterns with coder agreement and representative excerpts. Results indicate declining inter-diary similarity across modules alongside stable or rising within-participant coherence, suggesting cohort-level conceptual reorganization while individuals consolidate their understanding. Lexical diversity decreases modestly as vocabulary specializes; topic distributions shift from generic to practice-oriented themes; and sentiment evolves from uncertainty to more balanced, professionally grounded appraisals. Taken together, the findings portray a progression from initial ambiguity toward increasingly articulated AI literacy, linking computational signals with reflective evidence of transformation. We discuss implications for teacher-education curricula that aim to build sustainable, ethically aware AI capacities without presupposing technical backgrounds."
+          }
+        }
+      ],
+      "citation_abstract": null
+    },
+    "subject_raw": {
+      "citation_keywords": [
+        {
+          "content": "artificial intelligence",
+          "attrs": {
+            "name": "citation_keywords",
+            "xml:lang": "it",
+            "content": "artificial intelligence"
+          }
+        },
+        {
+          "content": "teacher education",
+          "attrs": {
+            "name": "citation_keywords",
+            "xml:lang": "it",
+            "content": "teacher education"
+          }
+        },
+        {
+          "content": "transformative learning",
+          "attrs": {
+            "name": "citation_keywords",
+            "xml:lang": "it",
+            "content": "transformative learning"
+          }
+        },
+        {
+          "content": "metacognition",
+          "attrs": {
+            "name": "citation_keywords",
+            "xml:lang": "it",
+            "content": "metacognition"
+          }
+        },
+        {
+          "content": "AI literacy",
+          "attrs": {
+            "name": "citation_keywords",
+            "xml:lang": "it",
+            "content": "AI literacy"
+          }
+        },
+        {
+          "content": "mixed methods",
+          "attrs": {
+            "name": "citation_keywords",
+            "xml:lang": "it",
+            "content": "mixed methods"
+          }
+        },
+        {
+          "content": "natural language processing",
+          "attrs": {
+            "name": "citation_keywords",
+            "xml:lang": "it",
+            "content": "natural language processing"
+          }
+        }
+      ],
+      "DC.Subject": []
+    },
+    "file_raw": {
+      "items": [
+        {
+          "url": "https://journals.francoangeli.it/index.php/exioa/article/download/23214/4343",
+          "mimeType": "application/pdf",
+          "accessRightsURI": "http://purl.org/coar/access_right/c_abf2",
+          "objectType": "fulltext",
+          "source": "meta:citation_pdf_url"
+        }
+      ],
+      "raw_pdf_url": "https://journals.francoangeli.it/index.php/exioa/article/download/23214/4343",
+      "raw_dom_pdf_url": "https://journals.francoangeli.it/index.php/exioa/article/view/23214/4343",
+      "viewer_url": "https://journals.francoangeli.it/index.php/exioa/article/view/23214/4343",
+      "effective_download_url": "https://journals.francoangeli.it/index.php/exioa/article/download/23214/4343",
+      "raw_dc_format": "application/pdf",
+      "effective_source": "meta:citation_pdf_url"
+    },
+    "pdf_editorial_dates": {
+      "submitted_pdf": null,
+      "accepted_pdf": null,
+      "copyright_holder_pdf": "FrancoAngeli",
+      "copyright_year_pdf": null,
+      "license_url_pdf": "http://creativecommons.org",
+      "embedded_metadata": {
+        "title": null,
+        "author": null,
+        "subject": null,
+        "creator": "Adobe InDesign CS6 (Macintosh)",
+        "producer": "Adobe PDF Library 10.0.1",
+        "keywords": null,
+        "creation_date": "2026-07-21",
+        "mod_date": "2026-07-21"
+      },
+      "front_text_excerpt": "Saggi e ricerche Excellence and Innovation in Learning and Teaching (ISSNe 2499-507X), 2026, 1 Doi: 10.3280/exioa1-2026oa23214 Artificial intelligence l iteracy development in preservice teachers through metacognitive reflection a mixed methods study Gabriele Biagini*, Maria Ranieri^ Abstract This study examines how future teachers’ AI literacy develops throughout a four-module professional developmen t program and how metacognitive reflection supports transformative learning. Sixty-three Italian teacher-learners produced short reflective diaries after each module. Using a convergent mixed- methods design, we integrated comput ational text analyses with qualitative coding to characterize change across cognitive, operational, critical, and ethical dimensions of AI literacy. Texts were pre-processed in Italian with spaCy (lemmatization and extended stopword filtering) and represented with TF-IDF to compute inter-section cosine sim ilarity between phases and within- participant coherence; lexical diversity (type-token ratio), unsupervised topic modeling (LDA, k = 5), and sentiment scores complemented the analysis. Qualitative thematic analysis contextualized patterns with coder agreement and representative excerpts. Results indicate declining inter-diary similarity across modules alongside stable or rising with in-participant coherence, suggesting cohort-level conceptual reorganization while individuals consolidate their understanding. Lexical diversity decreases modestly as vocabulary specializes; topic distributions shift from generic to practice-oriented themes; and sentiment * University of Florence, Florence, Italy. Corresponding author, e-mail:gabriele.biagini@unifi.it. ^ University of Florence, Florence, Italy. E-mail: maria.ranieri@unifi.it. The submission is the product of the joined effort of all authors. The shared aspects of the work, including conceptualisation, methodology, and manuscript development, were carried out jointly by all authors. It is also possible to attribute the following contributions to Gabriele Biagini: Software, Formal Analysis, Investigation, Data Curation, Writing – Original Draft, Visualisation; and to Maria Ranieri: Validation, Resources, Wr iting – Review & Editing, Supervision, Project Administration. We wish to express our sincere gratitude to th e pre-service teachers who participated in this study. Their thoughtful engagement and deep refle ctions were invaluable and formed the foundation of this research. We would also like to thank our colleagues at the University of Florence for their feedback during the preliminary stages of this work. Copyright © FrancoAngeli This work is released under Creative Commons Attribution - Non-Commercial – No Derivatives License. For terms and conditions of usage please see: http://creativecommons.org",
+      "source": "C:\\dev\\SCRAPER\\EILT_2026_acquisizione\\tentativi\\23214\\20261207_192531_888aee78\\output\\2499-507X\\23214\\2499-507X_23214.pdf",
+      "error": null
+    },
+    "page_rights": {
+      "copyright_holder_page": "Excellence and Innovation in Learning and Teaching - Open Access",
+      "copyright_year_page": 2026,
+      "raw_dc_rights": [
+        "Copyright (c) 2026 Excellence and Innovation in Learning and Teaching - Open Access"
+      ]
+    },
+    "resolution_log": {
+      "title": {
+        "field": "title",
+        "page_value": "Artificial intelligence literacy development in preservice teachers through metacognitive reflection a mixed methods study",
+        "pdf_value": null,
+        "chosen_value": "Artificial intelligence literacy development in preservice teachers through metacognitive reflection a mixed methods study",
+        "chosen_source": "page",
+        "discrepancy": true,
+        "ai_reason": "PDF non offre un valore utilizzabile.",
+        "confidence": 0.95,
+        "controversial": false
+      },
+      "submitted": {
+        "field": "submitted_date",
+        "page_value": "2026-07-06",
+        "pdf_value": null,
+        "chosen_value": "2026-07-06",
+        "chosen_source": "page",
+        "discrepancy": true,
+        "ai_reason": "PDF non offre un valore utilizzabile.",
+        "confidence": 0.95,
+        "controversial": false
+      },
+      "accepted": {
+        "field": "accepted_date",
+        "page_value": null,
+        "pdf_value": null,
+        "chosen_value": null,
+        "chosen_source": "none",
+        "discrepancy": false,
+        "ai_reason": "Valore assente in entrambe le fonti.",
+        "confidence": 1.0,
+        "controversial": false
+      },
+      "copyright_holder": {
+        "field": "copyright_holder",
+        "page_value": "Excellence and Innovation in Learning and Teaching - Open Access",
+        "pdf_value": "FrancoAngeli",
+        "chosen_value": "FrancoAngeli",
+        "chosen_source": "pdf",
+        "discrepancy": true,
+        "ai_reason": "Il copyright dichiarato in prima pagina PDF è normalmente più affidabile della landing page; valori tipo autori sono sospetti.",
+        "confidence": 0.97,
+        "controversial": false
+      },
+      "copyright_year": {
+        "field": "copyright_year",
+        "page_value": "2026",
+        "pdf_value": null,
+        "chosen_value": "2026",
+        "chosen_source": "page",
+        "discrepancy": true,
+        "ai_reason": "PDF non offre un valore utilizzabile.",
+        "confidence": 0.95,
+        "controversial": false
+      },
+      "license_url": {
+        "field": "license_url",
+        "page_value": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+        "pdf_value": "http://creativecommons.org",
+        "chosen_value": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+        "chosen_source": "page",
+        "discrepancy": true,
+        "ai_reason": "L'URL di licenza della landing page è in genere più pulito; il PDF aiuta solo se la pagina è vuota.",
+        "confidence": 0.9,
+        "controversial": false
+      }
+    },
+    "pdf_ai_resolution": null,
+    "raw_dc_rights": [
+      "Copyright (c) 2026 Excellence and Innovation in Learning and Teaching - Open Access"
+    ],
+    "tdm_notice": "FrancoAngeli - All rights for Text and Data Mining (TDM), AI training, and all similar technologies are reserved.",
+    "dc_context": {
+      "dc_type": "Text.Serial.Journal",
+      "dc_article_type": "Saggi e ricerche",
+      "meta_generator": "Open Journal Systems 3.3.0.16"
+    },
+    "html_title": "Artificial intelligence literacy development in preservice teachers through metacognitive reflection a mixed methods study | Excellence and Innovation in Learning and Teaching - Open Access",
+    "warnings": [],
+    "warning_objects": [],
+    "ai_diagnostics": null,
+    "transport": {
+      "requested_url": "https://journals.francoangeli.it/index.php/exioa/article/view/23214",
+      "final_url": "https://journals.francoangeli.it/index.php/exioa/article/view/23214",
+      "http_status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "last_modified_header": null,
+      "etag_header": null,
+      "retrieved_at_utc": "2026-12-07T18:25:32Z"
+    },
+    "schema_profile_name": "OpenAIRE Guidelines for Literature Repository Managers v4.0.0",
+    "internal_schema_title": "SEA OJS/OpenAIRE extractor output profile v2.0",
+    "locale_sweep": {
+      "enabled": true,
+      "generated_at_utc": "2026-12-07T18:25:33Z",
+      "variants": [
+        {
+          "locale": "en_US",
+          "lang": "en",
+          "status": "ok",
+          "set_locale_url": "https://journals.francoangeli.it/index.php/exioa/user/setLocale/en_US?source=%2Findex.php%2Fexioa%2Farticle%2Fview%2F23214",
+          "final_url": "https://journals.francoangeli.it/index.php/exioa/article/view/23214",
+          "added_titles": 0,
+          "added_descriptions": 0,
+          "added_subjects": 7,
+          "raw_counts": {
+            "title_variants": 1,
+            "descriptions": 1,
+            "subjects": 7
+          }
+        },
+        {
+          "locale": "it_IT",
+          "lang": "it",
+          "status": "ok",
+          "set_locale_url": "https://journals.francoangeli.it/index.php/exioa/user/setLocale/it_IT?source=%2Findex.php%2Fexioa%2Farticle%2Fview%2F23214",
+          "final_url": "https://journals.francoangeli.it/index.php/exioa/article/view/23214",
+          "added_titles": 1,
+          "added_descriptions": 1,
+          "added_subjects": 0,
+          "raw_counts": {
+            "title_variants": 1,
+            "descriptions": 1,
+            "subjects": 7
+          }
+        }
+      ],
+      "policy": "Localized OJS pages are harvested through /user/setLocale links. Literal fields from localized pages are added as candidates for titles, descriptions, and subjects; hard bibliographic fields are not overwritten by locale sweep."
+    },
+    "pdf_compare_temp_path": "C:\\dev\\SCRAPER\\EILT_2026_acquisizione\\tentativi\\23214\\20261207_192531_888aee78\\temp\\2499-507X\\23214\\2499-507X_23214.pdf_compare.json",
+    "pdf_first_page_merge": {
+      "generated_at_utc": "2026-12-07T18:25:35Z",
+      "source_pdf_path": "C:\\dev\\SCRAPER\\EILT_2026_acquisizione\\tentativi\\23214\\20261207_192531_888aee78\\output\\2499-507X\\23214\\2499-507X_23214.pdf",
+      "mode": "rule_based_pdf_merge",
+      "page_candidates": {
+        "title": "Artificial intelligence literacy development in preservice teachers through metacognitive reflection a mixed methods study",
+        "submitted_date": "2026-07-06",
+        "accepted_date": null,
+        "copyright_holder": "Excellence and Innovation in Learning and Teaching - Open Access",
+        "copyright_year": "2026",
+        "license_url": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+        "publisher": "FrancoAngeli.it",
+        "journal_title": "Excellence and Innovation in Learning and Teaching - Open Access",
+        "resource_language": "en",
+        "creator_names": [
+          "Gabriele Biagini",
+          "Maria Ranieri"
+        ]
+      },
+      "pdf_first_page": {
+        "pdf_path": "C:\\dev\\SCRAPER\\EILT_2026_acquisizione\\tentativi\\23214\\20261207_192531_888aee78\\output\\2499-507X\\23214\\2499-507X_23214.pdf",
+        "generated_at_utc": "2026-12-07T18:25:34Z",
+        "reader_available": true,
+        "embedded_metadata": {
+          "title": null,
+          "author": null,
+          "subject": null,
+          "creator": "Adobe InDesign CS6 (Macintosh)",
+          "producer": "Adobe PDF Library 10.0.1",
+          "keywords": null,
+          "creation_date": "2026-07-21",
+          "mod_date": "2026-07-21"
+        },
+        "front_text_excerpt": "Saggi e ricerche Excellence and Innovation in Learning and Teaching (ISSNe 2499-507X), 2026, 1 Doi: 10.3280/exioa1-2026oa23214 Artificial intelligence l iteracy development in preservice teachers through metacognitive reflection a mixed methods study Gabriele Biagini*, Maria Ranieri^ Abstract This study examines how future teachers’ AI literacy develops throughout a four-module professional developmen t program and how metacognitive reflection supports transformative learning. Sixty-three Italian teacher-learners produced short reflective diaries after each module. Using a convergent mixed- methods design, we integrated comput ational text analyses with qualitative coding to characterize change across cognitive, operational, critical, and ethical dimensions of AI literacy. Texts were pre-processed in Italian with spaCy (lemmatization and extended stopword filtering) and represented with TF-IDF to compute inter-section cosine sim ilarity between phases and within- participant coherence; lexical diversity (type-token ratio), unsupervised topic modeling (LDA, k = 5), and sentiment scores complemented the analysis. Qualitative thematic analysis contextualized patterns with coder agreement and representative excerpts. Results indicate declining inter-diary similarity across modules alongside stable or rising with in-participant coherence, suggesting cohort-level conceptual reorganization while individuals consolidate their understanding. Lexical diversity decreases modestly as vocabulary specializes; topic distributions shift from generic to practice-oriented themes; and sentiment * University of Florence, Florence, Italy. Corresponding author, e-mail:gabriele.biagini@unifi.it. ^ University of Florence, Florence, Italy. E-mail: maria.ranieri@unifi.it. The submission is the product of the joined effort of all authors. The shared aspects of the work, including conceptualisation, methodology, and manuscript development, were carried out jointly by all authors. It is also possible to attribute the following contributions to Gabriele Biagini: Software, Formal Analysis, Investigation, Data Curation, Writing – Original Draft, Visualisation; and to Maria Ranieri: Validation, Resources, Wr iting – Review & Editing, Supervision, Project Administration. We wish to express our sincere gratitude to th e pre-service teachers who participated in this study. Their thoughtful engagement and deep refle ctions were invaluable and formed the foundation of this research. We would also like to thank our colleagues at the University of Florence for their feedback during the preliminary stages of this work. Copyright © FrancoAngeli This work is released under Creative Commons Attribution - Non-Commercial – No Derivatives License. For terms and conditions of usage please see: http://creativecommons.org",
+        "body_language_sample_page": 3,
+        "body_text_excerpt": "7 itself. By examining teachers’ evolving reflections, we engage with broader questions that motivate this work: whether AI literacy development involves conceptual restructuring rather than additive accumulation; how teachers adapt pedagogical thinking across distinct AI-literacy dimensions; and what affective and metaphorical patterns characterize this journey. We address these broader questions indirectly, through a set of empirical research questions (presented in §2.4) that operate at the level of observa ble linguistic and thematic patterns in reflective writing. Interpretive claims about transformative learning are advanced in dialogue with ‒ rather than as direct readings of ‒ these empirical patterns. Methodologically, the study integrates computational text analysis with qualitative thematic analysis applied to the same corpus. We argue (§3.1) that the two strands generate analytical value not through redundancy but through complementarity at different levels of representation of reflective writing. Understanding this developmental process is not a purely theoretical concern: it bears directly on how teacher-education programs sequence content, design reflective tools, and pace the cognitive and affective transitions they ask preservice teachers to undertake. 2. Theoretical Framework 2.1 AI literacy as multidimensional competence We frame AI literacy as a multidim ensional competence that integrates cognitive understanding of concepts and models, operational capacity to work with data and tools, critical awareness of bias and societal implications, and ethical judgment oriented to professional responsibility. Rather than a purely technical skillset, AI literacy in teacher education entails developing shared language and categories that support res ponsible decision-making in context. This perspective aligns with accounts that emphasize competencies and design considerations for AI literacy and with policy documents that call for ethically grounded adoption in education (Long & Magerko, 2020; Laupichler et al., 2022; Wang, Rau, & Yuan, 2023; Grover & Pea, 2013; UNESCO, 2019; European Commission, 2021). 2.2 Transformative learning in technology integration Transformative learning focuses on shifts in frames of reference through experience, reflection, and dialogue. A pplied to technology integration, the central issue is not only what teachers learn about AI tools but how they reframe assumptions to reason about opportunities, constraints, and classroom consequences. Our analyses operationalize this stance by examining linguistic Copyright © FrancoAngeli This work is released under Creative Commons Attribution - Non-Commercial – No Derivatives License. For terms and conditions of usage please see: http://creativecommons.org",
+        "body_language_guess": "en",
+        "regex_candidates": {
+          "title": null,
+          "submitted_date": null,
+          "accepted_date": null,
+          "copyright_holder": "FrancoAngeli",
+          "copyright_year": null,
+          "license_url": "http://creativecommons.org"
+        },
+        "error": null
+      },
+      "pdf_fields": {
+        "title": {
+          "value": null,
+          "confidence": 0.0,
+          "evidence": null,
+          "well_formed": false,
+          "use_allowed": false
+        },
+        "submitted_date": {
+          "value": null,
+          "confidence": 0.0,
+          "evidence": null
+        },
+        "accepted_date": {
+          "value": null,
+          "confidence": 0.0,
+          "evidence": null
+        },
+        "copyright_holder": {
+          "value": "FrancoAngeli",
+          "confidence": 0.97,
+          "evidence": null
+        },
+        "copyright_year": {
+          "value": null,
+          "confidence": 0.0,
+          "evidence": null
+        },
+        "license_url": {
+          "value": "http://creativecommons.org",
+          "confidence": 0.9,
+          "evidence": null
+        }
+      },
+      "comparisons": {
+        "title": {
+          "page_value": "Artificial intelligence literacy development in preservice teachers through metacognitive reflection a mixed methods study",
+          "pdf_value": null,
+          "preferred_source": "page",
+          "chosen_value": "Artificial intelligence literacy development in preservice teachers through metacognitive reflection a mixed methods study",
+          "confidence": 0.95,
+          "controversial": false,
+          "reason": "PDF non offre un valore utilizzabile."
+        },
+        "submitted_date": {
+          "page_value": "2026-07-06",
+          "pdf_value": null,
+          "preferred_source": "page",
+          "chosen_value": "2026-07-06",
+          "confidence": 0.95,
+          "controversial": false,
+          "reason": "PDF non offre un valore utilizzabile."
+        },
+        "accepted_date": {
+          "page_value": null,
+          "pdf_value": null,
+          "preferred_source": "none",
+          "chosen_value": null,
+          "confidence": 1.0,
+          "controversial": false,
+          "reason": "Valore assente in entrambe le fonti."
+        },
+        "copyright_holder": {
+          "page_value": "Excellence and Innovation in Learning and Teaching - Open Access",
+          "pdf_value": "FrancoAngeli",
+          "preferred_source": "pdf",
+          "chosen_value": "FrancoAngeli",
+          "confidence": 0.97,
+          "controversial": false,
+          "reason": "Il copyright dichiarato in prima pagina PDF è normalmente più affidabile della landing page; valori tipo autori sono sospetti."
+        },
+        "copyright_year": {
+          "page_value": "2026",
+          "pdf_value": null,
+          "preferred_source": "page",
+          "chosen_value": "2026",
+          "confidence": 0.95,
+          "controversial": false,
+          "reason": "PDF non offre un valore utilizzabile."
+        },
+        "license_url": {
+          "page_value": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+          "pdf_value": "http://creativecommons.org",
+          "preferred_source": "page",
+          "chosen_value": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+          "confidence": 0.9,
+          "controversial": false,
+          "reason": "L'URL di licenza della landing page è in genere più pulito; il PDF aiuta solo se la pagina è vuota."
+        }
+      },
+      "ai_raw": null
+    },
+    "conflict_log_temp_path": "C:\\dev\\SCRAPER\\EILT_2026_acquisizione\\tentativi\\23214\\20261207_192531_888aee78\\temp\\2499-507X\\23214\\2499-507X_23214.conflicts.json",
+    "locale_quality": {
+      "canonical_language_hint": {
+        "value": "en",
+        "source": "pdf:body_language_guess",
+        "hints": {
+          "pdf_body_language": "en",
+          "article_language": "en",
+          "internal_resource_language": "en",
+          "description_language_guess": "en"
+        }
+      },
+      "resource_language_normalisation": {
+        "original_article_language": "en",
+        "original_internal_language": "en",
+        "chosen_language": "en",
+        "chosen_source": "pdf:body_language_guess",
+        "note": "Resource language normalised after comparing metadata, literal content, and PDF/body-language hints."
+      },
+      "false_multilingual_literals_removed": {
+        "title_variants": [
+          {
+            "field": "title_variants",
+            "reason": "exact_duplicate_cross_language",
+            "dropped_lang": "it",
+            "kept_lang": "en",
+            "value_preview": "Artificial intelligence literacy development in preservice teachers through metacognitive reflection a mixed methods study",
+            "dropped_source": "locale:it_IT:meta:citation_title",
+            "kept_source": "meta:citation_title"
+          }
+        ],
+        "descriptions": [
+          {
+            "field": "descriptions",
+            "reason": "exact_duplicate_cross_language",
+            "dropped_lang": "it",
+            "kept_lang": "en",
+            "value_preview": "This study examines how future teachers’ AI literacy develops throughout a four-module professional development program and how metacognitive reflection support",
+            "dropped_source": "locale:it_IT:meta:DC.Description",
+            "kept_source": "meta:DC.Description"
+          }
+        ],
+        "subjects": [
+          {
+            "field": "subjects",
+            "reason": "identical_keyword_set_cross_language",
+            "dropped_lang": "it",
+            "kept_lang": "en",
+            "values": [
+              "artificial intelligence",
+              "teacher education",
+              "transformative learning",
+              "metacognition",
+              "AI literacy",
+              "mixed methods",
+              "natural language processing"
+            ]
+          }
+        ]
+      }
+    }
+  }
+}

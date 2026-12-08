@@ -1,0 +1,986 @@
+{
+  "source_url": "https://journals.francoangeli.it/index.php/exioa/article/view/23995",
+  "scraped_at_utc": "2026-12-07T18:26:53Z",
+  "fetched_at_utc": "2026-12-07T18:26:53Z",
+  "source_mode": "live_url",
+  "source_html_sha256": "8e366bae779fed1762579bce3f261aa7cd7456b74cff89c13d6e835ffb20515f",
+  "extractor_version": "0.7.9",
+  "strategy": {
+    "mode": "metadata-first, deterministic, OpenAIRE-aligned export plus richer internal JSON",
+    "priority": [
+      "citation_* meta",
+      "DC.* meta",
+      "visible DOM fallback",
+      "explicit null/[]"
+    ],
+    "title_policy": "Single export title only. Multilingual or alternative titles are preserved in internal.title_variants.",
+    "language_policy": "dc:language is treated as the resource language. Multilingual metadata literal languages are tracked separately in internal.metadata_languages.",
+    "dates_policy": "Export dates are limited to Accepted, Available, Issued. Available falls back to Issued when absent. Submitted, Created and Modified stay in internal.internal_dates.",
+    "alternate_identifier_policy": "Internal article IDs are not exported as OpenAIRE alternateIdentifiers; they are preserved only in internal.article_ID/object_ID.",
+    "description_policy": "Preserve multilingual DC.Description entries when present.",
+    "files_policy": "citation_pdf_url is preferred for oaire:file/fulltext extraction; viewer URLs are deterministically converted to download URLs for internal PDF assets and local PDF saving.",
+    "references_policy": "All citation_reference values are preserved as supplemental data; no promotion to OpenAIRE relatedIdentifier.",
+    "warning_diagnostics_policy": "If enabled, warnings can trigger an advisory OpenAI call with automatic second attempt and user-controlled further retry loop; AI output is supplemental and never mutates extracted metadata automatically."
+  },
+  "article": {
+    "title": {
+      "datacite:title": "The Digital Ecosystem Supporting Learning: The University of Padova’s Experience in the Age of Artificial Intelligence",
+      "titleType": null,
+      "source": "EILT_Master_migrazione_SEMPLIFICATO.xlsx"
+    },
+    "creators": [
+      {
+        "sequence": 1,
+        "creatorName": "Dario Da Re",
+        "nameType": "Personal",
+        "givenName": "Dario",
+        "familyName": "Da Re",
+        "nameIdentifiers": [],
+        "affiliations": [
+          "University of Padova"
+        ],
+        "source": "meta:citation_author(+citation_author_institution/+citation_author_orcid)"
+      }
+    ],
+    "contributors": [],
+    "fundingReferences": [],
+    "alternateIdentifiers": [
+      {
+        "value": "https://journals.francoangeli.it/index.php/exioa/article/view/23995",
+        "alternateIdentifierType": "URL",
+        "source": "meta:citation_abstract_html_url"
+      }
+    ],
+    "relatedIdentifiers": [],
+    "dates": [
+      {
+        "value": "2026-11-04",
+        "dateType": "Available",
+        "source": "EILT_Master_migrazione_SEMPLIFICATO.xlsx"
+      },
+      {
+        "value": "2026-11-04",
+        "dateType": "Issued",
+        "source": "EILT_Master_migrazione_SEMPLIFICATO.xlsx"
+      },
+      {
+        "value": "2026-09-07",
+        "dateType": "Accepted",
+        "source": "EILT_Master_migrazione_SEMPLIFICATO.xlsx"
+      }
+    ],
+    "datesByType": {
+      "Available": "2026-11-04",
+      "Issued": "2026-11-04",
+      "Accepted": "2026-09-07"
+    },
+    "language": {
+      "value": "en",
+      "source": "EILT_Master_migrazione_SEMPLIFICATO.xlsx"
+    },
+    "publisher": {
+      "value": "FrancoAngeli.it",
+      "source": "dom:#customblock-publisher"
+    },
+    "resourceType": {
+      "value": "journal article",
+      "resourceTypeGeneral": "literature",
+      "uri": "http://purl.org/coar/resource_type/c_6501",
+      "source": "meta:DC.Type",
+      "local_article_type": "Saggi e ricerche"
+    },
+    "descriptions": [
+      {
+        "value": "L’Università di Padova ha sviluppato un ecosistema digitale integrato a supporto dell’insegnamento e dell’apprendimento, fondato su una combinazione coerente di piattaforme, servizi e strumenti di intelligenza artificiale. Basato su Moodle e potenziato grazie al progetto PNRR Digital Education Hub ALM@, l’ecosistema integra infrastrutture tecnologiche avanzate, risorse multimediali, formazione del personale docente e soluzioni per l’accessibilità all’interno di una strategia istituzionale unitaria. L’ampia diffusione e l’intenso utilizzo delle piattaforme dimostrano la capacità del sistema di sostenere l’innovazione didattica su larga scala. L’integrazione di servizi basati sull’IA amplia ulteriormente le potenzialità dell’ecosistema, favorendo apprendimento personalizzato, partecipazione attiva e miglioramento continuo, offrendo un modello scalabile per la trasformazione digitale dell’istruzione superiore.",
+        "lang": "it",
+        "source": "EILT_Master_migrazione_SEMPLIFICATO.xlsx"
+      },
+      {
+        "value": "The University of Padova has developed an integrated digital ecosystem that supports teaching and learning through a coherent combination of platforms, services, and artificial intelligence tools. Built around Moodle and strengthened by the PNRR Digital Education Hub ALM@ project, the ecosystem combines advanced technological infrastructures, multimedia resources, faculty development, and accessibility solutions within a unified institutional strategy. Large-scale adoption and extensive usage demonstrate its capacity to support educational innovation across a broad academic community. The integration of AI-powered services further extends this ecosystem, fostering personalised learning, active engagement, and continuous improvement providing a scalable model for digital transformation in higher education.",
+        "lang": "en",
+        "source": "EILT_Master_migrazione_SEMPLIFICATO.xlsx"
+      }
+    ],
+    "format": {
+      "value": "application/pdf",
+      "source": "meta:DC.Format"
+    },
+    "resourceIdentifier": {
+      "value": "10.3280/exioa1-2026oa23995",
+      "identifierType": "DOI",
+      "source": "EILT_Master_migrazione_SEMPLIFICATO.xlsx"
+    },
+    "accessRights": {
+      "value": "open access",
+      "rightsURI": "http://purl.org/coar/access_right/c_abf2",
+      "source": "dom:copyrightModal"
+    },
+    "source": {
+      "journal_title": "Excellence and Innovation in Learning and Teaching",
+      "journal_title_raw": "Excellence and Innovation in Learning and Teaching - Open Access",
+      "journal_title_source": "meta:citation_journal_title",
+      "journal_abbrev": "EXIOA",
+      "issn": "2499-507X",
+      "uri": "https://journals.francoangeli.it/index.php/exioa",
+      "volume": "11",
+      "issue": "S1",
+      "source_string": "Excellence and Innovation in Learning and Teaching - Open Access",
+      "source_string_source": "meta:citation_journal_title",
+      "issue_year": "2026",
+      "issue_title": "Rethinking the University in the Age of Artificial Intelligence",
+      "issue_designation": "S1",
+      "is_special_issue": true
+    },
+    "subjects": [
+      {
+        "value": "Ecosistema digitale",
+        "lang": "it",
+        "source": "EILT_Master_migrazione_SEMPLIFICATO.xlsx"
+      },
+      {
+        "value": "Istruzione superiore",
+        "lang": "it",
+        "source": "EILT_Master_migrazione_SEMPLIFICATO.xlsx"
+      },
+      {
+        "value": "Intelligenza artificiale",
+        "lang": "it",
+        "source": "EILT_Master_migrazione_SEMPLIFICATO.xlsx"
+      },
+      {
+        "value": "Moodle",
+        "lang": "it",
+        "source": "EILT_Master_migrazione_SEMPLIFICATO.xlsx"
+      },
+      {
+        "value": "Innovazione didattica",
+        "lang": "it",
+        "source": "EILT_Master_migrazione_SEMPLIFICATO.xlsx"
+      },
+      {
+        "value": "Digital ecosystem",
+        "lang": "en",
+        "source": "EILT_Master_migrazione_SEMPLIFICATO.xlsx"
+      },
+      {
+        "value": "Higher education",
+        "lang": "en",
+        "source": "EILT_Master_migrazione_SEMPLIFICATO.xlsx"
+      },
+      {
+        "value": "Artificial intelligence",
+        "lang": "en",
+        "source": "EILT_Master_migrazione_SEMPLIFICATO.xlsx"
+      },
+      {
+        "value": "Moodle",
+        "lang": "en",
+        "source": "EILT_Master_migrazione_SEMPLIFICATO.xlsx"
+      },
+      {
+        "value": "Educational innovation",
+        "lang": "en",
+        "source": "EILT_Master_migrazione_SEMPLIFICATO.xlsx"
+      }
+    ],
+    "licenseCondition": {
+      "value": "Creative Commons Attribution - Non-Commercial - No Derivatives 4.0 License (CC BY-NC-ND 4.0)",
+      "uri": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+      "source": "EILT_Master_migrazione_SEMPLIFICATO.xlsx"
+    },
+    "copyright": {
+      "holder": "FrancoAngeli",
+      "holder_source": "EILT_Master_migrazione_SEMPLIFICATO.xlsx",
+      "year": 2026,
+      "year_source": "EILT_Master_migrazione_SEMPLIFICATO.xlsx"
+    },
+    "coverage": null,
+    "size": null,
+    "geoLocation": [],
+    "resourceVersion": null,
+    "files": [
+      {
+        "url": "https://journals.francoangeli.it/index.php/exioa/article/download/23995/4624",
+        "mimeType": "application/pdf",
+        "accessRightsURI": "http://purl.org/coar/access_right/c_abf2",
+        "objectType": "fulltext",
+        "source": "EILT_Master_migrazione_SEMPLIFICATO.xlsx"
+      }
+    ],
+    "citation": {
+      "citationTitle": "Excellence and Innovation in Learning and Teaching",
+      "citationVolume": "11",
+      "citationIssue": "S1",
+      "citationStartPage": "73",
+      "citationEndPage": "76",
+      "citationEdition": null,
+      "citationConferencePlace": null,
+      "citationConferenceDate": null,
+      "citationString": "Da Re, D. (2026). The Digital Ecosystem Supporting Learning: The University of Padova’s Experience in the Age of Artificial Intelligence. Excellence and Innovation in Learning and Teaching - Open Access , (1). https://doi.org/10.3280/exioa1-2026oa23995",
+      "articleTitleEcho": "The Digital Ecosystem Supporting Learning: The University of Padova’s Experience in the Age of Artificial Intelligence"
+    },
+    "audience": null,
+    "references": {
+      "items": [
+        "ALMA (s.d.). ALMA – Advanced Learning Multimedia Alliance. -- Tratto da https://www.almarete.it/.",
+        "Amazon Web Services (s.d.). AWS per l’istruzione. -- Tratto da https://aws.amazon.com/it/education/.",
+        "Amazon Web Services (s.d.). Amazon Bedrock. -- Tratto da https://aws.amazon.com/it/bedrock/.",
+        "Moodle (s.d.). Moodle. Tratto da https://moodle.org/.",
+        "Università degli Studi di Padova (s.d.). Digital Learning and Multimedia – DLM. -- Tratto da https://elearning.unipd.it/dlm/.",
+        "Zoom (s.d.). Zoom per l’istruzione. -- Tratto da https://www.zoom.com/en/products/collaboration-tools/solutions/education/.",
+        "Kaltura (s.d.). Kaltura for higher education. -- Tratto da https://corp.kaltura.com/experiences/higher-education/.",
+        "Università degli Studi di Padova (s.d.). MediaSpace. -- Tratto da https://mediaspace.unipd.it/.",
+        "Anthropic. (s.d.). Claude. -- Tratto da https://claude.com/.",
+        "Università degli Studi di Padova (s.d.). Lucrezia. -- Tratto da https://lucrezia.unipd.it/."
+      ],
+      "count": 10,
+      "source": "meta:citation_reference"
+    }
+  },
+  "internal": {
+    "object_ID": "2499-507X_23995",
+    "article_ID": "23995",
+    "slug": "23995",
+    "journal_key": "2499-507X",
+    "raw_identifiers": {
+      "DC.Identifier": "23995",
+      "url_slug": "23995"
+    },
+    "resource_language": "en",
+    "title_variants": [
+      {
+        "value": "The Digital Ecosystem Supporting Learning: The University of Padova’s Experience in the Age of Artificial Intelligence",
+        "lang": "en",
+        "role": "main",
+        "source": "EILT_Master_migrazione_SEMPLIFICATO.xlsx"
+      }
+    ],
+    "metadata_languages": {
+      "resource_language": "en",
+      "title_literal_languages": [
+        "en"
+      ],
+      "description_literal_languages": [
+        "en",
+        "it"
+      ],
+      "subject_literal_languages_raw": [
+        "en",
+        "it"
+      ],
+      "all_literal_languages": [
+        "en",
+        "it"
+      ]
+    },
+    "internal_dates": {
+      "submitted": "2026-06-25",
+      "accepted": "2026-09-07",
+      "created": "2026-11-04",
+      "modified": "2026-11-04",
+      "issued": "2026-11-04",
+      "available": "2026-11-04",
+      "submitted_page": "2026-10-13",
+      "submitted_pdf": null,
+      "accepted_page": null,
+      "accepted_pdf": null
+    },
+    "resolved_metadata": {
+      "title": {
+        "field": "title",
+        "page_value": "The Digital Ecosystem Supporting Learning: The University of Padova’s Experience in the Age of Artificial Intelligence",
+        "pdf_value": null,
+        "chosen_value": "The Digital Ecosystem Supporting Learning: The University of Padova’s Experience in the Age of Artificial Intelligence",
+        "chosen_source": "page",
+        "discrepancy": true,
+        "ai_reason": "PDF non offre un valore utilizzabile.",
+        "confidence": 0.95,
+        "controversial": false
+      },
+      "submitted": {
+        "field": "submitted_date",
+        "page_value": "2026-10-13",
+        "pdf_value": null,
+        "chosen_value": "2026-10-13",
+        "chosen_source": "page",
+        "discrepancy": true,
+        "ai_reason": "PDF non offre un valore utilizzabile.",
+        "confidence": 0.95,
+        "controversial": false
+      },
+      "accepted": {
+        "field": "accepted_date",
+        "page_value": null,
+        "pdf_value": null,
+        "chosen_value": null,
+        "chosen_source": "none",
+        "discrepancy": false,
+        "ai_reason": "Valore assente in entrambe le fonti.",
+        "confidence": 1.0,
+        "controversial": false
+      },
+      "copyright_holder": {
+        "field": "copyright_holder",
+        "page_value": "Excellence and Innovation in Learning and Teaching - Open Access",
+        "pdf_value": "FrancoAngeli",
+        "chosen_value": "FrancoAngeli",
+        "chosen_source": "pdf",
+        "discrepancy": true,
+        "ai_reason": "Il copyright dichiarato in prima pagina PDF è normalmente più affidabile della landing page; valori tipo autori sono sospetti.",
+        "confidence": 0.97,
+        "controversial": false
+      },
+      "copyright_year": {
+        "field": "copyright_year",
+        "page_value": "2026",
+        "pdf_value": null,
+        "chosen_value": "2026",
+        "chosen_source": "page",
+        "discrepancy": true,
+        "ai_reason": "PDF non offre un valore utilizzabile.",
+        "confidence": 0.95,
+        "controversial": false
+      },
+      "license_url": {
+        "field": "license_url",
+        "page_value": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+        "pdf_value": "http://creativecommons.org",
+        "chosen_value": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+        "chosen_source": "page",
+        "discrepancy": true,
+        "ai_reason": "L'URL di licenza della landing page è in genere più pulito; il PDF aiuta solo se la pagina è vuota.",
+        "confidence": 0.9,
+        "controversial": false
+      }
+    },
+    "pdf_assets": {
+      "viewer_url": "https://journals.francoangeli.it/index.php/exioa/article/view/23995/4624",
+      "effective_download_url": "https://journals.francoangeli.it/index.php/exioa/article/download/23995/4624",
+      "local_relative_path": "2499-507X_23995.pdf",
+      "saved": true,
+      "sha256": "765ef8ec55be0520c83a16da993454effb037d04ca43884a3ded1def14de7d00",
+      "mimeType": "application/pdf",
+      "http_status": 200,
+      "size_bytes": 805154,
+      "source": "meta:citation_pdf_url",
+      "error": null
+    },
+    "ben_editorial_issue": {
+      "year": "2026",
+      "volume": "11",
+      "issue": "S1",
+      "ojs_issue_id": "1759",
+      "is_special_issue": true,
+      "issue_designation": "S1",
+      "issue_id": "2026-special-issue",
+      "issue_label": "Vol. 11, S1 (2026) — Special Issue",
+      "issue_title": "Rethinking the University in the Age of Artificial Intelligence",
+      "issue_url": "https://journals.francoangeli.it/index.php/exioa/issue/view/1759"
+    },
+    "ben_migration_v3": {
+      "master": "EILT_Master_migrazione_SEMPLIFICATO.xlsx",
+      "master_sha256": "26a1eed130be7be16621597eab028fe615871809f14fa339ff2bb84c3e1fc5e5",
+      "source_json_sha256": "6541546d8562e700915be8711b9cef5b3a853fde0eb188fab02673bafe54f100",
+      "generated_at_utc": "2026-12-08T12:53:55Z",
+      "original_title": "The Digital Ecosystem Supporting Learning: The University of Padova’s Experience in the Age of Artificial Intelligence",
+      "original_citation": "Da Re, D. (2026). The Digital Ecosystem Supporting Learning: The University of Padova’s Experience in the Age of Artificial Intelligence. Excellence and Innovation in Learning and Teaching - Open Access , (1). https://doi.org/10.3280/exioa1-2026oa23995",
+      "title_language": "en",
+      "notes": "2026: metadati dal JSON originale; date e pagine verificate nei PDF (pagine fisiche 1–2 e sequenza marginale). Volume 11 inferito dalla serie annuale; fascicolo da censimento. Vedere Conflitti e registro EILT_2026_verificato.json.",
+      "bilingual_provenance": "{\"Titolo EN\":\"JSON originale: article/title/descriptions/subjects\",\"Abstract EN\":\"JSON originale: article/title/descriptions/subjects\",\"Keywords EN\":\"JSON originale: article/title/descriptions/subjects\",\"Abstract IT\":\"PDF originale p.1: Riassunto / Parole chiave\",\"Keywords IT\":\"PDF originale p.1: Riassunto / Parole chiave\"}",
+      "source_validation": {
+        "openaire_profile": {
+          "schema_loaded": true,
+          "schema_profile_name": "OpenAIRE Guidelines for Literature Repository Managers v4.0.0",
+          "missing_mandatory": [],
+          "compatibility_notes": [],
+          "notes": [
+            "Validation is limited to high-confidence mandatory field presence checks and export-profile compatibility checks.",
+            "The JSON may retain richer internal data outside the direct OpenAIRE export slice."
+          ]
+        },
+        "internal_output_schema": {
+          "schema_loaded": true,
+          "validator_available": true,
+          "valid": true,
+          "errors": [],
+          "schema_title": "SEA OJS/OpenAIRE extractor output profile v2.0",
+          "notes": []
+        }
+      },
+      "policy": "Reviewed Excel fields override extracted fields, including empty optional fields. Raw extraction evidence and earlier resolution logs are historical, not current validation."
+    }
+  },
+  "validation": {
+    "openaire_profile": {
+      "schema_loaded": false,
+      "notes": [
+        "Historical source validation retained in internal.ben_migration_v3; no fresh OpenAIRE validation claimed."
+      ]
+    },
+    "internal_output_schema": {
+      "schema_loaded": true,
+      "validator_available": true,
+      "valid": true,
+      "errors": [],
+      "schema_title": "SEA OJS/OpenAIRE extractor output profile v2.0",
+      "notes": [
+        "Validated during BEN migration against bundled schema v2."
+      ]
+    }
+  },
+  "unmapped": {
+    "raw_meta_snapshot": {
+      "citation_journal_title": [
+        "Excellence and Innovation in Learning and Teaching - Open Access"
+      ],
+      "citation_journal_abbrev": [
+        "EXIOA"
+      ],
+      "citation_issn": [
+        "2499-507X"
+      ],
+      "citation_author": [
+        "Dario Da Re"
+      ],
+      "citation_author_institution": [
+        "University of Padova"
+      ],
+      "citation_author_orcid": [],
+      "citation_title": [
+        "The Digital Ecosystem Supporting Learning: The University of Padova’s Experience in the Age of Artificial Intelligence"
+      ],
+      "citation_language": [
+        "en"
+      ],
+      "citation_date": [
+        "2026/11/04"
+      ],
+      "citation_volume": [],
+      "citation_issue": [
+        "1"
+      ],
+      "citation_doi": [
+        "10.3280/exioa1-2026oa23995"
+      ],
+      "citation_abstract_html_url": [
+        "https://journals.francoangeli.it/index.php/exioa/article/view/23995"
+      ],
+      "citation_keywords": [
+        "Digital ecosystem",
+        "Higher education",
+        "Artificial intelligence",
+        "Moodle",
+        "Educational innovation"
+      ],
+      "citation_pdf_url": [
+        "https://journals.francoangeli.it/index.php/exioa/article/download/23995/4624"
+      ],
+      "citation_reference_count": 10,
+      "DC.Date.created": [
+        "2026-11-04"
+      ],
+      "DC.Date.dateSubmitted": [
+        "2026-10-13"
+      ],
+      "DC.Date.issued": [
+        "2026-11-04"
+      ],
+      "DC.Date.modified": [
+        "2026-11-04"
+      ],
+      "DC.Description_count": 2,
+      "DC.Format": [
+        "application/pdf"
+      ],
+      "DC.Identifier": [
+        "23995"
+      ],
+      "DC.Identifier.DOI": [
+        "10.3280/exioa1-2026oa23995"
+      ],
+      "DC.Identifier.URI": [
+        "https://journals.francoangeli.it/index.php/exioa/article/view/23995"
+      ],
+      "DC.Language": [
+        "en"
+      ],
+      "DC.Rights": [
+        "Copyright (c) 2026 Excellence and Innovation in Learning and Teaching - Open Access",
+        ""
+      ],
+      "DC.Source": [
+        "Excellence and Innovation in Learning and Teaching - Open Access"
+      ],
+      "DC.Source.ISSN": [
+        "2499-507X"
+      ],
+      "DC.Source.Volume": [],
+      "DC.Source.Issue": [
+        "1"
+      ],
+      "DC.Subject_count": 5,
+      "DC.Title": [
+        "The Digital Ecosystem Supporting Learning: The University of Padova’s Experience in the Age of Artificial Intelligence"
+      ],
+      "DC.Title.Alternative": [
+        "The Digital Ecosystem Supporting Learning: The University of Padova’s Experience in the Age of Artificial Intelligence"
+      ],
+      "DC.Type": [
+        "Text.Serial.Journal"
+      ],
+      "DC.Type.articleType": [
+        "Rethinking the University in the Age of Artificial Intelligence a cura di Marina De Rossi, Ettore Bolisani, Carlo Mariconda"
+      ]
+    },
+    "creator_raw": {
+      "citation_author": [
+        "Dario Da Re"
+      ],
+      "citation_author_institution": [
+        "University of Padova"
+      ],
+      "citation_author_orcid": [],
+      "DC.Creator.PersonalName": [
+        "Dario Da Re"
+      ]
+    },
+    "description_raw": {
+      "DC.Description": [
+        {
+          "content": "The University of Padova has developed an integrated digital ecosystem that supports teaching and learning through a coherent combination of platforms, services, and artificial intelligence tools. Built around Moodle and strengthened by the PNRR Digital Education Hub ALM@ project, the ecosystem combines advanced technological infrastructures, multimedia resources, faculty development, and accessibility solutions within a unified institutional strategy. Large-scale adoption and extensive usage demonstrate its capacity to support educational innovation across a broad academic community. The integration of AI-powered services further extends this ecosystem, fostering personalised learning, active engagement, and continuous improvement providing a scalable model for digital transformation in higher education.",
+          "attrs": {
+            "name": "DC.Description",
+            "xml:lang": "en",
+            "content": "The University of Padova has developed an integrated digital ecosystem that supports teaching and learning through a coherent combination of platforms, services, and artificial intelligence tools. Built around Moodle and strengthened by the PNRR Digital Education Hub ALM@ project, the ecosystem combines advanced technological infrastructures, multimedia resources, faculty development, and accessibility solutions within a unified institutional strategy. Large-scale adoption and extensive usage demonstrate its capacity to support educational innovation across a broad academic community. The integration of AI-powered services further extends this ecosystem, fostering personalised learning, active engagement, and continuous improvement providing a scalable model for digital transformation in higher education."
+          }
+        },
+        {
+          "content": "The University of Padova has developed an integrated digital ecosystem that supports teaching and learning through a coherent combination of platforms, services, and artificial intelligence tools. Built around Moodle and strengthened by the PNRR Digital Education Hub ALM@ project, the ecosystem combines advanced technological infrastructures, multimedia resources, faculty development, and accessibility solutions within a unified institutional strategy. Large-scale adoption and extensive usage demonstrate its capacity to support educational innovation across a broad academic community. The integration of AI-powered services further extends this ecosystem, fostering personalised learning, active engagement, and continuous improvement providing a scalable model for digital transformation in higher education.",
+          "attrs": {
+            "name": "DC.Description",
+            "xml:lang": "it",
+            "content": "The University of Padova has developed an integrated digital ecosystem that supports teaching and learning through a coherent combination of platforms, services, and artificial intelligence tools. Built around Moodle and strengthened by the PNRR Digital Education Hub ALM@ project, the ecosystem combines advanced technological infrastructures, multimedia resources, faculty development, and accessibility solutions within a unified institutional strategy. Large-scale adoption and extensive usage demonstrate its capacity to support educational innovation across a broad academic community. The integration of AI-powered services further extends this ecosystem, fostering personalised learning, active engagement, and continuous improvement providing a scalable model for digital transformation in higher education."
+          }
+        }
+      ],
+      "citation_abstract": null
+    },
+    "subject_raw": {
+      "citation_keywords": [
+        {
+          "content": "Digital ecosystem",
+          "attrs": {
+            "name": "citation_keywords",
+            "xml:lang": "it",
+            "content": "Digital ecosystem"
+          }
+        },
+        {
+          "content": "Higher education",
+          "attrs": {
+            "name": "citation_keywords",
+            "xml:lang": "it",
+            "content": "Higher education"
+          }
+        },
+        {
+          "content": "Artificial intelligence",
+          "attrs": {
+            "name": "citation_keywords",
+            "xml:lang": "it",
+            "content": "Artificial intelligence"
+          }
+        },
+        {
+          "content": "Moodle",
+          "attrs": {
+            "name": "citation_keywords",
+            "xml:lang": "it",
+            "content": "Moodle"
+          }
+        },
+        {
+          "content": "Educational innovation",
+          "attrs": {
+            "name": "citation_keywords",
+            "xml:lang": "it",
+            "content": "Educational innovation"
+          }
+        }
+      ],
+      "DC.Subject": []
+    },
+    "file_raw": {
+      "items": [
+        {
+          "url": "https://journals.francoangeli.it/index.php/exioa/article/download/23995/4624",
+          "mimeType": "application/pdf",
+          "accessRightsURI": "http://purl.org/coar/access_right/c_abf2",
+          "objectType": "fulltext",
+          "source": "meta:citation_pdf_url"
+        }
+      ],
+      "raw_pdf_url": "https://journals.francoangeli.it/index.php/exioa/article/download/23995/4624",
+      "raw_dom_pdf_url": "https://journals.francoangeli.it/index.php/exioa/article/view/23995/4624",
+      "viewer_url": "https://journals.francoangeli.it/index.php/exioa/article/view/23995/4624",
+      "effective_download_url": "https://journals.francoangeli.it/index.php/exioa/article/download/23995/4624",
+      "raw_dc_format": "application/pdf",
+      "effective_source": "meta:citation_pdf_url"
+    },
+    "pdf_editorial_dates": {
+      "submitted_pdf": null,
+      "accepted_pdf": null,
+      "copyright_holder_pdf": "FrancoAngeli",
+      "copyright_year_pdf": null,
+      "license_url_pdf": "http://creativecommons.org",
+      "embedded_metadata": {
+        "title": null,
+        "author": null,
+        "subject": null,
+        "creator": "Adobe InDesign CS6 (Macintosh)",
+        "producer": "Adobe PDF Library 10.0.1",
+        "keywords": null,
+        "creation_date": "2026-11-04",
+        "mod_date": "2026-11-04"
+      },
+      "front_text_excerpt": "Excellence and Innovation in Learning and Teaching (ISSNe 2499-507X), 2026, 1 Special Issue Doi: 10.3280/exioa1-2026oa23995 The Digital Ecosystem Su pporting Learning: The University of Padova’s Ex perience in the Age of Artificial Intelligence Dario Da Re* Riassunto L’Università di Padova ha sviluppato un ecosistema digitale integrato a supporto dell’insegnamento e dell’apprendimento, fondato su una combinazione coerente di piattaforme, servizi e strumenti di intelligenza artificiale. Basato su Moodle e potenziato grazie al progetto PNRR Digital Education Hub ALM@, l’ecosistema in tegra infrastrutture tecnologiche avanzate, risorse multimediali, formazione del personale docente e soluzioni per l’accessibilità all’interno di una strategia istituzionale unitaria. L’ampia diffusione e l’intenso utilizzo delle pi attaforme dimostrano la capacità del sistema di sostenere l’innovazione didattica su larga scala. L’integrazione di servizi basati sull’IA amplia ulteriormente le potenzialità dell’ecosistema, favorendo apprendiment o personalizzato, partecipazione attiva e miglioramento continuo, offrendo un m odello scalabile per la trasformazione digitale dell’istruzione superiore. Parole chiave: Ecosistema digitale; Istruzi one superiore; Intelligenza artificiale; Moodle; Innovazione didattica Abstract The University of Padova has developed an integrated digital ecosystem that supports teaching and learning through a coherent combination of platforms, services, and artificial intelligence tools. Built around Moodle and strengthened by the PNRR Digital Education Hub ALM@ project, the ecosystem combines advanced technological infrastructur es, multimedia resources, faculty * Director Digital Learning and Multimedia Office, University of Padova. Copyright © FrancoAngeli This work is released under Creative Commons Attribution - Non-Commercial – No Derivatives License. For terms and conditions of usage please see: http://creativecommons.org",
+      "source": "C:\\dev\\SCRAPER\\EILT_2026_acquisizione\\tentativi\\23995\\20261207_192653_4cdbb820\\output\\2499-507X\\23995\\2499-507X_23995.pdf",
+      "error": null
+    },
+    "page_rights": {
+      "copyright_holder_page": "Excellence and Innovation in Learning and Teaching - Open Access",
+      "copyright_year_page": 2026,
+      "raw_dc_rights": [
+        "Copyright (c) 2026 Excellence and Innovation in Learning and Teaching - Open Access"
+      ]
+    },
+    "resolution_log": {
+      "title": {
+        "field": "title",
+        "page_value": "The Digital Ecosystem Supporting Learning: The University of Padova’s Experience in the Age of Artificial Intelligence",
+        "pdf_value": null,
+        "chosen_value": "The Digital Ecosystem Supporting Learning: The University of Padova’s Experience in the Age of Artificial Intelligence",
+        "chosen_source": "page",
+        "discrepancy": true,
+        "ai_reason": "PDF non offre un valore utilizzabile.",
+        "confidence": 0.95,
+        "controversial": false
+      },
+      "submitted": {
+        "field": "submitted_date",
+        "page_value": "2026-10-13",
+        "pdf_value": null,
+        "chosen_value": "2026-10-13",
+        "chosen_source": "page",
+        "discrepancy": true,
+        "ai_reason": "PDF non offre un valore utilizzabile.",
+        "confidence": 0.95,
+        "controversial": false
+      },
+      "accepted": {
+        "field": "accepted_date",
+        "page_value": null,
+        "pdf_value": null,
+        "chosen_value": null,
+        "chosen_source": "none",
+        "discrepancy": false,
+        "ai_reason": "Valore assente in entrambe le fonti.",
+        "confidence": 1.0,
+        "controversial": false
+      },
+      "copyright_holder": {
+        "field": "copyright_holder",
+        "page_value": "Excellence and Innovation in Learning and Teaching - Open Access",
+        "pdf_value": "FrancoAngeli",
+        "chosen_value": "FrancoAngeli",
+        "chosen_source": "pdf",
+        "discrepancy": true,
+        "ai_reason": "Il copyright dichiarato in prima pagina PDF è normalmente più affidabile della landing page; valori tipo autori sono sospetti.",
+        "confidence": 0.97,
+        "controversial": false
+      },
+      "copyright_year": {
+        "field": "copyright_year",
+        "page_value": "2026",
+        "pdf_value": null,
+        "chosen_value": "2026",
+        "chosen_source": "page",
+        "discrepancy": true,
+        "ai_reason": "PDF non offre un valore utilizzabile.",
+        "confidence": 0.95,
+        "controversial": false
+      },
+      "license_url": {
+        "field": "license_url",
+        "page_value": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+        "pdf_value": "http://creativecommons.org",
+        "chosen_value": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+        "chosen_source": "page",
+        "discrepancy": true,
+        "ai_reason": "L'URL di licenza della landing page è in genere più pulito; il PDF aiuta solo se la pagina è vuota.",
+        "confidence": 0.9,
+        "controversial": false
+      }
+    },
+    "pdf_ai_resolution": null,
+    "raw_dc_rights": [
+      "Copyright (c) 2026 Excellence and Innovation in Learning and Teaching - Open Access"
+    ],
+    "tdm_notice": "FrancoAngeli - All rights for Text and Data Mining (TDM), AI training, and all similar technologies are reserved.",
+    "dc_context": {
+      "dc_type": "Text.Serial.Journal",
+      "dc_article_type": "Rethinking the University in the Age of Artificial Intelligence a cura di Marina De Rossi, Ettore Bolisani, Carlo Mariconda",
+      "meta_generator": "Open Journal Systems 3.3.0.16"
+    },
+    "html_title": "The Digital Ecosystem Supporting Learning: The University of Padova’s Experience in the Age of Artificial Intelligence | Excellence and Innovation in Learning and Teaching - Open Access",
+    "warnings": [],
+    "warning_objects": [],
+    "ai_diagnostics": null,
+    "transport": {
+      "requested_url": "https://journals.francoangeli.it/index.php/exioa/article/view/23995",
+      "final_url": "https://journals.francoangeli.it/index.php/exioa/article/view/23995",
+      "http_status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "last_modified_header": null,
+      "etag_header": null,
+      "retrieved_at_utc": "2026-12-07T18:26:53Z"
+    },
+    "schema_profile_name": "OpenAIRE Guidelines for Literature Repository Managers v4.0.0",
+    "internal_schema_title": "SEA OJS/OpenAIRE extractor output profile v2.0",
+    "locale_sweep": {
+      "enabled": true,
+      "generated_at_utc": "2026-12-07T18:26:54Z",
+      "variants": [
+        {
+          "locale": "en_US",
+          "lang": "en",
+          "status": "ok",
+          "set_locale_url": "https://journals.francoangeli.it/index.php/exioa/user/setLocale/en_US?source=%2Findex.php%2Fexioa%2Farticle%2Fview%2F23995",
+          "final_url": "https://journals.francoangeli.it/index.php/exioa/article/view/23995",
+          "added_titles": 0,
+          "added_descriptions": 0,
+          "added_subjects": 5,
+          "raw_counts": {
+            "title_variants": 1,
+            "descriptions": 1,
+            "subjects": 5
+          }
+        },
+        {
+          "locale": "it_IT",
+          "lang": "it",
+          "status": "ok",
+          "set_locale_url": "https://journals.francoangeli.it/index.php/exioa/user/setLocale/it_IT?source=%2Findex.php%2Fexioa%2Farticle%2Fview%2F23995",
+          "final_url": "https://journals.francoangeli.it/index.php/exioa/article/view/23995",
+          "added_titles": 1,
+          "added_descriptions": 1,
+          "added_subjects": 0,
+          "raw_counts": {
+            "title_variants": 1,
+            "descriptions": 1,
+            "subjects": 5
+          }
+        }
+      ],
+      "policy": "Localized OJS pages are harvested through /user/setLocale links. Literal fields from localized pages are added as candidates for titles, descriptions, and subjects; hard bibliographic fields are not overwritten by locale sweep."
+    },
+    "pdf_compare_temp_path": "C:\\dev\\SCRAPER\\EILT_2026_acquisizione\\tentativi\\23995\\20261207_192653_4cdbb820\\temp\\2499-507X\\23995\\2499-507X_23995.pdf_compare.json",
+    "pdf_first_page_merge": {
+      "generated_at_utc": "2026-12-07T18:26:56Z",
+      "source_pdf_path": "C:\\dev\\SCRAPER\\EILT_2026_acquisizione\\tentativi\\23995\\20261207_192653_4cdbb820\\output\\2499-507X\\23995\\2499-507X_23995.pdf",
+      "mode": "rule_based_pdf_merge",
+      "page_candidates": {
+        "title": "The Digital Ecosystem Supporting Learning: The University of Padova’s Experience in the Age of Artificial Intelligence",
+        "submitted_date": "2026-10-13",
+        "accepted_date": null,
+        "copyright_holder": "Excellence and Innovation in Learning and Teaching - Open Access",
+        "copyright_year": "2026",
+        "license_url": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+        "publisher": "FrancoAngeli.it",
+        "journal_title": "Excellence and Innovation in Learning and Teaching - Open Access",
+        "resource_language": "en",
+        "creator_names": [
+          "Dario Da Re"
+        ]
+      },
+      "pdf_first_page": {
+        "pdf_path": "C:\\dev\\SCRAPER\\EILT_2026_acquisizione\\tentativi\\23995\\20261207_192653_4cdbb820\\output\\2499-507X\\23995\\2499-507X_23995.pdf",
+        "generated_at_utc": "2026-12-07T18:26:56Z",
+        "reader_available": true,
+        "embedded_metadata": {
+          "title": null,
+          "author": null,
+          "subject": null,
+          "creator": "Adobe InDesign CS6 (Macintosh)",
+          "producer": "Adobe PDF Library 10.0.1",
+          "keywords": null,
+          "creation_date": "2026-11-04",
+          "mod_date": "2026-11-04"
+        },
+        "front_text_excerpt": "Excellence and Innovation in Learning and Teaching (ISSNe 2499-507X), 2026, 1 Special Issue Doi: 10.3280/exioa1-2026oa23995 The Digital Ecosystem Su pporting Learning: The University of Padova’s Ex perience in the Age of Artificial Intelligence Dario Da Re* Riassunto L’Università di Padova ha sviluppato un ecosistema digitale integrato a supporto dell’insegnamento e dell’apprendimento, fondato su una combinazione coerente di piattaforme, servizi e strumenti di intelligenza artificiale. Basato su Moodle e potenziato grazie al progetto PNRR Digital Education Hub ALM@, l’ecosistema in tegra infrastrutture tecnologiche avanzate, risorse multimediali, formazione del personale docente e soluzioni per l’accessibilità all’interno di una strategia istituzionale unitaria. L’ampia diffusione e l’intenso utilizzo delle pi attaforme dimostrano la capacità del sistema di sostenere l’innovazione didattica su larga scala. L’integrazione di servizi basati sull’IA amplia ulteriormente le potenzialità dell’ecosistema, favorendo apprendiment o personalizzato, partecipazione attiva e miglioramento continuo, offrendo un m odello scalabile per la trasformazione digitale dell’istruzione superiore. Parole chiave: Ecosistema digitale; Istruzi one superiore; Intelligenza artificiale; Moodle; Innovazione didattica Abstract The University of Padova has developed an integrated digital ecosystem that supports teaching and learning through a coherent combination of platforms, services, and artificial intelligence tools. Built around Moodle and strengthened by the PNRR Digital Education Hub ALM@ project, the ecosystem combines advanced technological infrastructur es, multimedia resources, faculty * Director Digital Learning and Multimedia Office, University of Padova. Copyright © FrancoAngeli This work is released under Creative Commons Attribution - Non-Commercial – No Derivatives License. For terms and conditions of usage please see: http://creativecommons.org",
+        "body_language_sample_page": 3,
+        "body_text_excerpt": "75 resources. Zoom recorded approximately 600,000 meetings for over 25 million minutes annually. Kaltura/Mediaspace holds more than 400,000 videos, 5.1 million views in 2025, and nearly 30 million minutes consumed by 58,642 unique users in 192 countries ‒ a global reach made possible in part by the new multimedia production infrastructures f unded by the PNRR, which translate into a measurable impact on the quality of the educational offering. On the engagement front, Wooclap recorded 16,861 events with 2,266,869 responses from approximately 204,000 unique participants: active learning practised at mass scale, normalised also through the training activities carried out within the ALM@ network. On the accessibility side, ReadSpeaker and the Brickfield Accessibility Toolkit ensure materials are available in alternative formats for students with learning disab ilities, special educational needs, and other disabilities, in line with the European Accessibility Act ‒ with dedicated training pathways developed and dissemi nated specifically within the ALM@ framework. The most advanced expression of this ecosystem is Lucrez-IA, a virtual assistant based on Anthropic models (currently Claude Sonnet 4.6) and natively integrable into Moodle. With over 6,000 users, 20,000 conversations, and nearly 200,000 million tokens processed daily , this is not an experiment but a production service. The January 2026 release also introduces specific Moodle plugins, including: a per-course AI tutor, an automatic question generator, a professional simulator, an automatic course builder, a lesson recorder with live transcription, and AI feedback for assignments. Here too, the expertise aggregated within the ALM@ network has helped define use cases and quality criteria that guide the system’s evolution. This trajectory is part of a broader vision represented by the Lifelong Learning platform ‒ with UniPd being the first in Italy to issue micro- credentials ‒ and by the PNRR ALM@ project, which has operated on three synergistic levels: new human resour ces dedicated to teaching innovation, advanced multimedia infrastructures, and a culture of innovation disseminated through communities of practice and continuous training. The result is an integrated, inclusive, and continuously evolving architecture, capable of meeting the challenges of contemporary education with the robustness of an institution that measures its outcomes in billions of interactions. Sitografia ALMA (s.d.). ALMA – Advanced Learning Multimedia Alliance . -- Tratto da https://www.almarete.it/. Copyright © FrancoAngeli This work is released under Creative Commons Attribution - Non-Commercial – No Derivatives License. For terms and conditions of usage please see: http://creativecommons.org",
+        "body_language_guess": "en",
+        "regex_candidates": {
+          "title": null,
+          "submitted_date": null,
+          "accepted_date": null,
+          "copyright_holder": "FrancoAngeli",
+          "copyright_year": null,
+          "license_url": "http://creativecommons.org"
+        },
+        "error": null
+      },
+      "pdf_fields": {
+        "title": {
+          "value": null,
+          "confidence": 0.0,
+          "evidence": null,
+          "well_formed": false,
+          "use_allowed": false
+        },
+        "submitted_date": {
+          "value": null,
+          "confidence": 0.0,
+          "evidence": null
+        },
+        "accepted_date": {
+          "value": null,
+          "confidence": 0.0,
+          "evidence": null
+        },
+        "copyright_holder": {
+          "value": "FrancoAngeli",
+          "confidence": 0.97,
+          "evidence": null
+        },
+        "copyright_year": {
+          "value": null,
+          "confidence": 0.0,
+          "evidence": null
+        },
+        "license_url": {
+          "value": "http://creativecommons.org",
+          "confidence": 0.9,
+          "evidence": null
+        }
+      },
+      "comparisons": {
+        "title": {
+          "page_value": "The Digital Ecosystem Supporting Learning: The University of Padova’s Experience in the Age of Artificial Intelligence",
+          "pdf_value": null,
+          "preferred_source": "page",
+          "chosen_value": "The Digital Ecosystem Supporting Learning: The University of Padova’s Experience in the Age of Artificial Intelligence",
+          "confidence": 0.95,
+          "controversial": false,
+          "reason": "PDF non offre un valore utilizzabile."
+        },
+        "submitted_date": {
+          "page_value": "2026-10-13",
+          "pdf_value": null,
+          "preferred_source": "page",
+          "chosen_value": "2026-10-13",
+          "confidence": 0.95,
+          "controversial": false,
+          "reason": "PDF non offre un valore utilizzabile."
+        },
+        "accepted_date": {
+          "page_value": null,
+          "pdf_value": null,
+          "preferred_source": "none",
+          "chosen_value": null,
+          "confidence": 1.0,
+          "controversial": false,
+          "reason": "Valore assente in entrambe le fonti."
+        },
+        "copyright_holder": {
+          "page_value": "Excellence and Innovation in Learning and Teaching - Open Access",
+          "pdf_value": "FrancoAngeli",
+          "preferred_source": "pdf",
+          "chosen_value": "FrancoAngeli",
+          "confidence": 0.97,
+          "controversial": false,
+          "reason": "Il copyright dichiarato in prima pagina PDF è normalmente più affidabile della landing page; valori tipo autori sono sospetti."
+        },
+        "copyright_year": {
+          "page_value": "2026",
+          "pdf_value": null,
+          "preferred_source": "page",
+          "chosen_value": "2026",
+          "confidence": 0.95,
+          "controversial": false,
+          "reason": "PDF non offre un valore utilizzabile."
+        },
+        "license_url": {
+          "page_value": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+          "pdf_value": "http://creativecommons.org",
+          "preferred_source": "page",
+          "chosen_value": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+          "confidence": 0.9,
+          "controversial": false,
+          "reason": "L'URL di licenza della landing page è in genere più pulito; il PDF aiuta solo se la pagina è vuota."
+        }
+      },
+      "ai_raw": null
+    },
+    "conflict_log_temp_path": "C:\\dev\\SCRAPER\\EILT_2026_acquisizione\\tentativi\\23995\\20261207_192653_4cdbb820\\temp\\2499-507X\\23995\\2499-507X_23995.conflicts.json",
+    "locale_quality": {
+      "canonical_language_hint": {
+        "value": "en",
+        "source": "pdf:body_language_guess",
+        "hints": {
+          "pdf_body_language": "en",
+          "article_language": "en",
+          "internal_resource_language": "en",
+          "description_language_guess": "en"
+        }
+      },
+      "resource_language_normalisation": {
+        "original_article_language": "en",
+        "original_internal_language": "en",
+        "chosen_language": "en",
+        "chosen_source": "pdf:body_language_guess",
+        "note": "Resource language normalised after comparing metadata, literal content, and PDF/body-language hints."
+      },
+      "false_multilingual_literals_removed": {
+        "title_variants": [
+          {
+            "field": "title_variants",
+            "reason": "exact_duplicate_cross_language",
+            "dropped_lang": "it",
+            "kept_lang": "en",
+            "value_preview": "The Digital Ecosystem Supporting Learning: The University of Padova’s Experience in the Age of Artificial Intelligence",
+            "dropped_source": "locale:it_IT:meta:citation_title",
+            "kept_source": "meta:citation_title"
+          }
+        ],
+        "descriptions": [
+          {
+            "field": "descriptions",
+            "reason": "exact_duplicate_cross_language",
+            "dropped_lang": "it",
+            "kept_lang": "en",
+            "value_preview": "The University of Padova has developed an integrated digital ecosystem that supports teaching and learning through a coherent combination of platforms, services",
+            "dropped_source": "locale:it_IT:meta:DC.Description",
+            "kept_source": "meta:DC.Description"
+          }
+        ],
+        "subjects": [
+          {
+            "field": "subjects",
+            "reason": "identical_keyword_set_cross_language",
+            "dropped_lang": "it",
+            "kept_lang": "en",
+            "values": [
+              "Digital ecosystem",
+              "Higher education",
+              "Artificial intelligence",
+              "Moodle",
+              "Educational innovation"
+            ]
+          }
+        ]
+      }
+    }
+  }
+}

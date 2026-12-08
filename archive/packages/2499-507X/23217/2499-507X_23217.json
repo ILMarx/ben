@@ -1,0 +1,1023 @@
+{
+  "source_url": "https://journals.francoangeli.it/index.php/exioa/article/view/23217",
+  "scraped_at_utc": "2026-12-07T18:25:47Z",
+  "fetched_at_utc": "2026-12-07T18:25:47Z",
+  "source_mode": "live_url",
+  "source_html_sha256": "37cf822cbd98b674c425d467843ca24b3dd6c27abb00f94b13b0921256644b83",
+  "extractor_version": "0.7.9",
+  "strategy": {
+    "mode": "metadata-first, deterministic, OpenAIRE-aligned export plus richer internal JSON",
+    "priority": [
+      "citation_* meta",
+      "DC.* meta",
+      "visible DOM fallback",
+      "explicit null/[]"
+    ],
+    "title_policy": "Single export title only. Multilingual or alternative titles are preserved in internal.title_variants.",
+    "language_policy": "dc:language is treated as the resource language. Multilingual metadata literal languages are tracked separately in internal.metadata_languages.",
+    "dates_policy": "Export dates are limited to Accepted, Available, Issued. Available falls back to Issued when absent. Submitted, Created and Modified stay in internal.internal_dates.",
+    "alternate_identifier_policy": "Internal article IDs are not exported as OpenAIRE alternateIdentifiers; they are preserved only in internal.article_ID/object_ID.",
+    "description_policy": "Preserve multilingual DC.Description entries when present.",
+    "files_policy": "citation_pdf_url is preferred for oaire:file/fulltext extraction; viewer URLs are deterministically converted to download URLs for internal PDF assets and local PDF saving.",
+    "references_policy": "All citation_reference values are preserved as supplemental data; no promotion to OpenAIRE relatedIdentifier.",
+    "warning_diagnostics_policy": "If enabled, warnings can trigger an advisory OpenAI call with automatic second attempt and user-controlled further retry loop; AI output is supplemental and never mutates extracted metadata automatically."
+  },
+  "article": {
+    "title": {
+      "datacite:title": "Bridging the Gap: The Development of Argumentative Skills in Italian Higher Education. A National Case Study",
+      "titleType": null,
+      "source": "EILT_Master_migrazione_SEMPLIFICATO.xlsx"
+    },
+    "creators": [
+      {
+        "sequence": 1,
+        "creatorName": "Francesca Crudele",
+        "nameType": "Personal",
+        "givenName": "Francesca",
+        "familyName": "Crudele",
+        "nameIdentifiers": [
+          {
+            "nameIdentifier": "0000-0003-1598-2791",
+            "nameIdentifierScheme": "ORCID",
+            "schemeURI": "https://orcid.org",
+            "source": "PDF p.1"
+          }
+        ],
+        "affiliations": [
+          "University of Padua, Italy"
+        ],
+        "source": "meta:citation_author(+citation_author_institution/+citation_author_orcid)"
+      },
+      {
+        "sequence": 2,
+        "creatorName": "Juliana Elisa Raffaghelli",
+        "nameType": "Personal",
+        "givenName": "Juliana Elisa",
+        "familyName": "Raffaghelli",
+        "nameIdentifiers": [
+          {
+            "nameIdentifier": "0000-0002-8753-6478",
+            "nameIdentifierScheme": "ORCID",
+            "schemeURI": "https://orcid.org",
+            "source": "PDF p.1"
+          }
+        ],
+        "affiliations": [
+          "University of Padua, Italy"
+        ],
+        "source": "meta:citation_author(+citation_author_institution/+citation_author_orcid)"
+      }
+    ],
+    "contributors": [],
+    "fundingReferences": [],
+    "alternateIdentifiers": [
+      {
+        "value": "https://journals.francoangeli.it/index.php/exioa/article/view/23217",
+        "alternateIdentifierType": "URL",
+        "source": "meta:citation_abstract_html_url"
+      }
+    ],
+    "relatedIdentifiers": [],
+    "dates": [
+      {
+        "value": "2026-07-21",
+        "dateType": "Available",
+        "source": "EILT_Master_migrazione_SEMPLIFICATO.xlsx"
+      },
+      {
+        "value": "2026-07-21",
+        "dateType": "Issued",
+        "source": "EILT_Master_migrazione_SEMPLIFICATO.xlsx"
+      },
+      {
+        "value": "2026-05-20",
+        "dateType": "Accepted",
+        "source": "EILT_Master_migrazione_SEMPLIFICATO.xlsx"
+      }
+    ],
+    "datesByType": {
+      "Available": "2026-07-21",
+      "Issued": "2026-07-21",
+      "Accepted": "2026-05-20"
+    },
+    "language": {
+      "value": "en",
+      "source": "EILT_Master_migrazione_SEMPLIFICATO.xlsx"
+    },
+    "publisher": {
+      "value": "FrancoAngeli.it",
+      "source": "dom:#customblock-publisher"
+    },
+    "resourceType": {
+      "value": "journal article",
+      "resourceTypeGeneral": "literature",
+      "uri": "http://purl.org/coar/resource_type/c_6501",
+      "source": "meta:DC.Type",
+      "local_article_type": "Saggi e ricerche"
+    },
+    "descriptions": [
+      {
+        "value": "Argumentative skills are central to persuasion, problem-solving, and self-advocacy, all abilities connected with developing a critical and personal perspective on information. Despite their relevance, argumentative approaches are not always systematically integrated in Higher Education (HE). This research examines the case of Italian HE institutions by analysing the syllabi of 133 courses from 47 public universities through stratified random sampling. The analysis investigates the presence and relevance of argumentative skills across learning objectives, teaching activities, and assessment practices. Findings revealed a limited and often fragmented inclusion of argumentative skills, frequently reduced to general comprehension and communication abilities, with weak alignment across curricular components. While references to argumentation are present, they often lack depth and coherent pedagogical integration. These findings point to the need for a more intentional and structured approach to developing argumentative skills, including a reconsideration of current curriculum design and a clearer integration and alignment of argumentation and critical thinking within teaching and assessment practices.",
+        "lang": "en",
+        "source": "EILT_Master_migrazione_SEMPLIFICATO.xlsx"
+      }
+    ],
+    "format": {
+      "value": "application/pdf",
+      "source": "meta:DC.Format"
+    },
+    "resourceIdentifier": {
+      "value": "10.3280/exioa1-2026oa23217",
+      "identifierType": "DOI",
+      "source": "EILT_Master_migrazione_SEMPLIFICATO.xlsx"
+    },
+    "accessRights": {
+      "value": "open access",
+      "rightsURI": "http://purl.org/coar/access_right/c_abf2",
+      "source": "dom:copyrightModal"
+    },
+    "source": {
+      "journal_title": "Excellence and Innovation in Learning and Teaching",
+      "journal_title_raw": "Excellence and Innovation in Learning and Teaching - Open Access",
+      "journal_title_source": "meta:citation_journal_title",
+      "journal_abbrev": "EXIOA",
+      "issn": "2499-507X",
+      "uri": "https://journals.francoangeli.it/index.php/exioa",
+      "volume": "11",
+      "issue": "1",
+      "source_string": "Excellence and Innovation in Learning and Teaching - Open Access",
+      "source_string_source": "meta:citation_journal_title",
+      "issue_year": "2026",
+      "issue_title": "Formazione superiore per competenze digitali e trasversali: approcci innovativi",
+      "issue_designation": "1",
+      "is_special_issue": false
+    },
+    "subjects": [
+      {
+        "value": "argumentative skills",
+        "lang": "en",
+        "source": "EILT_Master_migrazione_SEMPLIFICATO.xlsx"
+      },
+      {
+        "value": "critical thinking",
+        "lang": "en",
+        "source": "EILT_Master_migrazione_SEMPLIFICATO.xlsx"
+      },
+      {
+        "value": "higher education",
+        "lang": "en",
+        "source": "EILT_Master_migrazione_SEMPLIFICATO.xlsx"
+      },
+      {
+        "value": "syllabi analysis",
+        "lang": "en",
+        "source": "EILT_Master_migrazione_SEMPLIFICATO.xlsx"
+      },
+      {
+        "value": "Italian context",
+        "lang": "en",
+        "source": "EILT_Master_migrazione_SEMPLIFICATO.xlsx"
+      }
+    ],
+    "licenseCondition": {
+      "value": "Creative Commons Attribution - Non-Commercial - No Derivatives 4.0 License (CC BY-NC-ND 4.0)",
+      "uri": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+      "source": "EILT_Master_migrazione_SEMPLIFICATO.xlsx"
+    },
+    "copyright": {
+      "holder": "FrancoAngeli",
+      "holder_source": "EILT_Master_migrazione_SEMPLIFICATO.xlsx",
+      "year": 2026,
+      "year_source": "EILT_Master_migrazione_SEMPLIFICATO.xlsx"
+    },
+    "coverage": null,
+    "size": null,
+    "geoLocation": [],
+    "resourceVersion": null,
+    "files": [
+      {
+        "url": "https://journals.francoangeli.it/index.php/exioa/article/download/23217/4346",
+        "mimeType": "application/pdf",
+        "accessRightsURI": "http://purl.org/coar/access_right/c_abf2",
+        "objectType": "fulltext",
+        "source": "EILT_Master_migrazione_SEMPLIFICATO.xlsx"
+      }
+    ],
+    "citation": {
+      "citationTitle": "Excellence and Innovation in Learning and Teaching",
+      "citationVolume": "11",
+      "citationIssue": "1",
+      "citationStartPage": "60",
+      "citationEndPage": "82",
+      "citationEdition": null,
+      "citationConferencePlace": null,
+      "citationConferenceDate": null,
+      "citationString": "Crudele, F., & Raffaghelli, J. E. (2026). Bridging the Gap: The Development of Argumentative Skills in Italian Higher Education. A National Case Study. Excellence and Innovation in Learning and Teaching - Open Access , (1). https://doi.org/10.3280/exioa1-2026oa23217",
+      "articleTitleEcho": "Bridging the Gap: The Development of Argumentative Skills in Italian Higher Education. A National Case Study"
+    },
+    "audience": null,
+    "references": {
+      "items": [
+        "ANVUR (2012). TECO: Test sulle competenze. https://www.anvur.it/teco/.",
+        "ANVUR (2020). La rilevazione TECO 2020. https://www.anvur.it/attivita/ava/teco-test-sulle-competenze/rilevazioni-teco/la-rilevazione-teco-2020/.",
+        "Bain K. (2004). What the best college teachers do. Harvard University Press.",
+        "Balaban-Sali J. (2012). New media literacies of communication students. Contemporary Educational Technology, 3(4): 265-277. Doi: 10.30935/cedtech/6083.",
+        "Biesta G. (2015). Resisting the seduction of the global education measurement industry: Notes on the social psychology of PISA. Ethics and Education, 10(3): 348-360. Doi: 10.1080/17449642.2015.1106030.",
+        "Biggs J. (2003). Teaching for quality learning at university. Society for Research into Higher Education & Open University Press.",
+        "Bozkurt A., Xiao F., Lambert S., Pazurek A., Crompton H., Koseoglu S., Farrow R., Bond M., Nerantzi C., Honeychurch S., Bali M., Dron J., Mir K., Stewart, B. Stewart B., Costello E., Mason J., Stracke C., Romero-Hall E., & Jandric P. (2023). Speculative futures on ChatGPT and generative artificial intelligence (AI): A collective reflection from the educational landscape, 18(1): 53-130. Doi: 10.5281/zenodo.7636568.",
+        "Calvani A., Fini A., & Ranieri M. (2009). La competenza digitale nella scuola. Modelli teorici e strumenti di valutazione. International Journal of Developmental and Educational Psychology, 4: 299-308.",
+        "Colombo A. (2018). Il testo argomentativo: Presupposti pedagogici e modelli di analisi. In: A. Colombo (Eds.). I pro e i contro (pp. 59-84). La Nuova Italia.",
+        "Commissione Europea (2020). Digital education action plan 2021-2027: Resetting education and training for the digital age. European Education Area. https://education.ec.europa.eu/focus-topics/digital-education/action-plan.",
+        "Corsini C. (2020). I Test TECO sulle competenze in università: problemi e prospettive. Pedagogia Più Didattica, 6(1). Doi: 10.14605/PD612004.",
+        "Cortiana P. (2017). Multimodalità e scrittura tradizionale a confronto: Un intervento nella scuola secondaria. Italian Journal of Educational Technology, 25(3). Doi: 10.17471/2499-4324/915.",
+        "Crudele F., & Raffaghelli J. E. (2023). Ripensare le mappe argomentative nei nuovi contesti multimodali: Una revisione narrativa della letteratura. Media Education, 14(2). Doi: 10.36253/me-13801.",
+        "Crudele F. & Raffaghelli J.E. (2024). Argumentative Skills in Higher Education: An analysis of university course Syllabus. [Data set]. Zenodo. https://zenodo.org/doi/10.5281/zenodo.13255690.",
+        "Danielsson K., & Selander S. (2021). Working with multimodal mexts in education. In: K. Danielsson & S. Selander (Eds.), Multimodal texts in disciplinary education. A comprehensive framework (pp. 25-43). Springer. Doi: 10.1007/978-3-030-63960-0_4.",
+        "De Rossi M. & Fedeli M. (2022). Costruire percorsi di faculty development. Pensa Multimedia.",
+        "Dwi H., & Purwati O. (2022). Improving students’ critical thinking through guided discovery learning method in argumentative texts reading. ELS Journal on Interdisciplinary Studies in Humanities, 5(4): 701-705. Doi: 10.34050/elsjish.v5i4.24826.",
+        "Filter bubble (Accessed August 12, 2024). Wikipedia. https://en.wikipedia.org/wiki/Filter_bubble.",
+        "Frau-Meigs D. (2019). Information disorders: Risks and opportunities for digital media and information literacy?. Medijske Studije [Media Studies], 10(19): 10-28. Doi: 10.20901/ms.10.19.1.",
+        "Hamilton L., & Corbett-Whittier C. (2013). Defining case study in education research. In: L. Hamilton & C. Corbett-Whittier (Eds.). Using case study in education research (pp. 1-18). SAGE Publications. Doi: 10.4135/9781473913851.",
+        "INDIRE (2011). Insegnare a leggere in Europa: Contesti, politiche e pratiche – Eurydice Italia. Commissione Europea-Eurydice. https://eurydice.indire.it/pubblicazioni/insegnare-a-leggere-in-europa-contesti-politiche-e-pratiche/.",
+        "INVALSI (2015). Indagine OCSE PISA 2015: I risultati degli studenti italiani in scienze, matematica e lettura. https://www.invalsi.it/invalsi/ri/pisa2015/doc/rapporto_PISA_2015.pdf.",
+        "INVALSI (2018). Risultati OCSE-PISA 2018. https://www.invalsi.it/invalsi/ri/pisa2018.php?page=pisa2018_it_07.",
+        "INVALSI (2022). OCSE PISA 2022 I Risultati degli studenti Italiani in matematica, lettura e scienze. https://invalsi-areaprove.cineca.it/docs/2024/Indagini%20internazionali/RAPPORTI/Rapporto_nazionale_PISA2022_.pdf.",
+        "Iordanou K., & Rapanta C. (2021). “Argue With Me”: A Method for Developing Argument Skills. Frontiers in Psychology, 12. Doi: 10.3389/fpsyg.2021.631203.",
+        "Jandrić P., MacKenzie A., & Knox J. (2024). Postdigital research: Genealogies, challenges, and future perspectives. Postdigital Science and Education, 6(2): 409-415. Doi: 10.1007/s42438-022-00306-3.",
+        "Koçoğlu A., & Kanadli S. (2024). Effect of argumentation-based instruction on student achievement: A mixed-research synthesis. Asia Pacific Education Review. Doi: 10.1007/s12564-024-09945-6.",
+        "Knox J. (2019). What does the ‘postdigital’ mean for education? Three critical perspectives on the digital, with implications for educational research and practice. Postdigital Science and Education, 1(2): 357-370. Doi: 10.1007/s42438-019-00045-y.",
+        "Kuhn D. (1991). The Skills of Argument. Cambridge University Press.",
+        "Lucisano P. (2016). La misura delle misure e la validità educativa. Italian Journal of Educational Research, 16: 59-70. https://ojs.pensamultimedia.it/index.php/sird/article/view/1775.",
+        "Lund B., & Wang T. (2023). Chatting about ChatGPT: How may AI and GPT impact academia and libraries?. Library Hi Tech News, 40(3). Doi: 10.1108/LHTN-01-2023-0009.",
+        "Moretti G. (2010). Lucia Lumbelli (2009). La comprensione come problema. Il punto di vista cognitivo. Roma - Bari: Laterza. Journal of Educational, Cultural and Psychological Studies (ECPS Journal), 1(2). https://www.ledonline.it/index.php/ECPS-Journal/article/view/121/97.",
+        "Raffaghelli J. E. (2017). Data Literacy in the context of Big and Open Data: An educational challenge. Formazione & insegnamento, 15(3): 299-324. Doi: 10.7346/-fei-XV-03-17_21.",
+        "Raffaghelli J. E. (2018). Educators’ Data Literacy: Supporting critical perspectives in the context of a «datafied» education. In: M. K. Borges, L. Menichetti, & M. Ranieri (Eds.). Teacher education & training on it between Europe and Latin America (pp. 91-109). Aracne Editrice. Doi: 10.4399/97888255210238.",
+        "Raffaghelli J. E., & Stewart B. (2020). Centering complexity in ‘educators’ data literacy’ to support future practices in faculty development: A systematic review of the literature. Teaching in Higher Education, 25(4): 435-455. Doi: 10.1080/13562517.2019.1696301.",
+        "Raffaghelli J. E., & Grion V. (2023). Beyond Just Metrics: For a Renewed Approach to Assessment in Higher Education. In: J. E. Raffaghelli & A. Sangrà (Eds.). Data Cultures in Higher Education: Emergent Practices and the Challenge Ahead (pp. 89-121). Springer International Publishing. Doi: 10.1007/978-3-031-24193-2_4.",
+        "Raffaghelli J. E. (2024). (Post)Digital Scholarship. Professionalità accademica e trasformazione tecnologica in università. Manoscritto 2.0. Pensa Multimedia. https://www.pensamultimedia.it/libro/9791255681205.",
+        "Ranieri M., Cuomo S., & Biagini G. (2024). Scuola e intelligenza artificiale. Tascabili Faber.",
+        "Rapanta C., Garcia-Mila M., & Gilabert S. (2013). What is meant by argumentative competence? An integrative review of methods of analysis and assessment in education. Review of Educational Research, 83(4): 483-520. Doi: 10.3102/0034654313487606.",
+        "Rivoltella P. C. (2020). Nuovi alfabeti. Educazione e culture nella società post-mediale. Scholè.",
+        "Romero-Hall E., & Li L. (2020). A Syllabi analysis of social media for teaching and learning courses. Journal of Teaching and Learning, 14(1): 13-8. Doi: 10.22329/JTL.V14I1.6246.",
+        "Scolari C. A. (2019). Dalla alfabetizzazione mediatica all’alfabetizzazione transmediale. DigitCult. Scientific Journal on Digital Cultures, 37-46. Doi: 10.4399/97888255263184.",
+        "Serbati A., Maniero S., Bracale M., & Caretta S. (2021). Come costruire un syllabus learner-centred? Creazione e validazione di una rubrica di (auto)valutazione del syllabus. Excellence and Innovation in Learning and Teaching - Open Access, 6(1). Doi: 10.3280/exioa1-2021oa12067.",
+        "Serbati A., Picasso F., Doria B., & Grion V. (2022). Learning outcomes and constructive alignment in the Mega-Universities Syllabi: which “promises” to students?. Form@re - Open Journal Per La Formazione in Rete, 22(2): 61-77. Doi: 10.36253/form-13022.",
+        "Tino C. (2022). La costruzione del Syllabus per una didattica innovativa. In: M. De Rossi & M. Fedeli (Eds.). Costruire percorsi di faculty development (pp. 105-133). Pensa Multimedia.",
+        "Viganò R. (2002). Pedagogia e sperimentazione. Metodi e strumenti per la ricerca educativa. Vita e Pensiero.",
+        "Wambsganss T., Niklaus C., Cetto M., Söllner M., Handschuh S., & Leimeister J. M. (2020). AL: An adaptive learning support system for argumentation skills. In: CHI’ 20: Proceedings of the 2020 CHI Conference on Human Factors in Computing Systems (pp. 1-14). Association for Computing Machinery. Doi: 10.1145/3313831.3376732.",
+        "Yarosh J. H. (2021). The syllabus reconstructed: An analysis of traditional and visual syllabi for information retention and inclusiveness. Teaching Sociology, 49(2): 173-183. Doi: 10.1177/0092055X21996784."
+      ],
+      "count": 48,
+      "source": "meta:citation_reference"
+    }
+  },
+  "internal": {
+    "object_ID": "2499-507X_23217",
+    "article_ID": "23217",
+    "slug": "23217",
+    "journal_key": "2499-507X",
+    "raw_identifiers": {
+      "DC.Identifier": "23217",
+      "url_slug": "23217"
+    },
+    "resource_language": "en",
+    "title_variants": [
+      {
+        "value": "Bridging the Gap: The Development of Argumentative Skills in Italian Higher Education. A National Case Study",
+        "lang": "en",
+        "role": "main",
+        "source": "EILT_Master_migrazione_SEMPLIFICATO.xlsx"
+      }
+    ],
+    "metadata_languages": {
+      "resource_language": "en",
+      "title_literal_languages": [
+        "en"
+      ],
+      "description_literal_languages": [
+        "en"
+      ],
+      "subject_literal_languages_raw": [
+        "en"
+      ],
+      "all_literal_languages": [
+        "en"
+      ]
+    },
+    "internal_dates": {
+      "submitted": "2026-04-16",
+      "accepted": "2026-05-20",
+      "created": "2026-07-21",
+      "modified": "2026-07-21",
+      "issued": "2026-07-21",
+      "available": "2026-07-21",
+      "submitted_page": "2026-07-06",
+      "submitted_pdf": "2026-04-16",
+      "accepted_page": null,
+      "accepted_pdf": "2026-05-20"
+    },
+    "resolved_metadata": {
+      "title": {
+        "field": "title",
+        "page_value": "Bridging the Gap: The Development of Argumentative Skills in Italian Higher Education. A National Case Study",
+        "pdf_value": null,
+        "chosen_value": "Bridging the Gap: The Development of Argumentative Skills in Italian Higher Education. A National Case Study",
+        "chosen_source": "page",
+        "discrepancy": true,
+        "ai_reason": "PDF non offre un valore utilizzabile.",
+        "confidence": 0.95,
+        "controversial": false
+      },
+      "submitted": {
+        "field": "submitted_date",
+        "page_value": "2026-07-06",
+        "pdf_value": "2026-04-16",
+        "chosen_value": "2026-04-16",
+        "chosen_source": "pdf",
+        "discrepancy": true,
+        "ai_reason": "La prima pagina PDF riporta esplicitamente la data di submission.",
+        "confidence": 0.98,
+        "controversial": false
+      },
+      "accepted": {
+        "field": "accepted_date",
+        "page_value": null,
+        "pdf_value": "2026-05-20",
+        "chosen_value": "2026-05-20",
+        "chosen_source": "pdf",
+        "discrepancy": true,
+        "ai_reason": "La prima pagina PDF riporta esplicitamente la data di acceptance.",
+        "confidence": 0.98,
+        "controversial": false
+      },
+      "copyright_holder": {
+        "field": "copyright_holder",
+        "page_value": "Excellence and Innovation in Learning and Teaching - Open Access",
+        "pdf_value": "FrancoAngeli",
+        "chosen_value": "FrancoAngeli",
+        "chosen_source": "pdf",
+        "discrepancy": true,
+        "ai_reason": "Il copyright dichiarato in prima pagina PDF è normalmente più affidabile della landing page; valori tipo autori sono sospetti.",
+        "confidence": 0.97,
+        "controversial": false
+      },
+      "copyright_year": {
+        "field": "copyright_year",
+        "page_value": "2026",
+        "pdf_value": null,
+        "chosen_value": "2026",
+        "chosen_source": "page",
+        "discrepancy": true,
+        "ai_reason": "PDF non offre un valore utilizzabile.",
+        "confidence": 0.95,
+        "controversial": false
+      },
+      "license_url": {
+        "field": "license_url",
+        "page_value": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+        "pdf_value": "http://creativecommons.org",
+        "chosen_value": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+        "chosen_source": "page",
+        "discrepancy": true,
+        "ai_reason": "L'URL di licenza della landing page è in genere più pulito; il PDF aiuta solo se la pagina è vuota.",
+        "confidence": 0.9,
+        "controversial": false
+      }
+    },
+    "pdf_assets": {
+      "viewer_url": "https://journals.francoangeli.it/index.php/exioa/article/view/23217/4346",
+      "effective_download_url": "https://journals.francoangeli.it/index.php/exioa/article/download/23217/4346",
+      "local_relative_path": "2499-507X_23217.pdf",
+      "saved": true,
+      "sha256": "66358241658778862269eb66261e0c4145ed8e35ea4febf0abe97f9c33bfd1db",
+      "mimeType": "application/pdf",
+      "http_status": 200,
+      "size_bytes": 791061,
+      "source": "meta:citation_pdf_url",
+      "error": null
+    },
+    "ben_editorial_issue": {
+      "year": "2026",
+      "volume": "11",
+      "issue": "1",
+      "ojs_issue_id": "1713",
+      "is_special_issue": false,
+      "issue_designation": "1",
+      "issue_id": "2026-v11-n1",
+      "issue_label": "Vol. 11, No. 1 (2026)",
+      "issue_title": "Formazione superiore per competenze digitali e trasversali: approcci innovativi",
+      "issue_url": "https://journals.francoangeli.it/index.php/exioa/issue/view/1713"
+    },
+    "ben_migration_v3": {
+      "master": "EILT_Master_migrazione_SEMPLIFICATO.xlsx",
+      "master_sha256": "26a1eed130be7be16621597eab028fe615871809f14fa339ff2bb84c3e1fc5e5",
+      "source_json_sha256": "9d43efcfbbee68e754c0638aaa635b32f22e69454129e47a964d05e77adad857",
+      "generated_at_utc": "2026-12-08T12:53:55Z",
+      "original_title": "Bridging the Gap: The Development of Argumentative Skills in Italian Higher Education. A National Case Study",
+      "original_citation": "Crudele, F., & Raffaghelli, J. E. (2026). Bridging the Gap: The Development of Argumentative Skills in Italian Higher Education. A National Case Study. Excellence and Innovation in Learning and Teaching - Open Access , (1). https://doi.org/10.3280/exioa1-2026oa23217",
+      "title_language": "en",
+      "notes": "2026: metadati dal JSON originale; date e pagine verificate nei PDF (pagine fisiche 1–2 e sequenza marginale). Volume 11 inferito dalla serie annuale; fascicolo da censimento. Vedere Conflitti e registro EILT_2026_verificato.json.",
+      "bilingual_provenance": "{\"Titolo EN\":\"JSON originale: article/title/descriptions/subjects\",\"Abstract EN\":\"JSON originale: article/title/descriptions/subjects\",\"Keywords EN\":\"JSON originale: article/title/descriptions/subjects\"}",
+      "source_validation": {
+        "openaire_profile": {
+          "schema_loaded": true,
+          "schema_profile_name": "OpenAIRE Guidelines for Literature Repository Managers v4.0.0",
+          "missing_mandatory": [],
+          "compatibility_notes": [],
+          "notes": [
+            "Validation is limited to high-confidence mandatory field presence checks and export-profile compatibility checks.",
+            "The JSON may retain richer internal data outside the direct OpenAIRE export slice."
+          ]
+        },
+        "internal_output_schema": {
+          "schema_loaded": true,
+          "validator_available": true,
+          "valid": true,
+          "errors": [],
+          "schema_title": "SEA OJS/OpenAIRE extractor output profile v2.0",
+          "notes": []
+        }
+      },
+      "policy": "Reviewed Excel fields override extracted fields, including empty optional fields. Raw extraction evidence and earlier resolution logs are historical, not current validation."
+    }
+  },
+  "validation": {
+    "openaire_profile": {
+      "schema_loaded": false,
+      "notes": [
+        "Historical source validation retained in internal.ben_migration_v3; no fresh OpenAIRE validation claimed."
+      ]
+    },
+    "internal_output_schema": {
+      "schema_loaded": true,
+      "validator_available": true,
+      "valid": true,
+      "errors": [],
+      "schema_title": "SEA OJS/OpenAIRE extractor output profile v2.0",
+      "notes": [
+        "Validated during BEN migration against bundled schema v2."
+      ]
+    }
+  },
+  "unmapped": {
+    "raw_meta_snapshot": {
+      "citation_journal_title": [
+        "Excellence and Innovation in Learning and Teaching - Open Access"
+      ],
+      "citation_journal_abbrev": [
+        "EXIOA"
+      ],
+      "citation_issn": [
+        "2499-507X"
+      ],
+      "citation_author": [
+        "Francesca Crudele",
+        "Juliana Elisa Raffaghelli"
+      ],
+      "citation_author_institution": [
+        "University of Padua, Italy",
+        "University of Padua, Italy"
+      ],
+      "citation_author_orcid": [],
+      "citation_title": [
+        "Bridging the Gap: The Development of Argumentative Skills in Italian Higher Education. A National Case Study"
+      ],
+      "citation_language": [
+        "en"
+      ],
+      "citation_date": [
+        "2026/07/21"
+      ],
+      "citation_volume": [],
+      "citation_issue": [
+        "1"
+      ],
+      "citation_doi": [
+        "10.3280/exioa1-2026oa23217"
+      ],
+      "citation_abstract_html_url": [
+        "https://journals.francoangeli.it/index.php/exioa/article/view/23217"
+      ],
+      "citation_keywords": [
+        "argumentative skills",
+        "critical thinking",
+        "higher education",
+        "syllabi analysis",
+        "Italian context"
+      ],
+      "citation_pdf_url": [
+        "https://journals.francoangeli.it/index.php/exioa/article/download/23217/4346"
+      ],
+      "citation_reference_count": 48,
+      "DC.Date.created": [
+        "2026-07-21"
+      ],
+      "DC.Date.dateSubmitted": [
+        "2026-07-06"
+      ],
+      "DC.Date.issued": [
+        "2026-07-21"
+      ],
+      "DC.Date.modified": [
+        "2026-07-21"
+      ],
+      "DC.Description_count": 2,
+      "DC.Format": [
+        "application/pdf"
+      ],
+      "DC.Identifier": [
+        "23217"
+      ],
+      "DC.Identifier.DOI": [
+        "10.3280/exioa1-2026oa23217"
+      ],
+      "DC.Identifier.URI": [
+        "https://journals.francoangeli.it/index.php/exioa/article/view/23217"
+      ],
+      "DC.Language": [
+        "en"
+      ],
+      "DC.Rights": [
+        "Copyright (c) 2026 Excellence and Innovation in Learning and Teaching - Open Access",
+        ""
+      ],
+      "DC.Source": [
+        "Excellence and Innovation in Learning and Teaching - Open Access"
+      ],
+      "DC.Source.ISSN": [
+        "2499-507X"
+      ],
+      "DC.Source.Volume": [],
+      "DC.Source.Issue": [
+        "1"
+      ],
+      "DC.Subject_count": 5,
+      "DC.Title": [
+        "Bridging the Gap: The Development of Argumentative Skills in Italian Higher Education. A National Case Study"
+      ],
+      "DC.Title.Alternative": [
+        "Bridging the Gap: The Development of Argumentative Skills in Italian Higher Education. A National Case Study"
+      ],
+      "DC.Type": [
+        "Text.Serial.Journal"
+      ],
+      "DC.Type.articleType": [
+        "Saggi e ricerche"
+      ]
+    },
+    "creator_raw": {
+      "citation_author": [
+        "Francesca Crudele",
+        "Juliana Elisa Raffaghelli"
+      ],
+      "citation_author_institution": [
+        "University of Padua, Italy",
+        "University of Padua, Italy"
+      ],
+      "citation_author_orcid": [],
+      "DC.Creator.PersonalName": [
+        "Francesca Crudele",
+        "Juliana Elisa Raffaghelli"
+      ]
+    },
+    "description_raw": {
+      "DC.Description": [
+        {
+          "content": "Argumentative skills are central to persuasion, problem-solving, and self-advocacy, all abilities connected with developing a critical and personal perspective on information. Despite their relevance, argumentative approaches are not always systematically integrated in Higher Education (HE). This research examines the case of Italian HE institutions by analysing the syllabi of 133 courses from 47 public universities through stratified random sampling. The analysis investigates the presence and relevance of argumentative skills across learning objectives, teaching activities, and assessment practices. Findings revealed a limited and often fragmented inclusion of argumentative skills, frequently reduced to general comprehension and communication abilities, with weak alignment across curricular components. While references to argumentation are present, they often lack depth and coherent pedagogical integration. These findings point to the need for a more intentional and structured approach to developing argumentative skills, including a reconsideration of current curriculum design and a clearer integration and alignment of argumentation and critical thinking within teaching and assessment practices.",
+          "attrs": {
+            "name": "DC.Description",
+            "xml:lang": "en",
+            "content": "Argumentative skills are central to persuasion, problem-solving, and self-advocacy, all abilities connected with developing a critical and personal perspective on information. Despite their relevance, argumentative approaches are not always systematically integrated in Higher Education (HE). This research examines the case of Italian HE institutions by analysing the syllabi of 133 courses from 47 public universities through stratified random sampling. The analysis investigates the presence and relevance of argumentative skills across learning objectives, teaching activities, and assessment practices. Findings revealed a limited and often fragmented inclusion of argumentative skills, frequently reduced to general comprehension and communication abilities, with weak alignment across curricular components. While references to argumentation are present, they often lack depth and coherent pedagogical integration. These findings point to the need for a more intentional and structured approach to developing argumentative skills, including a reconsideration of current curriculum design and a clearer integration and alignment of argumentation and critical thinking within teaching and assessment practices."
+          }
+        },
+        {
+          "content": "Argumentative skills are central to persuasion, problem-solving, and self-advocacy, all abilities connected with developing a critical and personal perspective on information. Despite their relevance, argumentative approaches are not always systematically integrated in Higher Education (HE). This research examines the case of Italian HE institutions by analysing the syllabi of 133 courses from 47 public universities through stratified random sampling. The analysis investigates the presence and relevance of argumentative skills across learning objectives, teaching activities, and assessment practices. Findings revealed a limited and often fragmented inclusion of argumentative skills, frequently reduced to general comprehension and communication abilities, with weak alignment across curricular components. While references to argumentation are present, they often lack depth and coherent pedagogical integration. These findings point to the need for a more intentional and structured approach to developing argumentative skills, including a reconsideration of current curriculum design and a clearer integration and alignment of argumentation and critical thinking within teaching and assessment practices.",
+          "attrs": {
+            "name": "DC.Description",
+            "xml:lang": "it",
+            "content": "Argumentative skills are central to persuasion, problem-solving, and self-advocacy, all abilities connected with developing a critical and personal perspective on information. Despite their relevance, argumentative approaches are not always systematically integrated in Higher Education (HE). This research examines the case of Italian HE institutions by analysing the syllabi of 133 courses from 47 public universities through stratified random sampling. The analysis investigates the presence and relevance of argumentative skills across learning objectives, teaching activities, and assessment practices. Findings revealed a limited and often fragmented inclusion of argumentative skills, frequently reduced to general comprehension and communication abilities, with weak alignment across curricular components. While references to argumentation are present, they often lack depth and coherent pedagogical integration. These findings point to the need for a more intentional and structured approach to developing argumentative skills, including a reconsideration of current curriculum design and a clearer integration and alignment of argumentation and critical thinking within teaching and assessment practices."
+          }
+        }
+      ],
+      "citation_abstract": null
+    },
+    "subject_raw": {
+      "citation_keywords": [
+        {
+          "content": "argumentative skills",
+          "attrs": {
+            "name": "citation_keywords",
+            "xml:lang": "it",
+            "content": "argumentative skills"
+          }
+        },
+        {
+          "content": "critical thinking",
+          "attrs": {
+            "name": "citation_keywords",
+            "xml:lang": "it",
+            "content": "critical thinking"
+          }
+        },
+        {
+          "content": "higher education",
+          "attrs": {
+            "name": "citation_keywords",
+            "xml:lang": "it",
+            "content": "higher education"
+          }
+        },
+        {
+          "content": "syllabi analysis",
+          "attrs": {
+            "name": "citation_keywords",
+            "xml:lang": "it",
+            "content": "syllabi analysis"
+          }
+        },
+        {
+          "content": "Italian context",
+          "attrs": {
+            "name": "citation_keywords",
+            "xml:lang": "it",
+            "content": "Italian context"
+          }
+        }
+      ],
+      "DC.Subject": []
+    },
+    "file_raw": {
+      "items": [
+        {
+          "url": "https://journals.francoangeli.it/index.php/exioa/article/download/23217/4346",
+          "mimeType": "application/pdf",
+          "accessRightsURI": "http://purl.org/coar/access_right/c_abf2",
+          "objectType": "fulltext",
+          "source": "meta:citation_pdf_url"
+        }
+      ],
+      "raw_pdf_url": "https://journals.francoangeli.it/index.php/exioa/article/download/23217/4346",
+      "raw_dom_pdf_url": "https://journals.francoangeli.it/index.php/exioa/article/view/23217/4346",
+      "viewer_url": "https://journals.francoangeli.it/index.php/exioa/article/view/23217/4346",
+      "effective_download_url": "https://journals.francoangeli.it/index.php/exioa/article/download/23217/4346",
+      "raw_dc_format": "application/pdf",
+      "effective_source": "meta:citation_pdf_url"
+    },
+    "pdf_editorial_dates": {
+      "submitted_pdf": "2026-04-16",
+      "accepted_pdf": "2026-05-20",
+      "copyright_holder_pdf": "FrancoAngeli",
+      "copyright_year_pdf": null,
+      "license_url_pdf": "http://creativecommons.org",
+      "embedded_metadata": {
+        "title": null,
+        "author": null,
+        "subject": null,
+        "creator": "Adobe InDesign CS6 (Macintosh)",
+        "producer": "Adobe PDF Library 10.0.1",
+        "keywords": null,
+        "creation_date": "2026-07-21",
+        "mod_date": "2026-07-21"
+      },
+      "front_text_excerpt": "Saggi e ricerche Excellence and Innovation in Learning and Teaching (ISSNe 2499-507X), 2026, 1 Doi: 10.3280/exioa1-2026oa23217 Bridging the Gap: The Development of Argumentative Skills in Italian Higher Education. A National Case Study Francesca Crudele*, Juliana Elisa Raffaghelli^ Abstract Argumentative skills are central to pe rsuasion, problem-solving, and self- advocacy, all abilities connected with developing a critical and personal perspective on information. Despite their relevance, argumentative approaches are not always systematically integr ated in Higher Education (HE). This research examines the case of Italian HE institutions by analysing the syllabi of 133 courses from 47 public universities th rough stratified random sampling. The analysis investigates the presence and relevance of argumentative skills across learning objectives, teaching activities, and assessment practices. Findings revealed a limited and often fragmented inclusion of argumentative skills, frequently reduced to genera l comprehension and communication abilities, with weak alignment across curricular components. While references to argumentation are present, they often lack depth and coherent pedagogical integration. These findings point to th e need for a more intentional and structured approach to developi ng argumentative skills, including a reconsideration of current curriculum design and a clearer integration and alignment of argumentation and criti cal thinking within teaching and assessment practices. Keywords: argumentative skills, critical thinking, higher education, syllabi analysis, Italian context. Article submitted: 16/04/2026.; accepted: 20/05/2026 * University of Padua, FISPPA-Department of Philosophy, Sociology, Pedagogy and Applied Psychology. Corresponding author, e-mail: francesca.crudele@unipd.it; https://orcid.org/0000- 0003-1598-2791. ^ University of Padua, FISPPA-Department of Philosophy, Sociology, Pedagogy and Applied Psychology, e-mail: juliana.raffaghelli@unipd.it; https://orcid.org/0000-0002-8753-6478. The submission is the product of the joined effort of all authors. Copyright © FrancoAngeli This work is released under Creative Commons Attribution - Non-Commercial – No Derivatives License. For terms and conditions of usage please see: http://creativecommons.org",
+      "source": "C:\\dev\\SCRAPER\\EILT_2026_acquisizione\\tentativi\\23217\\20261207_192547_db050e90\\output\\2499-507X\\23217\\2499-507X_23217.pdf",
+      "error": null
+    },
+    "page_rights": {
+      "copyright_holder_page": "Excellence and Innovation in Learning and Teaching - Open Access",
+      "copyright_year_page": 2026,
+      "raw_dc_rights": [
+        "Copyright (c) 2026 Excellence and Innovation in Learning and Teaching - Open Access"
+      ]
+    },
+    "resolution_log": {
+      "title": {
+        "field": "title",
+        "page_value": "Bridging the Gap: The Development of Argumentative Skills in Italian Higher Education. A National Case Study",
+        "pdf_value": null,
+        "chosen_value": "Bridging the Gap: The Development of Argumentative Skills in Italian Higher Education. A National Case Study",
+        "chosen_source": "page",
+        "discrepancy": true,
+        "ai_reason": "PDF non offre un valore utilizzabile.",
+        "confidence": 0.95,
+        "controversial": false
+      },
+      "submitted": {
+        "field": "submitted_date",
+        "page_value": "2026-07-06",
+        "pdf_value": "2026-04-16",
+        "chosen_value": "2026-04-16",
+        "chosen_source": "pdf",
+        "discrepancy": true,
+        "ai_reason": "La prima pagina PDF riporta esplicitamente la data di submission.",
+        "confidence": 0.98,
+        "controversial": false
+      },
+      "accepted": {
+        "field": "accepted_date",
+        "page_value": null,
+        "pdf_value": "2026-05-20",
+        "chosen_value": "2026-05-20",
+        "chosen_source": "pdf",
+        "discrepancy": true,
+        "ai_reason": "La prima pagina PDF riporta esplicitamente la data di acceptance.",
+        "confidence": 0.98,
+        "controversial": false
+      },
+      "copyright_holder": {
+        "field": "copyright_holder",
+        "page_value": "Excellence and Innovation in Learning and Teaching - Open Access",
+        "pdf_value": "FrancoAngeli",
+        "chosen_value": "FrancoAngeli",
+        "chosen_source": "pdf",
+        "discrepancy": true,
+        "ai_reason": "Il copyright dichiarato in prima pagina PDF è normalmente più affidabile della landing page; valori tipo autori sono sospetti.",
+        "confidence": 0.97,
+        "controversial": false
+      },
+      "copyright_year": {
+        "field": "copyright_year",
+        "page_value": "2026",
+        "pdf_value": null,
+        "chosen_value": "2026",
+        "chosen_source": "page",
+        "discrepancy": true,
+        "ai_reason": "PDF non offre un valore utilizzabile.",
+        "confidence": 0.95,
+        "controversial": false
+      },
+      "license_url": {
+        "field": "license_url",
+        "page_value": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+        "pdf_value": "http://creativecommons.org",
+        "chosen_value": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+        "chosen_source": "page",
+        "discrepancy": true,
+        "ai_reason": "L'URL di licenza della landing page è in genere più pulito; il PDF aiuta solo se la pagina è vuota.",
+        "confidence": 0.9,
+        "controversial": false
+      }
+    },
+    "pdf_ai_resolution": null,
+    "raw_dc_rights": [
+      "Copyright (c) 2026 Excellence and Innovation in Learning and Teaching - Open Access"
+    ],
+    "tdm_notice": "FrancoAngeli - All rights for Text and Data Mining (TDM), AI training, and all similar technologies are reserved.",
+    "dc_context": {
+      "dc_type": "Text.Serial.Journal",
+      "dc_article_type": "Saggi e ricerche",
+      "meta_generator": "Open Journal Systems 3.3.0.16"
+    },
+    "html_title": "Bridging the Gap: The Development of Argumentative Skills in Italian Higher Education. A National Case Study | Excellence and Innovation in Learning and Teaching - Open Access",
+    "warnings": [],
+    "warning_objects": [],
+    "ai_diagnostics": null,
+    "transport": {
+      "requested_url": "https://journals.francoangeli.it/index.php/exioa/article/view/23217",
+      "final_url": "https://journals.francoangeli.it/index.php/exioa/article/view/23217",
+      "http_status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "last_modified_header": null,
+      "etag_header": null,
+      "retrieved_at_utc": "2026-12-07T18:25:47Z"
+    },
+    "schema_profile_name": "OpenAIRE Guidelines for Literature Repository Managers v4.0.0",
+    "internal_schema_title": "SEA OJS/OpenAIRE extractor output profile v2.0",
+    "locale_sweep": {
+      "enabled": true,
+      "generated_at_utc": "2026-12-07T18:25:49Z",
+      "variants": [
+        {
+          "locale": "en_US",
+          "lang": "en",
+          "status": "ok",
+          "set_locale_url": "https://journals.francoangeli.it/index.php/exioa/user/setLocale/en_US?source=%2Findex.php%2Fexioa%2Farticle%2Fview%2F23217",
+          "final_url": "https://journals.francoangeli.it/index.php/exioa/article/view/23217",
+          "added_titles": 0,
+          "added_descriptions": 0,
+          "added_subjects": 5,
+          "raw_counts": {
+            "title_variants": 1,
+            "descriptions": 1,
+            "subjects": 5
+          }
+        },
+        {
+          "locale": "it_IT",
+          "lang": "it",
+          "status": "ok",
+          "set_locale_url": "https://journals.francoangeli.it/index.php/exioa/user/setLocale/it_IT?source=%2Findex.php%2Fexioa%2Farticle%2Fview%2F23217",
+          "final_url": "https://journals.francoangeli.it/index.php/exioa/article/view/23217",
+          "added_titles": 1,
+          "added_descriptions": 1,
+          "added_subjects": 0,
+          "raw_counts": {
+            "title_variants": 1,
+            "descriptions": 1,
+            "subjects": 5
+          }
+        }
+      ],
+      "policy": "Localized OJS pages are harvested through /user/setLocale links. Literal fields from localized pages are added as candidates for titles, descriptions, and subjects; hard bibliographic fields are not overwritten by locale sweep."
+    },
+    "pdf_compare_temp_path": "C:\\dev\\SCRAPER\\EILT_2026_acquisizione\\tentativi\\23217\\20261207_192547_db050e90\\temp\\2499-507X\\23217\\2499-507X_23217.pdf_compare.json",
+    "pdf_first_page_merge": {
+      "generated_at_utc": "2026-12-07T18:25:50Z",
+      "source_pdf_path": "C:\\dev\\SCRAPER\\EILT_2026_acquisizione\\tentativi\\23217\\20261207_192547_db050e90\\output\\2499-507X\\23217\\2499-507X_23217.pdf",
+      "mode": "rule_based_pdf_merge",
+      "page_candidates": {
+        "title": "Bridging the Gap: The Development of Argumentative Skills in Italian Higher Education. A National Case Study",
+        "submitted_date": "2026-07-06",
+        "accepted_date": null,
+        "copyright_holder": "Excellence and Innovation in Learning and Teaching - Open Access",
+        "copyright_year": "2026",
+        "license_url": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+        "publisher": "FrancoAngeli.it",
+        "journal_title": "Excellence and Innovation in Learning and Teaching - Open Access",
+        "resource_language": "en",
+        "creator_names": [
+          "Francesca Crudele",
+          "Juliana Elisa Raffaghelli"
+        ]
+      },
+      "pdf_first_page": {
+        "pdf_path": "C:\\dev\\SCRAPER\\EILT_2026_acquisizione\\tentativi\\23217\\20261207_192547_db050e90\\output\\2499-507X\\23217\\2499-507X_23217.pdf",
+        "generated_at_utc": "2026-12-07T18:25:50Z",
+        "reader_available": true,
+        "embedded_metadata": {
+          "title": null,
+          "author": null,
+          "subject": null,
+          "creator": "Adobe InDesign CS6 (Macintosh)",
+          "producer": "Adobe PDF Library 10.0.1",
+          "keywords": null,
+          "creation_date": "2026-07-21",
+          "mod_date": "2026-07-21"
+        },
+        "front_text_excerpt": "Saggi e ricerche Excellence and Innovation in Learning and Teaching (ISSNe 2499-507X), 2026, 1 Doi: 10.3280/exioa1-2026oa23217 Bridging the Gap: The Development of Argumentative Skills in Italian Higher Education. A National Case Study Francesca Crudele*, Juliana Elisa Raffaghelli^ Abstract Argumentative skills are central to pe rsuasion, problem-solving, and self- advocacy, all abilities connected with developing a critical and personal perspective on information. Despite their relevance, argumentative approaches are not always systematically integr ated in Higher Education (HE). This research examines the case of Italian HE institutions by analysing the syllabi of 133 courses from 47 public universities th rough stratified random sampling. The analysis investigates the presence and relevance of argumentative skills across learning objectives, teaching activities, and assessment practices. Findings revealed a limited and often fragmented inclusion of argumentative skills, frequently reduced to genera l comprehension and communication abilities, with weak alignment across curricular components. While references to argumentation are present, they often lack depth and coherent pedagogical integration. These findings point to th e need for a more intentional and structured approach to developi ng argumentative skills, including a reconsideration of current curriculum design and a clearer integration and alignment of argumentation and criti cal thinking within teaching and assessment practices. Keywords: argumentative skills, critical thinking, higher education, syllabi analysis, Italian context. Article submitted: 16/04/2026.; accepted: 20/05/2026 * University of Padua, FISPPA-Department of Philosophy, Sociology, Pedagogy and Applied Psychology. Corresponding author, e-mail: francesca.crudele@unipd.it; https://orcid.org/0000- 0003-1598-2791. ^ University of Padua, FISPPA-Department of Philosophy, Sociology, Pedagogy and Applied Psychology, e-mail: juliana.raffaghelli@unipd.it; https://orcid.org/0000-0002-8753-6478. The submission is the product of the joined effort of all authors. Copyright © FrancoAngeli This work is released under Creative Commons Attribution - Non-Commercial – No Derivatives License. For terms and conditions of usage please see: http://creativecommons.org",
+        "body_language_sample_page": 3,
+        "body_text_excerpt": "62 2. Background Solid preparation remains a concern, considering the persistent difficulty young people face in fully developing basic skills like reading and comprehension (Moretti, 2010). In March 2010, the European Co mmission presented the New Europe Strategy 2020, proposing among the ei ght parameters provided that the percentage of low-achieving 15-year-olds in reading, mathematics, and science should be less than 15% (European Commission, 2020). In Italy, INVALSI data from 2015 and 2018 revealed that 20-21% of 15-year-olds failed to reach the second level of reading and comprehension on the PISA scale, remaining below the international average (5.7%), with recent OECD data confirming a similar trend (INVALSI, 2015, 2018, 2022). Failure to reach this level meant being able only to recognise familiar words in a simple text and to establish meanings related to reading. This result has led to reflection on an education that still needs improvement, especially in the acquisition of the essential skills for individual and social realisation (INDIRE, 2011). The situation is similar for university students. The gap appears to carry over significantly from high school into the first years of university, potentially affecting key stages of student life. Consider the TEst of COmpetencies (TECO) survey, launched by ANVUR in 20 12 to provide information on the consistency between unive rsity course objectives and the skills developed (Corsini, 2020). The most recent TECO 2020/2021 results revealed statistically lower scores in literacy and numeracy among first-year university students (ANVUR, 2020), confirming persistent difficulties in understanding, interpreting, and critically reflecting on information ‒ challenges that cannot be taken for granted, especially in today’s context. Although designed to measure competen cies, the TECO survey has faced criticism for its inability to adequately reflect the different academic and socio- cultural aspects of soft skills development (Corsini, 2020). Standardized instruments assess complex skills ‒ such as critical reading and argumentation ‒ with too few items to capture their full complexity, and risk conflating research with administrative objectives at the expense of educational quality (Lucisano, 2016). These limitations point to the need for complementary assessment approaches, such as student portfolios and formative evaluations, to better capture a picture of soft skills (Corsini, 2020). This echoes broader concerns about large-scale educationa l assessments and their policy-making implications (Biesta, 2015). The literature advocates shifting from a competitive ranking approach toward ensuring quality education for all (Raffaghelli & Grion, 2023). In this sense, quality in HE increasingly depends on faculty’s willingness to critically revisit teaching programmes and Copyright © FrancoAngeli This work is released under Creative Commons Attribution - Non-Commercial – No Derivatives License. For terms and conditions of usage please see: http://creativecommons.org",
+        "body_language_guess": "en",
+        "regex_candidates": {
+          "title": null,
+          "submitted_date": "2026-04-16",
+          "accepted_date": "2026-05-20",
+          "copyright_holder": "FrancoAngeli",
+          "copyright_year": null,
+          "license_url": "http://creativecommons.org"
+        },
+        "error": null
+      },
+      "pdf_fields": {
+        "title": {
+          "value": null,
+          "confidence": 0.0,
+          "evidence": null,
+          "well_formed": false,
+          "use_allowed": false
+        },
+        "submitted_date": {
+          "value": "2026-04-16",
+          "confidence": 0.98,
+          "evidence": null
+        },
+        "accepted_date": {
+          "value": "2026-05-20",
+          "confidence": 0.98,
+          "evidence": null
+        },
+        "copyright_holder": {
+          "value": "FrancoAngeli",
+          "confidence": 0.97,
+          "evidence": null
+        },
+        "copyright_year": {
+          "value": null,
+          "confidence": 0.0,
+          "evidence": null
+        },
+        "license_url": {
+          "value": "http://creativecommons.org",
+          "confidence": 0.9,
+          "evidence": null
+        }
+      },
+      "comparisons": {
+        "title": {
+          "page_value": "Bridging the Gap: The Development of Argumentative Skills in Italian Higher Education. A National Case Study",
+          "pdf_value": null,
+          "preferred_source": "page",
+          "chosen_value": "Bridging the Gap: The Development of Argumentative Skills in Italian Higher Education. A National Case Study",
+          "confidence": 0.95,
+          "controversial": false,
+          "reason": "PDF non offre un valore utilizzabile."
+        },
+        "submitted_date": {
+          "page_value": "2026-07-06",
+          "pdf_value": "2026-04-16",
+          "preferred_source": "pdf",
+          "chosen_value": "2026-04-16",
+          "confidence": 0.98,
+          "controversial": false,
+          "reason": "La prima pagina PDF riporta esplicitamente la data di submission."
+        },
+        "accepted_date": {
+          "page_value": null,
+          "pdf_value": "2026-05-20",
+          "preferred_source": "pdf",
+          "chosen_value": "2026-05-20",
+          "confidence": 0.98,
+          "controversial": false,
+          "reason": "La prima pagina PDF riporta esplicitamente la data di acceptance."
+        },
+        "copyright_holder": {
+          "page_value": "Excellence and Innovation in Learning and Teaching - Open Access",
+          "pdf_value": "FrancoAngeli",
+          "preferred_source": "pdf",
+          "chosen_value": "FrancoAngeli",
+          "confidence": 0.97,
+          "controversial": false,
+          "reason": "Il copyright dichiarato in prima pagina PDF è normalmente più affidabile della landing page; valori tipo autori sono sospetti."
+        },
+        "copyright_year": {
+          "page_value": "2026",
+          "pdf_value": null,
+          "preferred_source": "page",
+          "chosen_value": "2026",
+          "confidence": 0.95,
+          "controversial": false,
+          "reason": "PDF non offre un valore utilizzabile."
+        },
+        "license_url": {
+          "page_value": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+          "pdf_value": "http://creativecommons.org",
+          "preferred_source": "page",
+          "chosen_value": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+          "confidence": 0.9,
+          "controversial": false,
+          "reason": "L'URL di licenza della landing page è in genere più pulito; il PDF aiuta solo se la pagina è vuota."
+        }
+      },
+      "ai_raw": null
+    },
+    "conflict_log_temp_path": "C:\\dev\\SCRAPER\\EILT_2026_acquisizione\\tentativi\\23217\\20261207_192547_db050e90\\temp\\2499-507X\\23217\\2499-507X_23217.conflicts.json",
+    "locale_quality": {
+      "canonical_language_hint": {
+        "value": "en",
+        "source": "pdf:body_language_guess",
+        "hints": {
+          "pdf_body_language": "en",
+          "article_language": "en",
+          "internal_resource_language": "en",
+          "description_language_guess": "en"
+        }
+      },
+      "resource_language_normalisation": {
+        "original_article_language": "en",
+        "original_internal_language": "en",
+        "chosen_language": "en",
+        "chosen_source": "pdf:body_language_guess",
+        "note": "Resource language normalised after comparing metadata, literal content, and PDF/body-language hints."
+      },
+      "false_multilingual_literals_removed": {
+        "title_variants": [
+          {
+            "field": "title_variants",
+            "reason": "exact_duplicate_cross_language",
+            "dropped_lang": "it",
+            "kept_lang": "en",
+            "value_preview": "Bridging the Gap: The Development of Argumentative Skills in Italian Higher Education. A National Case Study",
+            "dropped_source": "locale:it_IT:meta:citation_title",
+            "kept_source": "meta:citation_title"
+          }
+        ],
+        "descriptions": [
+          {
+            "field": "descriptions",
+            "reason": "exact_duplicate_cross_language",
+            "dropped_lang": "it",
+            "kept_lang": "en",
+            "value_preview": "Argumentative skills are central to persuasion, problem-solving, and self-advocacy, all abilities connected with developing a critical and personal perspective ",
+            "dropped_source": "locale:it_IT:meta:DC.Description",
+            "kept_source": "meta:DC.Description"
+          }
+        ],
+        "subjects": [
+          {
+            "field": "subjects",
+            "reason": "identical_keyword_set_cross_language",
+            "dropped_lang": "it",
+            "kept_lang": "en",
+            "values": [
+              "argumentative skills",
+              "critical thinking",
+              "higher education",
+              "syllabi analysis",
+              "Italian context"
+            ]
+          }
+        ]
+      }
+    }
+  }
+}

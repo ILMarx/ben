@@ -1,0 +1,1012 @@
+{
+  "source_url": "https://journals.francoangeli.it/index.php/exioa/article/view/23977",
+  "scraped_at_utc": "2026-12-07T18:26:02Z",
+  "fetched_at_utc": "2026-12-07T18:26:02Z",
+  "source_mode": "live_url",
+  "source_html_sha256": "9ced6da41aa006241ed6fe40800fb10db0b9423a085ef983c55ceb7c308f43a8",
+  "extractor_version": "0.7.9",
+  "strategy": {
+    "mode": "metadata-first, deterministic, OpenAIRE-aligned export plus richer internal JSON",
+    "priority": [
+      "citation_* meta",
+      "DC.* meta",
+      "visible DOM fallback",
+      "explicit null/[]"
+    ],
+    "title_policy": "Single export title only. Multilingual or alternative titles are preserved in internal.title_variants.",
+    "language_policy": "dc:language is treated as the resource language. Multilingual metadata literal languages are tracked separately in internal.metadata_languages.",
+    "dates_policy": "Export dates are limited to Accepted, Available, Issued. Available falls back to Issued when absent. Submitted, Created and Modified stay in internal.internal_dates.",
+    "alternate_identifier_policy": "Internal article IDs are not exported as OpenAIRE alternateIdentifiers; they are preserved only in internal.article_ID/object_ID.",
+    "description_policy": "Preserve multilingual DC.Description entries when present.",
+    "files_policy": "citation_pdf_url is preferred for oaire:file/fulltext extraction; viewer URLs are deterministically converted to download URLs for internal PDF assets and local PDF saving.",
+    "references_policy": "All citation_reference values are preserved as supplemental data; no promotion to OpenAIRE relatedIdentifier.",
+    "warning_diagnostics_policy": "If enabled, warnings can trigger an advisory OpenAI call with automatic second attempt and user-controlled further retry loop; AI output is supplemental and never mutates extracted metadata automatically."
+  },
+  "article": {
+    "title": {
+      "datacite:title": "Artificial Intelligence Literacy as a New Form of Academic Literacy",
+      "titleType": null,
+      "source": "EILT_Master_migrazione_SEMPLIFICATO.xlsx"
+    },
+    "creators": [
+      {
+        "sequence": 1,
+        "creatorName": "Marina De Rossi",
+        "nameType": "Personal",
+        "givenName": "Marina",
+        "familyName": "De Rossi",
+        "nameIdentifiers": [],
+        "affiliations": [
+          "University of Padova"
+        ],
+        "source": "meta:citation_author(+citation_author_institution/+citation_author_orcid)"
+      },
+      {
+        "sequence": 2,
+        "creatorName": "Filippo Marcato",
+        "nameType": "Personal",
+        "givenName": "Filippo",
+        "familyName": "Marcato",
+        "nameIdentifiers": [],
+        "affiliations": [
+          "University of Padova"
+        ],
+        "source": "meta:citation_author(+citation_author_institution/+citation_author_orcid)"
+      }
+    ],
+    "contributors": [],
+    "fundingReferences": [],
+    "alternateIdentifiers": [
+      {
+        "value": "https://journals.francoangeli.it/index.php/exioa/article/view/23977",
+        "alternateIdentifierType": "URL",
+        "source": "meta:citation_abstract_html_url"
+      }
+    ],
+    "relatedIdentifiers": [],
+    "dates": [
+      {
+        "value": "2026-11-04",
+        "dateType": "Available",
+        "source": "EILT_Master_migrazione_SEMPLIFICATO.xlsx"
+      },
+      {
+        "value": "2026-11-04",
+        "dateType": "Issued",
+        "source": "EILT_Master_migrazione_SEMPLIFICATO.xlsx"
+      },
+      {
+        "value": "2026-07-11",
+        "dateType": "Accepted",
+        "source": "EILT_Master_migrazione_SEMPLIFICATO.xlsx"
+      }
+    ],
+    "datesByType": {
+      "Available": "2026-11-04",
+      "Issued": "2026-11-04",
+      "Accepted": "2026-07-11"
+    },
+    "language": {
+      "value": "en",
+      "source": "EILT_Master_migrazione_SEMPLIFICATO.xlsx"
+    },
+    "publisher": {
+      "value": "FrancoAngeli.it",
+      "source": "dom:#customblock-publisher"
+    },
+    "resourceType": {
+      "value": "journal article",
+      "resourceTypeGeneral": "literature",
+      "uri": "http://purl.org/coar/resource_type/c_6501",
+      "source": "meta:DC.Type",
+      "local_article_type": "Saggi e ricerche"
+    },
+    "descriptions": [
+      {
+        "value": "L’emergere dell’intelligenza artificiale generativa (GenAI) sta trasformando profondamente i fondamenti epistemologici dell’istruzione superiore. Le università non sono più chiamate soltanto a integrare nuove tecnologie nei processi di insegnamento e apprendimento, ma anche a ripensare la natura stessa della produzione della conoscenza, della valutazione, dell’integrità accademica e delle competenze professionali. Il contributo sostiene che l’AI literacy debba essere intesa come una nuova forma di alfabetizzazione accademica, che va oltre le competenze tecniche per comprendere dimensioni critiche, etiche, epistemologiche e pedagogiche. Sulla base dei più recenti studi internazionali e dei principali framework emergenti sull’AI literacy, l’articolo analizza le implicazioni di questo paradigma per la progettazione dei curricula, la formazione del personale docente e la trasformazione istituzionale nell’istruzione superiore.",
+        "lang": "it",
+        "source": "EILT_Master_migrazione_SEMPLIFICATO.xlsx"
+      },
+      {
+        "value": "The emergence of generative artificial intelligence (GenAI) is profoundly transforming the epistemological foundations of higher education. Universities are no longer faced solely with the challenge of integrating new technologies into teaching and learning processes; they are increasingly called upon to rethink the very nature of knowledge production, assessment, academic integrity and professional skills. This article argues that AI literacy should be understood as a new form of academic literacy, which goes beyond technical competence to encompass critical, ethical, epistemological and pedagogical dimensions. Drawing on recent international studies and emerging frameworks for AI literacy, the article discusses the implications of AI literacy for curriculum design, staff development and institutional transformation in higher education.",
+        "lang": "en",
+        "source": "EILT_Master_migrazione_SEMPLIFICATO.xlsx"
+      }
+    ],
+    "format": {
+      "value": "application/pdf",
+      "source": "meta:DC.Format"
+    },
+    "resourceIdentifier": {
+      "value": "10.3280/exioa1-2026oa23977",
+      "identifierType": "DOI",
+      "source": "EILT_Master_migrazione_SEMPLIFICATO.xlsx"
+    },
+    "accessRights": {
+      "value": "open access",
+      "rightsURI": "http://purl.org/coar/access_right/c_abf2",
+      "source": "dom:copyrightModal"
+    },
+    "source": {
+      "journal_title": "Excellence and Innovation in Learning and Teaching",
+      "journal_title_raw": "Excellence and Innovation in Learning and Teaching - Open Access",
+      "journal_title_source": "meta:citation_journal_title",
+      "journal_abbrev": "EXIOA",
+      "issn": "2499-507X",
+      "uri": "https://journals.francoangeli.it/index.php/exioa",
+      "volume": "11",
+      "issue": "S1",
+      "source_string": "Excellence and Innovation in Learning and Teaching - Open Access",
+      "source_string_source": "meta:citation_journal_title",
+      "issue_year": "2026",
+      "issue_title": "Rethinking the University in the Age of Artificial Intelligence",
+      "issue_designation": "S1",
+      "is_special_issue": true
+    },
+    "subjects": [
+      {
+        "value": "AI literacy",
+        "lang": "it",
+        "source": "EILT_Master_migrazione_SEMPLIFICATO.xlsx"
+      },
+      {
+        "value": "Istruzione superiore",
+        "lang": "it",
+        "source": "EILT_Master_migrazione_SEMPLIFICATO.xlsx"
+      },
+      {
+        "value": "Intelligenza artificiale generativa",
+        "lang": "it",
+        "source": "EILT_Master_migrazione_SEMPLIFICATO.xlsx"
+      },
+      {
+        "value": "Innovazione curricolare",
+        "lang": "it",
+        "source": "EILT_Master_migrazione_SEMPLIFICATO.xlsx"
+      },
+      {
+        "value": "Cittadinanza accademica",
+        "lang": "it",
+        "source": "EILT_Master_migrazione_SEMPLIFICATO.xlsx"
+      },
+      {
+        "value": "AI literacy",
+        "lang": "en",
+        "source": "EILT_Master_migrazione_SEMPLIFICATO.xlsx"
+      },
+      {
+        "value": "higher education",
+        "lang": "en",
+        "source": "EILT_Master_migrazione_SEMPLIFICATO.xlsx"
+      },
+      {
+        "value": "generative artificial intelligence",
+        "lang": "en",
+        "source": "EILT_Master_migrazione_SEMPLIFICATO.xlsx"
+      },
+      {
+        "value": "curriculum innovation",
+        "lang": "en",
+        "source": "EILT_Master_migrazione_SEMPLIFICATO.xlsx"
+      },
+      {
+        "value": "academic citizenship",
+        "lang": "en",
+        "source": "EILT_Master_migrazione_SEMPLIFICATO.xlsx"
+      }
+    ],
+    "licenseCondition": {
+      "value": "Creative Commons Attribution - Non-Commercial - No Derivatives 4.0 License (CC BY-NC-ND 4.0)",
+      "uri": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+      "source": "EILT_Master_migrazione_SEMPLIFICATO.xlsx"
+    },
+    "copyright": {
+      "holder": "FrancoAngeli",
+      "holder_source": "EILT_Master_migrazione_SEMPLIFICATO.xlsx",
+      "year": 2026,
+      "year_source": "EILT_Master_migrazione_SEMPLIFICATO.xlsx"
+    },
+    "coverage": null,
+    "size": null,
+    "geoLocation": [],
+    "resourceVersion": null,
+    "files": [
+      {
+        "url": "https://journals.francoangeli.it/index.php/exioa/article/download/23977/4614",
+        "mimeType": "application/pdf",
+        "accessRightsURI": "http://purl.org/coar/access_right/c_abf2",
+        "objectType": "fulltext",
+        "source": "EILT_Master_migrazione_SEMPLIFICATO.xlsx"
+      }
+    ],
+    "citation": {
+      "citationTitle": "Excellence and Innovation in Learning and Teaching",
+      "citationVolume": "11",
+      "citationIssue": "S1",
+      "citationStartPage": "5",
+      "citationEndPage": "16",
+      "citationEdition": null,
+      "citationConferencePlace": null,
+      "citationConferenceDate": null,
+      "citationString": "De Rossi, M., & Marcato, F. (2026). Artificial Intelligence Literacy as a New Form of Academic Literacy. Excellence and Innovation in Learning and Teaching - Open Access , (1). https://doi.org/10.3280/exioa1-2026oa23977",
+      "articleTitleEcho": "Artificial Intelligence Literacy as a New Form of Academic Literacy"
+    },
+    "audience": null,
+    "references": {
+      "items": [
+        "Bearman M., Tai J., Dawson P., Boud D., & Ajjawi R. (2024). Developing evaluative judgement in the age of generative artificial intelligence. Assessment & Evaluation in Higher Education, 49(6): 893-905. Doi: 10.1080/02602938.2024.2335321.",
+        "Bustillos M. A., Quintero Y. J., Luengo D. A., & Colmenárez M. C. (2026). An epistemic-institutional artificial intelligence literacy framework for university educators. Frontiers in Education, 11, 1848737. Doi: 10.3389/feduc.2026.1848737.",
+        "Daner S. U. N., Shen B. A., Yingying C. H. A., Jiahui Y. U., Haimin D. A. I., & Cher-Ping L. I. M. (2026). Empowering university teachers in higher education: A generative AI-responsive competency framework. Computers and Education: Artificial Intelligence, 100542. Doi: 10.1016/j.caeai.2026.100542.",
+        "Digital Education Council (2024). Framework for Artificial Intelligence Literacy in Higher Education. -- https://www.digitaleducationcouncil.com/resource-library-items/digital-education-council-ai-literacy-framework.",
+        "Dogan S. (2026). Designing effective AI professional development: A framework grounded in intelligent-TPACK. Computers and Education Open, 10, 100337. Doi: 10.1016/j.caeo.2026.100337.",
+        "Holmes W., & Miao F. (2023). Guidelines for Generative AI in Education and Research. UNESCO Publishing. Doi: 10.54675/EWZM9535.",
+        "Lan G., Feng X., Du S. et al. (2025). Integrating ethical knowledge in generative AI education: Constructing the GenAI-TPACK framework for university teachers’ professional development. Education and Information Technologies, 30: 15621-15644. Doi: 10.1007/s10639-025-13427-6.",
+        "Laurillard D. (2013). Teaching as a design science: Building pedagogical models for learning and technology. Routledge.",
+        "Long D., & Magerko B. (2020). What is AI literacy? Competencies and design considerations. In: Proceedings of the 2020 CHI Conference on Human Factors in Computing Systems (pp. 1-16).",
+        "Lombard E. (2026). Boyer reconsidered: Librarian scholarship. The Journal of Academic Librarianship, 52(5), 103276. Doi: 10.1016/j.acalib.2026.103276.",
+        "Luckin R. (2025). Cultivating human intelligence in the age of AI: Rethinking education for the future. Development and Learning in Organisations: An International Journal, 39(1): 1-4. Doi: 10.1108/dlo-04-2024-0108.",
+        "Mollick E. (2024). Co-Intelligence: Living and Working with AI. Penguin.",
+        "Ng D. T. K., Leung J. K. L., Chu S. K. W. & Qiao M. S. (2021). Conceptualising AI literacy: An exploratory review. Computers and Education: Artificial Intelligence, 2, 100041. Doi: 10.1016/j.caeai.2021.100041.",
+        "Selwyn N. (2024). Digital degrowth: Towards radically sustainable educational technology. Learning, Media and Technology, 49(2): 186-199. Doi: 10.1080/17439884.2022.2159978.",
+        "Song Y., Moon H., Yang H., & Kilgore C. (2026). Development and validation of a Faculty Artificial Intelligence Literacy and Competency (FALCON-AI) Scale for Higher Education. arXiv preprint arXiv, 2603.20220. Doi: 10.48550/arXiv.2603.20220.",
+        "UNESCO (2024a). Reference Framework for AI Competencies for Students. -- https://www.unesco.org/en/articles/ai-competency-framework-students.",
+        "UNESCO (2024b). AI Competence Framework for Teachers. -- https://www.unesco.org/en/articles/ai-competency-framework-teachers.",
+        "Wu Y., & Huang Y. (2026). Faculty AI literacy in higher education systems: A systematic review and future-adaptive framework. Interactive Learning Environments, 1-31. Doi: 10.1080/10494820.2026.2648739."
+      ],
+      "count": 18,
+      "source": "meta:citation_reference"
+    }
+  },
+  "internal": {
+    "object_ID": "2499-507X_23977",
+    "article_ID": "23977",
+    "slug": "23977",
+    "journal_key": "2499-507X",
+    "raw_identifiers": {
+      "DC.Identifier": "23977",
+      "url_slug": "23977"
+    },
+    "resource_language": "en",
+    "title_variants": [
+      {
+        "value": "Artificial Intelligence Literacy as a New Form of Academic Literacy",
+        "lang": "en",
+        "role": "main",
+        "source": "EILT_Master_migrazione_SEMPLIFICATO.xlsx"
+      }
+    ],
+    "metadata_languages": {
+      "resource_language": "en",
+      "title_literal_languages": [
+        "en"
+      ],
+      "description_literal_languages": [
+        "en",
+        "it"
+      ],
+      "subject_literal_languages_raw": [
+        "en",
+        "it"
+      ],
+      "all_literal_languages": [
+        "en",
+        "it"
+      ]
+    },
+    "internal_dates": {
+      "submitted": "2026-06-15",
+      "accepted": "2026-07-11",
+      "created": "2026-11-04",
+      "modified": "2026-11-04",
+      "issued": "2026-11-04",
+      "available": "2026-11-04",
+      "submitted_page": "2026-10-12",
+      "submitted_pdf": null,
+      "accepted_page": null,
+      "accepted_pdf": null
+    },
+    "resolved_metadata": {
+      "title": {
+        "field": "title",
+        "page_value": "Artificial Intelligence Literacy as a New Form of Academic Literacy",
+        "pdf_value": null,
+        "chosen_value": "Artificial Intelligence Literacy as a New Form of Academic Literacy",
+        "chosen_source": "page",
+        "discrepancy": true,
+        "ai_reason": "PDF non offre un valore utilizzabile.",
+        "confidence": 0.95,
+        "controversial": false
+      },
+      "submitted": {
+        "field": "submitted_date",
+        "page_value": "2026-10-12",
+        "pdf_value": null,
+        "chosen_value": "2026-10-12",
+        "chosen_source": "page",
+        "discrepancy": true,
+        "ai_reason": "PDF non offre un valore utilizzabile.",
+        "confidence": 0.95,
+        "controversial": false
+      },
+      "accepted": {
+        "field": "accepted_date",
+        "page_value": null,
+        "pdf_value": null,
+        "chosen_value": null,
+        "chosen_source": "none",
+        "discrepancy": false,
+        "ai_reason": "Valore assente in entrambe le fonti.",
+        "confidence": 1.0,
+        "controversial": false
+      },
+      "copyright_holder": {
+        "field": "copyright_holder",
+        "page_value": "Excellence and Innovation in Learning and Teaching - Open Access",
+        "pdf_value": "FrancoAngeli",
+        "chosen_value": "FrancoAngeli",
+        "chosen_source": "pdf",
+        "discrepancy": true,
+        "ai_reason": "Il copyright dichiarato in prima pagina PDF è normalmente più affidabile della landing page; valori tipo autori sono sospetti.",
+        "confidence": 0.97,
+        "controversial": false
+      },
+      "copyright_year": {
+        "field": "copyright_year",
+        "page_value": "2026",
+        "pdf_value": null,
+        "chosen_value": "2026",
+        "chosen_source": "page",
+        "discrepancy": true,
+        "ai_reason": "PDF non offre un valore utilizzabile.",
+        "confidence": 0.95,
+        "controversial": false
+      },
+      "license_url": {
+        "field": "license_url",
+        "page_value": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+        "pdf_value": "http://creativecommons.org",
+        "chosen_value": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+        "chosen_source": "page",
+        "discrepancy": true,
+        "ai_reason": "L'URL di licenza della landing page è in genere più pulito; il PDF aiuta solo se la pagina è vuota.",
+        "confidence": 0.9,
+        "controversial": false
+      }
+    },
+    "pdf_assets": {
+      "viewer_url": "https://journals.francoangeli.it/index.php/exioa/article/view/23977/4614",
+      "effective_download_url": "https://journals.francoangeli.it/index.php/exioa/article/download/23977/4614",
+      "local_relative_path": "2499-507X_23977.pdf",
+      "saved": true,
+      "sha256": "0ce7574176ebab4cefadfda73c15dc7fd962c7711e984147bb3d006b6ff1a625",
+      "mimeType": "application/pdf",
+      "http_status": 200,
+      "size_bytes": 852075,
+      "source": "meta:citation_pdf_url",
+      "error": null
+    },
+    "ben_editorial_issue": {
+      "year": "2026",
+      "volume": "11",
+      "issue": "S1",
+      "ojs_issue_id": "1759",
+      "is_special_issue": true,
+      "issue_designation": "S1",
+      "issue_id": "2026-special-issue",
+      "issue_label": "Vol. 11, S1 (2026) — Special Issue",
+      "issue_title": "Rethinking the University in the Age of Artificial Intelligence",
+      "issue_url": "https://journals.francoangeli.it/index.php/exioa/issue/view/1759"
+    },
+    "ben_migration_v3": {
+      "master": "EILT_Master_migrazione_SEMPLIFICATO.xlsx",
+      "master_sha256": "26a1eed130be7be16621597eab028fe615871809f14fa339ff2bb84c3e1fc5e5",
+      "source_json_sha256": "61759c066d718832a048eb7ed6e6309f52e4645cf1bee3fd68982b9c14cd2fcd",
+      "generated_at_utc": "2026-12-08T12:53:55Z",
+      "original_title": "Artificial Intelligence Literacy as a New Form of Academic Literacy",
+      "original_citation": "De Rossi, M., & Marcato, F. (2026). Artificial Intelligence Literacy as a New Form of Academic Literacy. Excellence and Innovation in Learning and Teaching - Open Access , (1). https://doi.org/10.3280/exioa1-2026oa23977",
+      "title_language": "en",
+      "notes": "2026: metadati dal JSON originale; date e pagine verificate nei PDF (pagine fisiche 1–2 e sequenza marginale). Volume 11 inferito dalla serie annuale; fascicolo da censimento. Vedere Conflitti e registro EILT_2026_verificato.json.",
+      "bilingual_provenance": "{\"Titolo EN\":\"JSON originale: article/title/descriptions/subjects\",\"Abstract EN\":\"JSON originale: article/title/descriptions/subjects\",\"Keywords EN\":\"JSON originale: article/title/descriptions/subjects\",\"Abstract IT\":\"PDF originale p.1: Riassunto / Parole chiave\",\"Keywords IT\":\"PDF originale p.1: Riassunto / Parole chiave\"}",
+      "source_validation": {
+        "openaire_profile": {
+          "schema_loaded": true,
+          "schema_profile_name": "OpenAIRE Guidelines for Literature Repository Managers v4.0.0",
+          "missing_mandatory": [],
+          "compatibility_notes": [],
+          "notes": [
+            "Validation is limited to high-confidence mandatory field presence checks and export-profile compatibility checks.",
+            "The JSON may retain richer internal data outside the direct OpenAIRE export slice."
+          ]
+        },
+        "internal_output_schema": {
+          "schema_loaded": true,
+          "validator_available": true,
+          "valid": true,
+          "errors": [],
+          "schema_title": "SEA OJS/OpenAIRE extractor output profile v2.0",
+          "notes": []
+        }
+      },
+      "policy": "Reviewed Excel fields override extracted fields, including empty optional fields. Raw extraction evidence and earlier resolution logs are historical, not current validation."
+    }
+  },
+  "validation": {
+    "openaire_profile": {
+      "schema_loaded": false,
+      "notes": [
+        "Historical source validation retained in internal.ben_migration_v3; no fresh OpenAIRE validation claimed."
+      ]
+    },
+    "internal_output_schema": {
+      "schema_loaded": true,
+      "validator_available": true,
+      "valid": true,
+      "errors": [],
+      "schema_title": "SEA OJS/OpenAIRE extractor output profile v2.0",
+      "notes": [
+        "Validated during BEN migration against bundled schema v2."
+      ]
+    }
+  },
+  "unmapped": {
+    "raw_meta_snapshot": {
+      "citation_journal_title": [
+        "Excellence and Innovation in Learning and Teaching - Open Access"
+      ],
+      "citation_journal_abbrev": [
+        "EXIOA"
+      ],
+      "citation_issn": [
+        "2499-507X"
+      ],
+      "citation_author": [
+        "Marina De Rossi",
+        "Filippo Marcato"
+      ],
+      "citation_author_institution": [
+        "University of Padova",
+        "University of Padova"
+      ],
+      "citation_author_orcid": [],
+      "citation_title": [
+        "Artificial Intelligence Literacy as a New Form of Academic Literacy"
+      ],
+      "citation_language": [
+        "en"
+      ],
+      "citation_date": [
+        "2026/11/04"
+      ],
+      "citation_volume": [],
+      "citation_issue": [
+        "1"
+      ],
+      "citation_doi": [
+        "10.3280/exioa1-2026oa23977"
+      ],
+      "citation_abstract_html_url": [
+        "https://journals.francoangeli.it/index.php/exioa/article/view/23977"
+      ],
+      "citation_keywords": [
+        "AI literacy",
+        "higher education",
+        "generative artificial intelligence",
+        "curriculum innovation",
+        "academic citizenship"
+      ],
+      "citation_pdf_url": [
+        "https://journals.francoangeli.it/index.php/exioa/article/download/23977/4614"
+      ],
+      "citation_reference_count": 18,
+      "DC.Date.created": [
+        "2026-11-04"
+      ],
+      "DC.Date.dateSubmitted": [
+        "2026-10-12"
+      ],
+      "DC.Date.issued": [
+        "2026-11-04"
+      ],
+      "DC.Date.modified": [
+        "2026-11-04"
+      ],
+      "DC.Description_count": 2,
+      "DC.Format": [
+        "application/pdf"
+      ],
+      "DC.Identifier": [
+        "23977"
+      ],
+      "DC.Identifier.DOI": [
+        "10.3280/exioa1-2026oa23977"
+      ],
+      "DC.Identifier.URI": [
+        "https://journals.francoangeli.it/index.php/exioa/article/view/23977"
+      ],
+      "DC.Language": [
+        "en"
+      ],
+      "DC.Rights": [
+        "Copyright (c) 2026 Excellence and Innovation in Learning and Teaching - Open Access",
+        ""
+      ],
+      "DC.Source": [
+        "Excellence and Innovation in Learning and Teaching - Open Access"
+      ],
+      "DC.Source.ISSN": [
+        "2499-507X"
+      ],
+      "DC.Source.Volume": [],
+      "DC.Source.Issue": [
+        "1"
+      ],
+      "DC.Subject_count": 5,
+      "DC.Title": [
+        "Artificial Intelligence Literacy as a New Form of Academic Literacy"
+      ],
+      "DC.Title.Alternative": [
+        "Artificial Intelligence Literacy as a New Form of Academic Literacy"
+      ],
+      "DC.Type": [
+        "Text.Serial.Journal"
+      ],
+      "DC.Type.articleType": [
+        "Rethinking the University in the Age of Artificial Intelligence a cura di Marina De Rossi, Ettore Bolisani, Carlo Mariconda"
+      ]
+    },
+    "creator_raw": {
+      "citation_author": [
+        "Marina De Rossi",
+        "Filippo Marcato"
+      ],
+      "citation_author_institution": [
+        "University of Padova",
+        "University of Padova"
+      ],
+      "citation_author_orcid": [],
+      "DC.Creator.PersonalName": [
+        "Marina De Rossi",
+        "Filippo Marcato"
+      ]
+    },
+    "description_raw": {
+      "DC.Description": [
+        {
+          "content": "The emergence of generative artificial intelligence (GenAI) is profoundly transforming the epistemological foundations of higher education. Universities are no longer faced solely with the challenge of integrating new technologies into teaching and learning processes; they are increasingly called upon to rethink the very nature of knowledge production, assessment, academic integrity and professional skills. This article argues that AI literacy should be understood as a new form of academic literacy, which goes beyond technical competence to encompass critical, ethical, epistemological and pedagogical dimensions. Drawing on recent international studies and emerging frameworks for AI literacy, the article discusses the implications of AI literacy for curriculum design, staff development and institutional transformation in higher education.",
+          "attrs": {
+            "name": "DC.Description",
+            "xml:lang": "en",
+            "content": "The emergence of generative artificial intelligence (GenAI) is profoundly transforming the epistemological foundations of higher education. Universities are no longer faced solely with the challenge of integrating new technologies into teaching and learning processes; they are increasingly called upon to rethink the very nature of knowledge production, assessment, academic integrity and professional skills. This article argues that AI literacy should be understood as a new form of academic literacy, which goes beyond technical competence to encompass critical, ethical, epistemological and pedagogical dimensions. Drawing on recent international studies and emerging frameworks for AI literacy, the article discusses the implications of AI literacy for curriculum design, staff development and institutional transformation in higher education."
+          }
+        },
+        {
+          "content": "The emergence of generative artificial intelligence (GenAI) is profoundly transforming the epistemological foundations of higher education. Universities are no longer faced solely with the challenge of integrating new technologies into teaching and learning processes; they are increasingly called upon to rethink the very nature of knowledge production, assessment, academic integrity and professional skills. This article argues that AI literacy should be understood as a new form of academic literacy, which goes beyond technical competence to encompass critical, ethical, epistemological and pedagogical dimensions. Drawing on recent international studies and emerging frameworks for AI literacy, the article discusses the implications of AI literacy for curriculum design, staff development and institutional transformation in higher education.",
+          "attrs": {
+            "name": "DC.Description",
+            "xml:lang": "it",
+            "content": "The emergence of generative artificial intelligence (GenAI) is profoundly transforming the epistemological foundations of higher education. Universities are no longer faced solely with the challenge of integrating new technologies into teaching and learning processes; they are increasingly called upon to rethink the very nature of knowledge production, assessment, academic integrity and professional skills. This article argues that AI literacy should be understood as a new form of academic literacy, which goes beyond technical competence to encompass critical, ethical, epistemological and pedagogical dimensions. Drawing on recent international studies and emerging frameworks for AI literacy, the article discusses the implications of AI literacy for curriculum design, staff development and institutional transformation in higher education."
+          }
+        }
+      ],
+      "citation_abstract": null
+    },
+    "subject_raw": {
+      "citation_keywords": [
+        {
+          "content": "AI literacy",
+          "attrs": {
+            "name": "citation_keywords",
+            "xml:lang": "it",
+            "content": "AI literacy"
+          }
+        },
+        {
+          "content": "higher education",
+          "attrs": {
+            "name": "citation_keywords",
+            "xml:lang": "it",
+            "content": "higher education"
+          }
+        },
+        {
+          "content": "generative artificial intelligence",
+          "attrs": {
+            "name": "citation_keywords",
+            "xml:lang": "it",
+            "content": "generative artificial intelligence"
+          }
+        },
+        {
+          "content": "curriculum innovation",
+          "attrs": {
+            "name": "citation_keywords",
+            "xml:lang": "it",
+            "content": "curriculum innovation"
+          }
+        },
+        {
+          "content": "academic citizenship",
+          "attrs": {
+            "name": "citation_keywords",
+            "xml:lang": "it",
+            "content": "academic citizenship"
+          }
+        }
+      ],
+      "DC.Subject": []
+    },
+    "file_raw": {
+      "items": [
+        {
+          "url": "https://journals.francoangeli.it/index.php/exioa/article/download/23977/4614",
+          "mimeType": "application/pdf",
+          "accessRightsURI": "http://purl.org/coar/access_right/c_abf2",
+          "objectType": "fulltext",
+          "source": "meta:citation_pdf_url"
+        }
+      ],
+      "raw_pdf_url": "https://journals.francoangeli.it/index.php/exioa/article/download/23977/4614",
+      "raw_dom_pdf_url": "https://journals.francoangeli.it/index.php/exioa/article/view/23977/4614",
+      "viewer_url": "https://journals.francoangeli.it/index.php/exioa/article/view/23977/4614",
+      "effective_download_url": "https://journals.francoangeli.it/index.php/exioa/article/download/23977/4614",
+      "raw_dc_format": "application/pdf",
+      "effective_source": "meta:citation_pdf_url"
+    },
+    "pdf_editorial_dates": {
+      "submitted_pdf": null,
+      "accepted_pdf": null,
+      "copyright_holder_pdf": "FrancoAngeli",
+      "copyright_year_pdf": null,
+      "license_url_pdf": "http://creativecommons.org",
+      "embedded_metadata": {
+        "title": null,
+        "author": null,
+        "subject": null,
+        "creator": "Adobe InDesign CS6 (Macintosh)",
+        "producer": "Adobe PDF Library 10.0.1",
+        "keywords": null,
+        "creation_date": "2026-11-04",
+        "mod_date": "2026-11-04"
+      },
+      "front_text_excerpt": "Excellence and Innovation in Learning and Teaching (ISSNe 2499-507X), 2026, 1 Special Issue Doi: 10.3280/exioa1-2026oa23977 Artificial Intelligence Lite racy as a New Form of Academic Literacy Marina De Rossi, Filippo Marcato* Riassunto L’emergere dell’intelligenza artificiale generativa (GenAI) sta trasformando profondamente i fondamenti epistemologi ci dell’istruzione superiore. Le università non sono più chiamate so ltanto a integrare nuove tecnologie nei processi di insegnamento e apprendimento, ma anche a ripensare la natura stessa della produzione della conoscenza, della valutazione, dell’integrità accademica e delle competenze professionali. Il contributo sostiene che l’AI literacy debba essere intesa come una nuova forma di alfabetizzazione accademica, che va oltre le competenze tecniche per comprendere dimensioni critiche, etiche, epistemologiche e pedagogiche. Sulla base dei più recenti studi internazionali e dei principali framework emergenti sull’AI literacy, l’articolo analizza le implicazioni di questo paradigma per la progettazione dei curricula, la formazione del personale docente e la trasformazione istituzionale nell’istruzione superiore. Parole chiave : AI literacy; Istruzione superiore; Intelligenza artificiale generativa; Innovazione curricolare; Cittadinanza accademica Abstract The emergence of generative artificial intelligence (GenAI) is profoundly transforming the epistemological foundations of higher education. Universities are no longer faced solely with the challenge of integrating new technologies into teaching and learning processes; they are increasingly called upon to rethink the very nature of knowle dge production, assessment, academic integrity and professional skills. This artic le argues that AI literacy should be * University of Padova. Copyright © FrancoAngeli This work is released under Creative Commons Attribution - Non-Commercial – No Derivatives License. For terms and conditions of usage please see: http://creativecommons.org",
+      "source": "C:\\dev\\SCRAPER\\EILT_2026_acquisizione\\tentativi\\23977\\20261207_192601_62f7205b\\output\\2499-507X\\23977\\2499-507X_23977.pdf",
+      "error": null
+    },
+    "page_rights": {
+      "copyright_holder_page": "Excellence and Innovation in Learning and Teaching - Open Access",
+      "copyright_year_page": 2026,
+      "raw_dc_rights": [
+        "Copyright (c) 2026 Excellence and Innovation in Learning and Teaching - Open Access"
+      ]
+    },
+    "resolution_log": {
+      "title": {
+        "field": "title",
+        "page_value": "Artificial Intelligence Literacy as a New Form of Academic Literacy",
+        "pdf_value": null,
+        "chosen_value": "Artificial Intelligence Literacy as a New Form of Academic Literacy",
+        "chosen_source": "page",
+        "discrepancy": true,
+        "ai_reason": "PDF non offre un valore utilizzabile.",
+        "confidence": 0.95,
+        "controversial": false
+      },
+      "submitted": {
+        "field": "submitted_date",
+        "page_value": "2026-10-12",
+        "pdf_value": null,
+        "chosen_value": "2026-10-12",
+        "chosen_source": "page",
+        "discrepancy": true,
+        "ai_reason": "PDF non offre un valore utilizzabile.",
+        "confidence": 0.95,
+        "controversial": false
+      },
+      "accepted": {
+        "field": "accepted_date",
+        "page_value": null,
+        "pdf_value": null,
+        "chosen_value": null,
+        "chosen_source": "none",
+        "discrepancy": false,
+        "ai_reason": "Valore assente in entrambe le fonti.",
+        "confidence": 1.0,
+        "controversial": false
+      },
+      "copyright_holder": {
+        "field": "copyright_holder",
+        "page_value": "Excellence and Innovation in Learning and Teaching - Open Access",
+        "pdf_value": "FrancoAngeli",
+        "chosen_value": "FrancoAngeli",
+        "chosen_source": "pdf",
+        "discrepancy": true,
+        "ai_reason": "Il copyright dichiarato in prima pagina PDF è normalmente più affidabile della landing page; valori tipo autori sono sospetti.",
+        "confidence": 0.97,
+        "controversial": false
+      },
+      "copyright_year": {
+        "field": "copyright_year",
+        "page_value": "2026",
+        "pdf_value": null,
+        "chosen_value": "2026",
+        "chosen_source": "page",
+        "discrepancy": true,
+        "ai_reason": "PDF non offre un valore utilizzabile.",
+        "confidence": 0.95,
+        "controversial": false
+      },
+      "license_url": {
+        "field": "license_url",
+        "page_value": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+        "pdf_value": "http://creativecommons.org",
+        "chosen_value": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+        "chosen_source": "page",
+        "discrepancy": true,
+        "ai_reason": "L'URL di licenza della landing page è in genere più pulito; il PDF aiuta solo se la pagina è vuota.",
+        "confidence": 0.9,
+        "controversial": false
+      }
+    },
+    "pdf_ai_resolution": null,
+    "raw_dc_rights": [
+      "Copyright (c) 2026 Excellence and Innovation in Learning and Teaching - Open Access"
+    ],
+    "tdm_notice": "FrancoAngeli - All rights for Text and Data Mining (TDM), AI training, and all similar technologies are reserved.",
+    "dc_context": {
+      "dc_type": "Text.Serial.Journal",
+      "dc_article_type": "Rethinking the University in the Age of Artificial Intelligence a cura di Marina De Rossi, Ettore Bolisani, Carlo Mariconda",
+      "meta_generator": "Open Journal Systems 3.3.0.16"
+    },
+    "html_title": "Artificial Intelligence Literacy as a New Form of Academic Literacy | Excellence and Innovation in Learning and Teaching - Open Access",
+    "warnings": [],
+    "warning_objects": [],
+    "ai_diagnostics": null,
+    "transport": {
+      "requested_url": "https://journals.francoangeli.it/index.php/exioa/article/view/23977",
+      "final_url": "https://journals.francoangeli.it/index.php/exioa/article/view/23977",
+      "http_status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "last_modified_header": null,
+      "etag_header": null,
+      "retrieved_at_utc": "2026-12-07T18:26:02Z"
+    },
+    "schema_profile_name": "OpenAIRE Guidelines for Literature Repository Managers v4.0.0",
+    "internal_schema_title": "SEA OJS/OpenAIRE extractor output profile v2.0",
+    "locale_sweep": {
+      "enabled": true,
+      "generated_at_utc": "2026-12-07T18:26:03Z",
+      "variants": [
+        {
+          "locale": "en_US",
+          "lang": "en",
+          "status": "ok",
+          "set_locale_url": "https://journals.francoangeli.it/index.php/exioa/user/setLocale/en_US?source=%2Findex.php%2Fexioa%2Farticle%2Fview%2F23977",
+          "final_url": "https://journals.francoangeli.it/index.php/exioa/article/view/23977",
+          "added_titles": 0,
+          "added_descriptions": 0,
+          "added_subjects": 5,
+          "raw_counts": {
+            "title_variants": 1,
+            "descriptions": 1,
+            "subjects": 5
+          }
+        },
+        {
+          "locale": "it_IT",
+          "lang": "it",
+          "status": "ok",
+          "set_locale_url": "https://journals.francoangeli.it/index.php/exioa/user/setLocale/it_IT?source=%2Findex.php%2Fexioa%2Farticle%2Fview%2F23977",
+          "final_url": "https://journals.francoangeli.it/index.php/exioa/article/view/23977",
+          "added_titles": 1,
+          "added_descriptions": 1,
+          "added_subjects": 0,
+          "raw_counts": {
+            "title_variants": 1,
+            "descriptions": 1,
+            "subjects": 5
+          }
+        }
+      ],
+      "policy": "Localized OJS pages are harvested through /user/setLocale links. Literal fields from localized pages are added as candidates for titles, descriptions, and subjects; hard bibliographic fields are not overwritten by locale sweep."
+    },
+    "pdf_compare_temp_path": "C:\\dev\\SCRAPER\\EILT_2026_acquisizione\\tentativi\\23977\\20261207_192601_62f7205b\\temp\\2499-507X\\23977\\2499-507X_23977.pdf_compare.json",
+    "pdf_first_page_merge": {
+      "generated_at_utc": "2026-12-07T18:26:05Z",
+      "source_pdf_path": "C:\\dev\\SCRAPER\\EILT_2026_acquisizione\\tentativi\\23977\\20261207_192601_62f7205b\\output\\2499-507X\\23977\\2499-507X_23977.pdf",
+      "mode": "rule_based_pdf_merge",
+      "page_candidates": {
+        "title": "Artificial Intelligence Literacy as a New Form of Academic Literacy",
+        "submitted_date": "2026-10-12",
+        "accepted_date": null,
+        "copyright_holder": "Excellence and Innovation in Learning and Teaching - Open Access",
+        "copyright_year": "2026",
+        "license_url": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+        "publisher": "FrancoAngeli.it",
+        "journal_title": "Excellence and Innovation in Learning and Teaching - Open Access",
+        "resource_language": "en",
+        "creator_names": [
+          "Marina De Rossi",
+          "Filippo Marcato"
+        ]
+      },
+      "pdf_first_page": {
+        "pdf_path": "C:\\dev\\SCRAPER\\EILT_2026_acquisizione\\tentativi\\23977\\20261207_192601_62f7205b\\output\\2499-507X\\23977\\2499-507X_23977.pdf",
+        "generated_at_utc": "2026-12-07T18:26:05Z",
+        "reader_available": true,
+        "embedded_metadata": {
+          "title": null,
+          "author": null,
+          "subject": null,
+          "creator": "Adobe InDesign CS6 (Macintosh)",
+          "producer": "Adobe PDF Library 10.0.1",
+          "keywords": null,
+          "creation_date": "2026-11-04",
+          "mod_date": "2026-11-04"
+        },
+        "front_text_excerpt": "Excellence and Innovation in Learning and Teaching (ISSNe 2499-507X), 2026, 1 Special Issue Doi: 10.3280/exioa1-2026oa23977 Artificial Intelligence Lite racy as a New Form of Academic Literacy Marina De Rossi, Filippo Marcato* Riassunto L’emergere dell’intelligenza artificiale generativa (GenAI) sta trasformando profondamente i fondamenti epistemologi ci dell’istruzione superiore. Le università non sono più chiamate so ltanto a integrare nuove tecnologie nei processi di insegnamento e apprendimento, ma anche a ripensare la natura stessa della produzione della conoscenza, della valutazione, dell’integrità accademica e delle competenze professionali. Il contributo sostiene che l’AI literacy debba essere intesa come una nuova forma di alfabetizzazione accademica, che va oltre le competenze tecniche per comprendere dimensioni critiche, etiche, epistemologiche e pedagogiche. Sulla base dei più recenti studi internazionali e dei principali framework emergenti sull’AI literacy, l’articolo analizza le implicazioni di questo paradigma per la progettazione dei curricula, la formazione del personale docente e la trasformazione istituzionale nell’istruzione superiore. Parole chiave : AI literacy; Istruzione superiore; Intelligenza artificiale generativa; Innovazione curricolare; Cittadinanza accademica Abstract The emergence of generative artificial intelligence (GenAI) is profoundly transforming the epistemological foundations of higher education. Universities are no longer faced solely with the challenge of integrating new technologies into teaching and learning processes; they are increasingly called upon to rethink the very nature of knowle dge production, assessment, academic integrity and professional skills. This artic le argues that AI literacy should be * University of Padova. Copyright © FrancoAngeli This work is released under Creative Commons Attribution - Non-Commercial – No Derivatives License. For terms and conditions of usage please see: http://creativecommons.org",
+        "body_language_sample_page": 3,
+        "body_text_excerpt": "7 critical thinking, ethical judgement, creativity and collaborative problem- solving. This broader perspective is par ticularly relevant to higher education. As Selwyn (2024) argues, universities should resist the temptation to frame AI as a purely technological issue and instead address it as a cultural, social and educational phenomenon capable of reshaping academic practices and institutional identities. The advent of generative artificial intelligence marks a qualitative shift: AI systems do not merely facilitate access to knowledge, but participate directly in the production of texts, images, code and ideas. AI literacy therefore emerges as a mu ltidimensional skill for lecturers and students which, from a pedagogical perspective, entails a shift from teaching centred on the use of digital tools to an education geared towards critical collaboration with intelligent systems. Indeed, generative AI technology challenges long-established assumptions regarding the acquisition, reproduction and application of subject-specific knowledge. Today, access to information is increasingly mediated by AI systems capable of producing sophisticated texts, analyses and explanations in a matter of seconds. According to Bear man et al. (2024), this shift requires universities to reconsider what constitutes meaningful learning in an AI-rich environment. While the retrieval of information can be delegated to intelligent systems, educational value increasingly lies in higher-order cognitive processes such as critical evaluation, interpretati on, judgement, creativity and ethical decision-making. From this perspective, AI literacy becomes closely linked to epistemic literacy. Students must understand not only how AI works, but also how knowledge is constructed, validated, challenged and communicated. They must learn to question AI-generated content, identify biases and hallucinations, evaluate sources and exercise informed judgement regarding the credibility of the results. AI literacy thus becomes a fundamental cross-cutting competence for lifelong learning, professionalism and citizenship in AI-mediated societies. The educational challenge concerns the ability to construct, validate, interpret and communicate knowledge in AI-mediated environments. The framework for academic literacy in AI proposed in this article comprises five mutually reinforcing dimensions (Fig. 1). The first is technical understanding, which refers to a functional knowledge of how AI systems work, their probabilistic nature, training data, limitations, hallucinations and algorithmic biases (Long & Magerko, 2020). The second is epistemic literacy, that is, the ability to question how AI- generated knowledge is produced, validated and challenged. Drawing on research into epistemic cognition, students should critically evaluate evidence, compare multiple sources and recognise uncertainty, rather than accepting AI outputs as authoritative (Greene et al., 2018). Copyright © FrancoAngeli This work is released under Creative Commons Attribution - Non-Commercial – No Derivatives License. For terms and conditions of usage please see: http://creativecommons.org",
+        "body_language_guess": "en",
+        "regex_candidates": {
+          "title": null,
+          "submitted_date": null,
+          "accepted_date": null,
+          "copyright_holder": "FrancoAngeli",
+          "copyright_year": null,
+          "license_url": "http://creativecommons.org"
+        },
+        "error": null
+      },
+      "pdf_fields": {
+        "title": {
+          "value": null,
+          "confidence": 0.0,
+          "evidence": null,
+          "well_formed": false,
+          "use_allowed": false
+        },
+        "submitted_date": {
+          "value": null,
+          "confidence": 0.0,
+          "evidence": null
+        },
+        "accepted_date": {
+          "value": null,
+          "confidence": 0.0,
+          "evidence": null
+        },
+        "copyright_holder": {
+          "value": "FrancoAngeli",
+          "confidence": 0.97,
+          "evidence": null
+        },
+        "copyright_year": {
+          "value": null,
+          "confidence": 0.0,
+          "evidence": null
+        },
+        "license_url": {
+          "value": "http://creativecommons.org",
+          "confidence": 0.9,
+          "evidence": null
+        }
+      },
+      "comparisons": {
+        "title": {
+          "page_value": "Artificial Intelligence Literacy as a New Form of Academic Literacy",
+          "pdf_value": null,
+          "preferred_source": "page",
+          "chosen_value": "Artificial Intelligence Literacy as a New Form of Academic Literacy",
+          "confidence": 0.95,
+          "controversial": false,
+          "reason": "PDF non offre un valore utilizzabile."
+        },
+        "submitted_date": {
+          "page_value": "2026-10-12",
+          "pdf_value": null,
+          "preferred_source": "page",
+          "chosen_value": "2026-10-12",
+          "confidence": 0.95,
+          "controversial": false,
+          "reason": "PDF non offre un valore utilizzabile."
+        },
+        "accepted_date": {
+          "page_value": null,
+          "pdf_value": null,
+          "preferred_source": "none",
+          "chosen_value": null,
+          "confidence": 1.0,
+          "controversial": false,
+          "reason": "Valore assente in entrambe le fonti."
+        },
+        "copyright_holder": {
+          "page_value": "Excellence and Innovation in Learning and Teaching - Open Access",
+          "pdf_value": "FrancoAngeli",
+          "preferred_source": "pdf",
+          "chosen_value": "FrancoAngeli",
+          "confidence": 0.97,
+          "controversial": false,
+          "reason": "Il copyright dichiarato in prima pagina PDF è normalmente più affidabile della landing page; valori tipo autori sono sospetti."
+        },
+        "copyright_year": {
+          "page_value": "2026",
+          "pdf_value": null,
+          "preferred_source": "page",
+          "chosen_value": "2026",
+          "confidence": 0.95,
+          "controversial": false,
+          "reason": "PDF non offre un valore utilizzabile."
+        },
+        "license_url": {
+          "page_value": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+          "pdf_value": "http://creativecommons.org",
+          "preferred_source": "page",
+          "chosen_value": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+          "confidence": 0.9,
+          "controversial": false,
+          "reason": "L'URL di licenza della landing page è in genere più pulito; il PDF aiuta solo se la pagina è vuota."
+        }
+      },
+      "ai_raw": null
+    },
+    "conflict_log_temp_path": "C:\\dev\\SCRAPER\\EILT_2026_acquisizione\\tentativi\\23977\\20261207_192601_62f7205b\\temp\\2499-507X\\23977\\2499-507X_23977.conflicts.json",
+    "locale_quality": {
+      "canonical_language_hint": {
+        "value": "en",
+        "source": "pdf:body_language_guess",
+        "hints": {
+          "pdf_body_language": "en",
+          "article_language": "en",
+          "internal_resource_language": "en",
+          "description_language_guess": "en"
+        }
+      },
+      "resource_language_normalisation": {
+        "original_article_language": "en",
+        "original_internal_language": "en",
+        "chosen_language": "en",
+        "chosen_source": "pdf:body_language_guess",
+        "note": "Resource language normalised after comparing metadata, literal content, and PDF/body-language hints."
+      },
+      "false_multilingual_literals_removed": {
+        "title_variants": [
+          {
+            "field": "title_variants",
+            "reason": "exact_duplicate_cross_language",
+            "dropped_lang": "it",
+            "kept_lang": "en",
+            "value_preview": "Artificial Intelligence Literacy as a New Form of Academic Literacy",
+            "dropped_source": "locale:it_IT:meta:citation_title",
+            "kept_source": "meta:citation_title"
+          }
+        ],
+        "descriptions": [
+          {
+            "field": "descriptions",
+            "reason": "exact_duplicate_cross_language",
+            "dropped_lang": "it",
+            "kept_lang": "en",
+            "value_preview": "The emergence of generative artificial intelligence (GenAI) is profoundly transforming the epistemological foundations of higher education. Universities are no ",
+            "dropped_source": "locale:it_IT:meta:DC.Description",
+            "kept_source": "meta:DC.Description"
+          }
+        ],
+        "subjects": [
+          {
+            "field": "subjects",
+            "reason": "identical_keyword_set_cross_language",
+            "dropped_lang": "it",
+            "kept_lang": "en",
+            "values": [
+              "AI literacy",
+              "higher education",
+              "generative artificial intelligence",
+              "curriculum innovation",
+              "academic citizenship"
+            ]
+          }
+        ]
+      }
+    }
+  }
+}

@@ -1,0 +1,987 @@
+{
+  "source_url": "https://journals.francoangeli.it/index.php/exioa/article/view/23978",
+  "scraped_at_utc": "2026-12-07T18:26:07Z",
+  "fetched_at_utc": "2026-12-07T18:26:07Z",
+  "source_mode": "live_url",
+  "source_html_sha256": "eb4e11fea5803148c07e53bf0a72666ec37525648931096a9c24a7a21b5a32ef",
+  "extractor_version": "0.7.9",
+  "strategy": {
+    "mode": "metadata-first, deterministic, OpenAIRE-aligned export plus richer internal JSON",
+    "priority": [
+      "citation_* meta",
+      "DC.* meta",
+      "visible DOM fallback",
+      "explicit null/[]"
+    ],
+    "title_policy": "Single export title only. Multilingual or alternative titles are preserved in internal.title_variants.",
+    "language_policy": "dc:language is treated as the resource language. Multilingual metadata literal languages are tracked separately in internal.metadata_languages.",
+    "dates_policy": "Export dates are limited to Accepted, Available, Issued. Available falls back to Issued when absent. Submitted, Created and Modified stay in internal.internal_dates.",
+    "alternate_identifier_policy": "Internal article IDs are not exported as OpenAIRE alternateIdentifiers; they are preserved only in internal.article_ID/object_ID.",
+    "description_policy": "Preserve multilingual DC.Description entries when present.",
+    "files_policy": "citation_pdf_url is preferred for oaire:file/fulltext extraction; viewer URLs are deterministically converted to download URLs for internal PDF assets and local PDF saving.",
+    "references_policy": "All citation_reference values are preserved as supplemental data; no promotion to OpenAIRE relatedIdentifier.",
+    "warning_diagnostics_policy": "If enabled, warnings can trigger an advisory OpenAI call with automatic second attempt and user-controlled further retry loop; AI output is supplemental and never mutates extracted metadata automatically."
+  },
+  "article": {
+    "title": {
+      "datacite:title": "Beyond Tools: Evaluating the impact of AI and foundational AI literacy",
+      "titleType": null,
+      "source": "EILT_Master_migrazione_SEMPLIFICATO.xlsx"
+    },
+    "creators": [
+      {
+        "sequence": 1,
+        "creatorName": "Marina Bertolini",
+        "nameType": "Personal",
+        "givenName": "Marina",
+        "familyName": "Bertolini",
+        "nameIdentifiers": [],
+        "affiliations": [
+          "University of Padova"
+        ],
+        "source": "meta:citation_author(+citation_author_institution/+citation_author_orcid)"
+      }
+    ],
+    "contributors": [],
+    "fundingReferences": [],
+    "alternateIdentifiers": [
+      {
+        "value": "https://journals.francoangeli.it/index.php/exioa/article/view/23978",
+        "alternateIdentifierType": "URL",
+        "source": "meta:citation_abstract_html_url"
+      }
+    ],
+    "relatedIdentifiers": [],
+    "dates": [
+      {
+        "value": "2026-11-04",
+        "dateType": "Available",
+        "source": "EILT_Master_migrazione_SEMPLIFICATO.xlsx"
+      },
+      {
+        "value": "2026-11-04",
+        "dateType": "Issued",
+        "source": "EILT_Master_migrazione_SEMPLIFICATO.xlsx"
+      },
+      {
+        "value": "2026-09-03",
+        "dateType": "Accepted",
+        "source": "EILT_Master_migrazione_SEMPLIFICATO.xlsx"
+      }
+    ],
+    "datesByType": {
+      "Available": "2026-11-04",
+      "Issued": "2026-11-04",
+      "Accepted": "2026-09-03"
+    },
+    "language": {
+      "value": "en",
+      "source": "EILT_Master_migrazione_SEMPLIFICATO.xlsx"
+    },
+    "publisher": {
+      "value": "FrancoAngeli.it",
+      "source": "dom:#customblock-publisher"
+    },
+    "resourceType": {
+      "value": "journal article",
+      "resourceTypeGeneral": "literature",
+      "uri": "http://purl.org/coar/resource_type/c_6501",
+      "source": "meta:DC.Type",
+      "local_article_type": "Saggi e ricerche"
+    },
+    "descriptions": [
+      {
+        "value": "L’intelligenza artificiale sta trasformando rapidamente l’istruzione superiore, influenzando le pratiche didattiche, i processi di apprendimento e le competenze richieste ai laureati. Il contributo esamina le sfide metodologiche e operative legate alla valutazione dell’impatto educativo dell’IA, evidenziando i limiti degli approcci valutativi tradizionali in un contesto tecnologico in rapida evoluzione. Si sostiene che i cambiamenti negli esiti di apprendimento, la crescente diffusione dell’IA e l’assenza di quadri di valutazione stabili rendano difficili confronti significativi sull’efficacia educativa. In risposta, il lavoro propone lo sviluppo sistematico di competenze di base sull’IA quale obiettivo istituzionale condiviso, per promuovere un utilizzo critico, etico e consapevole dell’IA e favorire pratiche valutative più coerenti tra le discipline.",
+        "lang": "it",
+        "source": "EILT_Master_migrazione_SEMPLIFICATO.xlsx"
+      },
+      {
+        "value": "Artificial intelligence is rapidly transforming higher education, affecting teaching practices, learning processes, and the competencies expected of graduates. This paper examines the methodological and practical challenges involved in evaluating AI’s educational impact, highlighting the limitations of traditional assessment approaches in a rapidly evolving technological context. It argues that changes in learning outcomes, widespread AI adoption, and the absence of stable evaluation frameworks hinder meaningful comparisons of educational effectiveness. In response, the paper proposes the systematic development of foundational AI literacy as a shared institutional objective, enabling universities to foster critical, ethical, and informed AI use while supporting more consistent assessment across disciplines.",
+        "lang": "en",
+        "source": "EILT_Master_migrazione_SEMPLIFICATO.xlsx"
+      }
+    ],
+    "format": {
+      "value": "application/pdf",
+      "source": "meta:DC.Format"
+    },
+    "resourceIdentifier": {
+      "value": "10.3280/exioa1-2026oa23978",
+      "identifierType": "DOI",
+      "source": "EILT_Master_migrazione_SEMPLIFICATO.xlsx"
+    },
+    "accessRights": {
+      "value": "open access",
+      "rightsURI": "http://purl.org/coar/access_right/c_abf2",
+      "source": "dom:copyrightModal"
+    },
+    "source": {
+      "journal_title": "Excellence and Innovation in Learning and Teaching",
+      "journal_title_raw": "Excellence and Innovation in Learning and Teaching - Open Access",
+      "journal_title_source": "meta:citation_journal_title",
+      "journal_abbrev": "EXIOA",
+      "issn": "2499-507X",
+      "uri": "https://journals.francoangeli.it/index.php/exioa",
+      "volume": "11",
+      "issue": "S1",
+      "source_string": "Excellence and Innovation in Learning and Teaching - Open Access",
+      "source_string_source": "meta:citation_journal_title",
+      "issue_year": "2026",
+      "issue_title": "Rethinking the University in the Age of Artificial Intelligence",
+      "issue_designation": "S1",
+      "is_special_issue": true
+    },
+    "subjects": [
+      {
+        "value": "Intelligenza artificiale",
+        "lang": "it",
+        "source": "EILT_Master_migrazione_SEMPLIFICATO.xlsx"
+      },
+      {
+        "value": "AI literacy",
+        "lang": "it",
+        "source": "EILT_Master_migrazione_SEMPLIFICATO.xlsx"
+      },
+      {
+        "value": "Istruzione superiore",
+        "lang": "it",
+        "source": "EILT_Master_migrazione_SEMPLIFICATO.xlsx"
+      },
+      {
+        "value": "Esiti di apprendimento",
+        "lang": "it",
+        "source": "EILT_Master_migrazione_SEMPLIFICATO.xlsx"
+      },
+      {
+        "value": "Valutazione educativa",
+        "lang": "it",
+        "source": "EILT_Master_migrazione_SEMPLIFICATO.xlsx"
+      },
+      {
+        "value": "Artificial intelligence",
+        "lang": "en",
+        "source": "EILT_Master_migrazione_SEMPLIFICATO.xlsx"
+      },
+      {
+        "value": "AI literacy",
+        "lang": "en",
+        "source": "EILT_Master_migrazione_SEMPLIFICATO.xlsx"
+      },
+      {
+        "value": "Higher education",
+        "lang": "en",
+        "source": "EILT_Master_migrazione_SEMPLIFICATO.xlsx"
+      },
+      {
+        "value": "Learning outcomes",
+        "lang": "en",
+        "source": "EILT_Master_migrazione_SEMPLIFICATO.xlsx"
+      },
+      {
+        "value": "Educational assessment",
+        "lang": "en",
+        "source": "EILT_Master_migrazione_SEMPLIFICATO.xlsx"
+      }
+    ],
+    "licenseCondition": {
+      "value": "Creative Commons Attribution - Non-Commercial - No Derivatives 4.0 License (CC BY-NC-ND 4.0)",
+      "uri": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+      "source": "EILT_Master_migrazione_SEMPLIFICATO.xlsx"
+    },
+    "copyright": {
+      "holder": "FrancoAngeli",
+      "holder_source": "EILT_Master_migrazione_SEMPLIFICATO.xlsx",
+      "year": 2026,
+      "year_source": "EILT_Master_migrazione_SEMPLIFICATO.xlsx"
+    },
+    "coverage": null,
+    "size": null,
+    "geoLocation": [],
+    "resourceVersion": null,
+    "files": [
+      {
+        "url": "https://journals.francoangeli.it/index.php/exioa/article/download/23978/4615",
+        "mimeType": "application/pdf",
+        "accessRightsURI": "http://purl.org/coar/access_right/c_abf2",
+        "objectType": "fulltext",
+        "source": "EILT_Master_migrazione_SEMPLIFICATO.xlsx"
+      }
+    ],
+    "citation": {
+      "citationTitle": "Excellence and Innovation in Learning and Teaching",
+      "citationVolume": "11",
+      "citationIssue": "S1",
+      "citationStartPage": "17",
+      "citationEndPage": "22",
+      "citationEdition": null,
+      "citationConferencePlace": null,
+      "citationConferenceDate": null,
+      "citationString": "Bertolini, M. (2026). Beyond Tools: Evaluating the impact of AI and foundational AI literacy. Excellence and Innovation in Learning and Teaching - Open Access , (1). https://doi.org/10.3280/exioa1-2026oa23978",
+      "articleTitleEcho": "Beyond Tools: Evaluating the impact of AI and foundational AI literacy"
+    },
+    "audience": null,
+    "references": {
+      "items": [
+        "Bertolini M. (2026). AI literacy and new learning strategies. In: W. Leal Filho, T. Wall, H. Müller, P. Yang & A. Klimczuk (Eds.). Artificial Intelligence in Sustainability Teaching and Research. World Sustainability Series. Cham: Springer.",
+        "Bertolini M., Castellini M., Moretto M., & Vergalli S. (2024). Smart grids in the renewable energy community era: New markets and the role of information. In: Sustainable Development of Renewable Energy: Latest Advances in Production, Storage, and Integration (pp. 401-412). Amsterdam: Elsevier. Doi: 10.1016/B978-0-443-13613-9.00006-4.",
+        "Bond M., Khosravi H., De Laat M., Bergdahl N., Negrea V., Oxley E., Pham P., Chong S. W., & Siemens G. (2024). A meta systematic review of artificial intelligence in higher education: A call for increased ethics, collaboration, and rigour. International Journal of Educational Technology in Higher Education, 21, 4. Doi: 10.1186/s41239-023-00436-z.",
+        "Jin Y., Yan L., Echeverria V., Gašević D., & Martinez-Maldonado R. (2025). Generative AI in higher education: A global perspective of institutional adoption policies and guidelines. Computers and Education: Artificial Intelligence, 8, 100348. Doi: 10.1016/j.caeai.2024.100348.",
+        "OECD (2026). Policies supporting responsible and systematic GenAI adoption in higher education. OECD Education Spotlights, No. 23. Doi: 10.1787/c4e5621f-en.",
+        "Ogunleye B., Zakariyyah K. I., Ajao O., Olayinka O., & Sharma H. (2024). A systematic review of generative AI for teaching and learning practice. Education Sciences, 14(6), 636. Doi: 10.3390/educsci14060636.",
+        "Sailer M., Maier R., Berger S., Kastorff T., & Stegmann K. (2024). Learning activities in technology-enhanced learning: A systematic review of meta-analyses and second-order meta-analysis in higher education. Learning and Individual Differences, 112, 102446. Doi: 10.1016/j.lindif.2024.102446.",
+        "Shadish W. R., Cook T. D., & Campbell D. T. (2002). Experimental and quasi-experimental designs for generalized causal inference. Boston: Houghton Mifflin.",
+        "Skulmowski A. (2023). The cognitive architecture of digital externalization. Educational Psychology Review, 35, 101. Doi: 10.1007/s10648-023-09818-1.",
+        "UNESCO (2023). Guidance for generative AI in education and research. Paris: UNESCO.",
+        "Xu W., & Ouyang F. (2022). A systematic review of AI role in the educational system based on a proposed conceptual framework. Education and Information Technologies, 27(3): 4195-4223. Doi: 10.1007/s10639-021-10774-y."
+      ],
+      "count": 11,
+      "source": "meta:citation_reference"
+    }
+  },
+  "internal": {
+    "object_ID": "2499-507X_23978",
+    "article_ID": "23978",
+    "slug": "23978",
+    "journal_key": "2499-507X",
+    "raw_identifiers": {
+      "DC.Identifier": "23978",
+      "url_slug": "23978"
+    },
+    "resource_language": "en",
+    "title_variants": [
+      {
+        "value": "Beyond Tools: Evaluating the impact of AI and foundational AI literacy",
+        "lang": "en",
+        "role": "main",
+        "source": "EILT_Master_migrazione_SEMPLIFICATO.xlsx"
+      }
+    ],
+    "metadata_languages": {
+      "resource_language": "en",
+      "title_literal_languages": [
+        "en"
+      ],
+      "description_literal_languages": [
+        "en",
+        "it"
+      ],
+      "subject_literal_languages_raw": [
+        "en",
+        "it"
+      ],
+      "all_literal_languages": [
+        "en",
+        "it"
+      ]
+    },
+    "internal_dates": {
+      "submitted": "2026-07-03",
+      "accepted": "2026-09-03",
+      "created": "2026-11-04",
+      "modified": "2026-11-04",
+      "issued": "2026-11-04",
+      "available": "2026-11-04",
+      "submitted_page": "2026-10-12",
+      "submitted_pdf": null,
+      "accepted_page": null,
+      "accepted_pdf": null
+    },
+    "resolved_metadata": {
+      "title": {
+        "field": "title",
+        "page_value": "Beyond Tools: Evaluating the impact of AI and foundational AI literacy",
+        "pdf_value": null,
+        "chosen_value": "Beyond Tools: Evaluating the impact of AI and foundational AI literacy",
+        "chosen_source": "page",
+        "discrepancy": true,
+        "ai_reason": "PDF non offre un valore utilizzabile.",
+        "confidence": 0.95,
+        "controversial": false
+      },
+      "submitted": {
+        "field": "submitted_date",
+        "page_value": "2026-10-12",
+        "pdf_value": null,
+        "chosen_value": "2026-10-12",
+        "chosen_source": "page",
+        "discrepancy": true,
+        "ai_reason": "PDF non offre un valore utilizzabile.",
+        "confidence": 0.95,
+        "controversial": false
+      },
+      "accepted": {
+        "field": "accepted_date",
+        "page_value": null,
+        "pdf_value": null,
+        "chosen_value": null,
+        "chosen_source": "none",
+        "discrepancy": false,
+        "ai_reason": "Valore assente in entrambe le fonti.",
+        "confidence": 1.0,
+        "controversial": false
+      },
+      "copyright_holder": {
+        "field": "copyright_holder",
+        "page_value": "Excellence and Innovation in Learning and Teaching - Open Access",
+        "pdf_value": "FrancoAngeli",
+        "chosen_value": "FrancoAngeli",
+        "chosen_source": "pdf",
+        "discrepancy": true,
+        "ai_reason": "Il copyright dichiarato in prima pagina PDF è normalmente più affidabile della landing page; valori tipo autori sono sospetti.",
+        "confidence": 0.97,
+        "controversial": false
+      },
+      "copyright_year": {
+        "field": "copyright_year",
+        "page_value": "2026",
+        "pdf_value": null,
+        "chosen_value": "2026",
+        "chosen_source": "page",
+        "discrepancy": true,
+        "ai_reason": "PDF non offre un valore utilizzabile.",
+        "confidence": 0.95,
+        "controversial": false
+      },
+      "license_url": {
+        "field": "license_url",
+        "page_value": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+        "pdf_value": "http://creativecommons.org",
+        "chosen_value": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+        "chosen_source": "page",
+        "discrepancy": true,
+        "ai_reason": "L'URL di licenza della landing page è in genere più pulito; il PDF aiuta solo se la pagina è vuota.",
+        "confidence": 0.9,
+        "controversial": false
+      }
+    },
+    "pdf_assets": {
+      "viewer_url": "https://journals.francoangeli.it/index.php/exioa/article/view/23978/4615",
+      "effective_download_url": "https://journals.francoangeli.it/index.php/exioa/article/download/23978/4615",
+      "local_relative_path": "2499-507X_23978.pdf",
+      "saved": true,
+      "sha256": "7565ae119e710216865efd60f67ce41eab7e577bba5fe9b38c69fcf48ba4ae19",
+      "mimeType": "application/pdf",
+      "http_status": 200,
+      "size_bytes": 811988,
+      "source": "meta:citation_pdf_url",
+      "error": null
+    },
+    "ben_editorial_issue": {
+      "year": "2026",
+      "volume": "11",
+      "issue": "S1",
+      "ojs_issue_id": "1759",
+      "is_special_issue": true,
+      "issue_designation": "S1",
+      "issue_id": "2026-special-issue",
+      "issue_label": "Vol. 11, S1 (2026) — Special Issue",
+      "issue_title": "Rethinking the University in the Age of Artificial Intelligence",
+      "issue_url": "https://journals.francoangeli.it/index.php/exioa/issue/view/1759"
+    },
+    "ben_migration_v3": {
+      "master": "EILT_Master_migrazione_SEMPLIFICATO.xlsx",
+      "master_sha256": "26a1eed130be7be16621597eab028fe615871809f14fa339ff2bb84c3e1fc5e5",
+      "source_json_sha256": "812db0148ef27f7b96e9a1bb4b883f1907a4dfd0624d6e51dfaf3bafec10b394",
+      "generated_at_utc": "2026-12-08T12:53:55Z",
+      "original_title": "Beyond Tools: Evaluating the impact of AI and foundational AI literacy",
+      "original_citation": "Bertolini, M. (2026). Beyond Tools: Evaluating the impact of AI and foundational AI literacy. Excellence and Innovation in Learning and Teaching - Open Access , (1). https://doi.org/10.3280/exioa1-2026oa23978",
+      "title_language": "en",
+      "notes": "2026: metadati dal JSON originale; date e pagine verificate nei PDF (pagine fisiche 1–2 e sequenza marginale). Volume 11 inferito dalla serie annuale; fascicolo da censimento. Vedere Conflitti e registro EILT_2026_verificato.json.",
+      "bilingual_provenance": "{\"Titolo EN\":\"JSON originale: article/title/descriptions/subjects\",\"Abstract EN\":\"JSON originale: article/title/descriptions/subjects\",\"Keywords EN\":\"JSON originale: article/title/descriptions/subjects\",\"Abstract IT\":\"PDF originale p.1: Riassunto / Parole chiave\",\"Keywords IT\":\"PDF originale p.1: Riassunto / Parole chiave\"}",
+      "source_validation": {
+        "openaire_profile": {
+          "schema_loaded": true,
+          "schema_profile_name": "OpenAIRE Guidelines for Literature Repository Managers v4.0.0",
+          "missing_mandatory": [],
+          "compatibility_notes": [],
+          "notes": [
+            "Validation is limited to high-confidence mandatory field presence checks and export-profile compatibility checks.",
+            "The JSON may retain richer internal data outside the direct OpenAIRE export slice."
+          ]
+        },
+        "internal_output_schema": {
+          "schema_loaded": true,
+          "validator_available": true,
+          "valid": true,
+          "errors": [],
+          "schema_title": "SEA OJS/OpenAIRE extractor output profile v2.0",
+          "notes": []
+        }
+      },
+      "policy": "Reviewed Excel fields override extracted fields, including empty optional fields. Raw extraction evidence and earlier resolution logs are historical, not current validation."
+    }
+  },
+  "validation": {
+    "openaire_profile": {
+      "schema_loaded": false,
+      "notes": [
+        "Historical source validation retained in internal.ben_migration_v3; no fresh OpenAIRE validation claimed."
+      ]
+    },
+    "internal_output_schema": {
+      "schema_loaded": true,
+      "validator_available": true,
+      "valid": true,
+      "errors": [],
+      "schema_title": "SEA OJS/OpenAIRE extractor output profile v2.0",
+      "notes": [
+        "Validated during BEN migration against bundled schema v2."
+      ]
+    }
+  },
+  "unmapped": {
+    "raw_meta_snapshot": {
+      "citation_journal_title": [
+        "Excellence and Innovation in Learning and Teaching - Open Access"
+      ],
+      "citation_journal_abbrev": [
+        "EXIOA"
+      ],
+      "citation_issn": [
+        "2499-507X"
+      ],
+      "citation_author": [
+        "Marina Bertolini"
+      ],
+      "citation_author_institution": [
+        "University of Padova"
+      ],
+      "citation_author_orcid": [],
+      "citation_title": [
+        "Beyond Tools: Evaluating the impact of AI and foundational AI literacy"
+      ],
+      "citation_language": [
+        "en"
+      ],
+      "citation_date": [
+        "2026/11/04"
+      ],
+      "citation_volume": [],
+      "citation_issue": [
+        "1"
+      ],
+      "citation_doi": [
+        "10.3280/exioa1-2026oa23978"
+      ],
+      "citation_abstract_html_url": [
+        "https://journals.francoangeli.it/index.php/exioa/article/view/23978"
+      ],
+      "citation_keywords": [
+        "Artificial intelligence",
+        "AI literacy",
+        "Higher education",
+        "Learning outcomes",
+        "Educational assessment"
+      ],
+      "citation_pdf_url": [
+        "https://journals.francoangeli.it/index.php/exioa/article/download/23978/4615"
+      ],
+      "citation_reference_count": 11,
+      "DC.Date.created": [
+        "2026-11-04"
+      ],
+      "DC.Date.dateSubmitted": [
+        "2026-10-12"
+      ],
+      "DC.Date.issued": [
+        "2026-11-04"
+      ],
+      "DC.Date.modified": [
+        "2026-11-04"
+      ],
+      "DC.Description_count": 2,
+      "DC.Format": [
+        "application/pdf"
+      ],
+      "DC.Identifier": [
+        "23978"
+      ],
+      "DC.Identifier.DOI": [
+        "10.3280/exioa1-2026oa23978"
+      ],
+      "DC.Identifier.URI": [
+        "https://journals.francoangeli.it/index.php/exioa/article/view/23978"
+      ],
+      "DC.Language": [
+        "en"
+      ],
+      "DC.Rights": [
+        "Copyright (c) 2026 Excellence and Innovation in Learning and Teaching - Open Access",
+        ""
+      ],
+      "DC.Source": [
+        "Excellence and Innovation in Learning and Teaching - Open Access"
+      ],
+      "DC.Source.ISSN": [
+        "2499-507X"
+      ],
+      "DC.Source.Volume": [],
+      "DC.Source.Issue": [
+        "1"
+      ],
+      "DC.Subject_count": 5,
+      "DC.Title": [
+        "Beyond Tools: Evaluating the impact of AI and foundational AI literacy"
+      ],
+      "DC.Title.Alternative": [
+        "Beyond Tools: Evaluating the impact of AI and foundational AI literacy"
+      ],
+      "DC.Type": [
+        "Text.Serial.Journal"
+      ],
+      "DC.Type.articleType": [
+        "Rethinking the University in the Age of Artificial Intelligence a cura di Marina De Rossi, Ettore Bolisani, Carlo Mariconda"
+      ]
+    },
+    "creator_raw": {
+      "citation_author": [
+        "Marina Bertolini"
+      ],
+      "citation_author_institution": [
+        "University of Padova"
+      ],
+      "citation_author_orcid": [],
+      "DC.Creator.PersonalName": [
+        "Marina Bertolini"
+      ]
+    },
+    "description_raw": {
+      "DC.Description": [
+        {
+          "content": "Artificial intelligence is rapidly transforming higher education, affecting teaching practices, learning processes, and the competencies expected of graduates. This paper examines the methodological and practical challenges involved in evaluating AI’s educational impact, highlighting the limitations of traditional assessment approaches in a rapidly evolving technological context. It argues that changes in learning outcomes, widespread AI adoption, and the absence of stable evaluation frameworks hinder meaningful comparisons of educational effectiveness. In response, the paper proposes the systematic development of foundational AI literacy as a shared institutional objective, enabling universities to foster critical, ethical, and informed AI use while supporting more consistent assessment across disciplines.",
+          "attrs": {
+            "name": "DC.Description",
+            "xml:lang": "en",
+            "content": "Artificial intelligence is rapidly transforming higher education, affecting teaching practices, learning processes, and the competencies expected of graduates. This paper examines the methodological and practical challenges involved in evaluating AI’s educational impact, highlighting the limitations of traditional assessment approaches in a rapidly evolving technological context. It argues that changes in learning outcomes, widespread AI adoption, and the absence of stable evaluation frameworks hinder meaningful comparisons of educational effectiveness. In response, the paper proposes the systematic development of foundational AI literacy as a shared institutional objective, enabling universities to foster critical, ethical, and informed AI use while supporting more consistent assessment across disciplines."
+          }
+        },
+        {
+          "content": "Artificial intelligence is rapidly transforming higher education, affecting teaching practices, learning processes, and the competencies expected of graduates. This paper examines the methodological and practical challenges involved in evaluating AI’s educational impact, highlighting the limitations of traditional assessment approaches in a rapidly evolving technological context. It argues that changes in learning outcomes, widespread AI adoption, and the absence of stable evaluation frameworks hinder meaningful comparisons of educational effectiveness. In response, the paper proposes the systematic development of foundational AI literacy as a shared institutional objective, enabling universities to foster critical, ethical, and informed AI use while supporting more consistent assessment across disciplines.",
+          "attrs": {
+            "name": "DC.Description",
+            "xml:lang": "it",
+            "content": "Artificial intelligence is rapidly transforming higher education, affecting teaching practices, learning processes, and the competencies expected of graduates. This paper examines the methodological and practical challenges involved in evaluating AI’s educational impact, highlighting the limitations of traditional assessment approaches in a rapidly evolving technological context. It argues that changes in learning outcomes, widespread AI adoption, and the absence of stable evaluation frameworks hinder meaningful comparisons of educational effectiveness. In response, the paper proposes the systematic development of foundational AI literacy as a shared institutional objective, enabling universities to foster critical, ethical, and informed AI use while supporting more consistent assessment across disciplines."
+          }
+        }
+      ],
+      "citation_abstract": null
+    },
+    "subject_raw": {
+      "citation_keywords": [
+        {
+          "content": "Artificial intelligence",
+          "attrs": {
+            "name": "citation_keywords",
+            "xml:lang": "it",
+            "content": "Artificial intelligence"
+          }
+        },
+        {
+          "content": "AI literacy",
+          "attrs": {
+            "name": "citation_keywords",
+            "xml:lang": "it",
+            "content": "AI literacy"
+          }
+        },
+        {
+          "content": "Higher education",
+          "attrs": {
+            "name": "citation_keywords",
+            "xml:lang": "it",
+            "content": "Higher education"
+          }
+        },
+        {
+          "content": "Learning outcomes",
+          "attrs": {
+            "name": "citation_keywords",
+            "xml:lang": "it",
+            "content": "Learning outcomes"
+          }
+        },
+        {
+          "content": "Educational assessment",
+          "attrs": {
+            "name": "citation_keywords",
+            "xml:lang": "it",
+            "content": "Educational assessment"
+          }
+        }
+      ],
+      "DC.Subject": []
+    },
+    "file_raw": {
+      "items": [
+        {
+          "url": "https://journals.francoangeli.it/index.php/exioa/article/download/23978/4615",
+          "mimeType": "application/pdf",
+          "accessRightsURI": "http://purl.org/coar/access_right/c_abf2",
+          "objectType": "fulltext",
+          "source": "meta:citation_pdf_url"
+        }
+      ],
+      "raw_pdf_url": "https://journals.francoangeli.it/index.php/exioa/article/download/23978/4615",
+      "raw_dom_pdf_url": "https://journals.francoangeli.it/index.php/exioa/article/view/23978/4615",
+      "viewer_url": "https://journals.francoangeli.it/index.php/exioa/article/view/23978/4615",
+      "effective_download_url": "https://journals.francoangeli.it/index.php/exioa/article/download/23978/4615",
+      "raw_dc_format": "application/pdf",
+      "effective_source": "meta:citation_pdf_url"
+    },
+    "pdf_editorial_dates": {
+      "submitted_pdf": null,
+      "accepted_pdf": null,
+      "copyright_holder_pdf": "FrancoAngeli",
+      "copyright_year_pdf": null,
+      "license_url_pdf": "http://creativecommons.org",
+      "embedded_metadata": {
+        "title": null,
+        "author": null,
+        "subject": null,
+        "creator": "Adobe InDesign CS6 (Macintosh)",
+        "producer": "Adobe PDF Library 10.0.1",
+        "keywords": null,
+        "creation_date": "2026-11-04",
+        "mod_date": "2026-11-04"
+      },
+      "front_text_excerpt": "Excellence and Innovation in Learning and Teaching (ISSNe 2499-507X), 2026, 1 Special Issue Doi: 10.3280/exioa1-2026oa23978 Beyond Tools: Evaluating the impact of AI and foundational AI literacy Marina Bertolini* Riassunto L’intelligenza artificiale sta trasformando rapidamente l’istruzione superiore, influenzando le pratiche didattiche , i processi di apprendimento e le competenze richieste ai laureati. Il contributo esamina le sfide metodologiche e operative legate alla valutazione dell’im patto educativo dell’IA, evidenziando i limiti degli approcci valutativi tradizionali in un contesto tecnologico in rapida evoluzione. Si sostiene che i cambiam enti negli esiti di apprendimento, la crescente diffusione dell’IA e l’assenza di quadri di valutazione stabili rendano difficili confronti significativi sull’effi cacia educativa. In risposta, il lavoro propone lo sviluppo sistematico di comp etenze di base sull’IA quale obiettivo istituzionale condiviso, per promuovere un utilizzo critico, etico e consapevole dell’IA e favorire pratiche valutative più coerenti tra le discipline. Parole chiave: Intelligenza artificiale; AI literacy; Istruzione superiore; Esiti di apprendimento; Valutazione educativa Abstract Artificial intelligence is rapidly transforming higher education, affecting teaching practices, learning processes, and the competencies expected of graduates. This paper examines the methodological and practical challenges involved in evaluating AI’s educational impact, highlighting the limitations of traditional assessment approaches in a rapidly evolving technological context. It argues that changes in learning outco mes, widespread AI adoption, and the * Department of Statistical Sciences, University of Padova. Copyright © FrancoAngeli This work is released under Creative Commons Attribution - Non-Commercial – No Derivatives License. For terms and conditions of usage please see: http://creativecommons.org",
+      "source": "C:\\dev\\SCRAPER\\EILT_2026_acquisizione\\tentativi\\23978\\20261207_192607_d6294094\\output\\2499-507X\\23978\\2499-507X_23978.pdf",
+      "error": null
+    },
+    "page_rights": {
+      "copyright_holder_page": "Excellence and Innovation in Learning and Teaching - Open Access",
+      "copyright_year_page": 2026,
+      "raw_dc_rights": [
+        "Copyright (c) 2026 Excellence and Innovation in Learning and Teaching - Open Access"
+      ]
+    },
+    "resolution_log": {
+      "title": {
+        "field": "title",
+        "page_value": "Beyond Tools: Evaluating the impact of AI and foundational AI literacy",
+        "pdf_value": null,
+        "chosen_value": "Beyond Tools: Evaluating the impact of AI and foundational AI literacy",
+        "chosen_source": "page",
+        "discrepancy": true,
+        "ai_reason": "PDF non offre un valore utilizzabile.",
+        "confidence": 0.95,
+        "controversial": false
+      },
+      "submitted": {
+        "field": "submitted_date",
+        "page_value": "2026-10-12",
+        "pdf_value": null,
+        "chosen_value": "2026-10-12",
+        "chosen_source": "page",
+        "discrepancy": true,
+        "ai_reason": "PDF non offre un valore utilizzabile.",
+        "confidence": 0.95,
+        "controversial": false
+      },
+      "accepted": {
+        "field": "accepted_date",
+        "page_value": null,
+        "pdf_value": null,
+        "chosen_value": null,
+        "chosen_source": "none",
+        "discrepancy": false,
+        "ai_reason": "Valore assente in entrambe le fonti.",
+        "confidence": 1.0,
+        "controversial": false
+      },
+      "copyright_holder": {
+        "field": "copyright_holder",
+        "page_value": "Excellence and Innovation in Learning and Teaching - Open Access",
+        "pdf_value": "FrancoAngeli",
+        "chosen_value": "FrancoAngeli",
+        "chosen_source": "pdf",
+        "discrepancy": true,
+        "ai_reason": "Il copyright dichiarato in prima pagina PDF è normalmente più affidabile della landing page; valori tipo autori sono sospetti.",
+        "confidence": 0.97,
+        "controversial": false
+      },
+      "copyright_year": {
+        "field": "copyright_year",
+        "page_value": "2026",
+        "pdf_value": null,
+        "chosen_value": "2026",
+        "chosen_source": "page",
+        "discrepancy": true,
+        "ai_reason": "PDF non offre un valore utilizzabile.",
+        "confidence": 0.95,
+        "controversial": false
+      },
+      "license_url": {
+        "field": "license_url",
+        "page_value": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+        "pdf_value": "http://creativecommons.org",
+        "chosen_value": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+        "chosen_source": "page",
+        "discrepancy": true,
+        "ai_reason": "L'URL di licenza della landing page è in genere più pulito; il PDF aiuta solo se la pagina è vuota.",
+        "confidence": 0.9,
+        "controversial": false
+      }
+    },
+    "pdf_ai_resolution": null,
+    "raw_dc_rights": [
+      "Copyright (c) 2026 Excellence and Innovation in Learning and Teaching - Open Access"
+    ],
+    "tdm_notice": "FrancoAngeli - All rights for Text and Data Mining (TDM), AI training, and all similar technologies are reserved.",
+    "dc_context": {
+      "dc_type": "Text.Serial.Journal",
+      "dc_article_type": "Rethinking the University in the Age of Artificial Intelligence a cura di Marina De Rossi, Ettore Bolisani, Carlo Mariconda",
+      "meta_generator": "Open Journal Systems 3.3.0.16"
+    },
+    "html_title": "Beyond Tools: Evaluating the impact of AI and foundational AI literacy | Excellence and Innovation in Learning and Teaching - Open Access",
+    "warnings": [],
+    "warning_objects": [],
+    "ai_diagnostics": null,
+    "transport": {
+      "requested_url": "https://journals.francoangeli.it/index.php/exioa/article/view/23978",
+      "final_url": "https://journals.francoangeli.it/index.php/exioa/article/view/23978",
+      "http_status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "last_modified_header": null,
+      "etag_header": null,
+      "retrieved_at_utc": "2026-12-07T18:26:07Z"
+    },
+    "schema_profile_name": "OpenAIRE Guidelines for Literature Repository Managers v4.0.0",
+    "internal_schema_title": "SEA OJS/OpenAIRE extractor output profile v2.0",
+    "locale_sweep": {
+      "enabled": true,
+      "generated_at_utc": "2026-12-07T18:26:09Z",
+      "variants": [
+        {
+          "locale": "en_US",
+          "lang": "en",
+          "status": "ok",
+          "set_locale_url": "https://journals.francoangeli.it/index.php/exioa/user/setLocale/en_US?source=%2Findex.php%2Fexioa%2Farticle%2Fview%2F23978",
+          "final_url": "https://journals.francoangeli.it/index.php/exioa/article/view/23978",
+          "added_titles": 0,
+          "added_descriptions": 0,
+          "added_subjects": 5,
+          "raw_counts": {
+            "title_variants": 1,
+            "descriptions": 1,
+            "subjects": 5
+          }
+        },
+        {
+          "locale": "it_IT",
+          "lang": "it",
+          "status": "ok",
+          "set_locale_url": "https://journals.francoangeli.it/index.php/exioa/user/setLocale/it_IT?source=%2Findex.php%2Fexioa%2Farticle%2Fview%2F23978",
+          "final_url": "https://journals.francoangeli.it/index.php/exioa/article/view/23978",
+          "added_titles": 1,
+          "added_descriptions": 1,
+          "added_subjects": 0,
+          "raw_counts": {
+            "title_variants": 1,
+            "descriptions": 1,
+            "subjects": 5
+          }
+        }
+      ],
+      "policy": "Localized OJS pages are harvested through /user/setLocale links. Literal fields from localized pages are added as candidates for titles, descriptions, and subjects; hard bibliographic fields are not overwritten by locale sweep."
+    },
+    "pdf_compare_temp_path": "C:\\dev\\SCRAPER\\EILT_2026_acquisizione\\tentativi\\23978\\20261207_192607_d6294094\\temp\\2499-507X\\23978\\2499-507X_23978.pdf_compare.json",
+    "pdf_first_page_merge": {
+      "generated_at_utc": "2026-12-07T18:26:10Z",
+      "source_pdf_path": "C:\\dev\\SCRAPER\\EILT_2026_acquisizione\\tentativi\\23978\\20261207_192607_d6294094\\output\\2499-507X\\23978\\2499-507X_23978.pdf",
+      "mode": "rule_based_pdf_merge",
+      "page_candidates": {
+        "title": "Beyond Tools: Evaluating the impact of AI and foundational AI literacy",
+        "submitted_date": "2026-10-12",
+        "accepted_date": null,
+        "copyright_holder": "Excellence and Innovation in Learning and Teaching - Open Access",
+        "copyright_year": "2026",
+        "license_url": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+        "publisher": "FrancoAngeli.it",
+        "journal_title": "Excellence and Innovation in Learning and Teaching - Open Access",
+        "resource_language": "en",
+        "creator_names": [
+          "Marina Bertolini"
+        ]
+      },
+      "pdf_first_page": {
+        "pdf_path": "C:\\dev\\SCRAPER\\EILT_2026_acquisizione\\tentativi\\23978\\20261207_192607_d6294094\\output\\2499-507X\\23978\\2499-507X_23978.pdf",
+        "generated_at_utc": "2026-12-07T18:26:10Z",
+        "reader_available": true,
+        "embedded_metadata": {
+          "title": null,
+          "author": null,
+          "subject": null,
+          "creator": "Adobe InDesign CS6 (Macintosh)",
+          "producer": "Adobe PDF Library 10.0.1",
+          "keywords": null,
+          "creation_date": "2026-11-04",
+          "mod_date": "2026-11-04"
+        },
+        "front_text_excerpt": "Excellence and Innovation in Learning and Teaching (ISSNe 2499-507X), 2026, 1 Special Issue Doi: 10.3280/exioa1-2026oa23978 Beyond Tools: Evaluating the impact of AI and foundational AI literacy Marina Bertolini* Riassunto L’intelligenza artificiale sta trasformando rapidamente l’istruzione superiore, influenzando le pratiche didattiche , i processi di apprendimento e le competenze richieste ai laureati. Il contributo esamina le sfide metodologiche e operative legate alla valutazione dell’im patto educativo dell’IA, evidenziando i limiti degli approcci valutativi tradizionali in un contesto tecnologico in rapida evoluzione. Si sostiene che i cambiam enti negli esiti di apprendimento, la crescente diffusione dell’IA e l’assenza di quadri di valutazione stabili rendano difficili confronti significativi sull’effi cacia educativa. In risposta, il lavoro propone lo sviluppo sistematico di comp etenze di base sull’IA quale obiettivo istituzionale condiviso, per promuovere un utilizzo critico, etico e consapevole dell’IA e favorire pratiche valutative più coerenti tra le discipline. Parole chiave: Intelligenza artificiale; AI literacy; Istruzione superiore; Esiti di apprendimento; Valutazione educativa Abstract Artificial intelligence is rapidly transforming higher education, affecting teaching practices, learning processes, and the competencies expected of graduates. This paper examines the methodological and practical challenges involved in evaluating AI’s educational impact, highlighting the limitations of traditional assessment approaches in a rapidly evolving technological context. It argues that changes in learning outco mes, widespread AI adoption, and the * Department of Statistical Sciences, University of Padova. Copyright © FrancoAngeli This work is released under Creative Commons Attribution - Non-Commercial – No Derivatives License. For terms and conditions of usage please see: http://creativecommons.org",
+        "body_language_sample_page": 3,
+        "body_text_excerpt": "19 experimental research designs, adequate sample sizes, reliable measures, and the ability to establish causal relationships between interventions and outcomes (Shadish et al., 2002). These requirements are difficult to satisfy in contemporary educational settings, particularly while AI technologies are evolving rapidly and are widely accessible both inside and outside the classroom. Students may use different AI tools independently, making it difficult to control exposure to the intervention or distinguish institutional initiatives from spontaneous adoption. Effective evaluation also requires ba seline data and sufficiently long observation periods. However, these are difficult to establish in the current AI landscape, where tools evolve rapidly and differ significantly from one academic year to the next, making l ongitudinal comparisons particularly challenging: AI platforms are continuously updated, meaning that the intervention itself may change during the course of a study, further reducing the stability and reproducibility of empirical findings (Bertolini, 2026). Practical and ethical constraints also affect a proper experimental design. Educational institutions cannot easily prevent some students from accessing AI simply to create a control group, nor can they fully monitor the intensity and quality of AI use outside formal learning environments. A further complication concerns the definition of educational outcomes themselves. As AI increasingly support s tasks within the learning process, institutions must reconsider which competencies remain essential and how they should be assessed. Skills traditionally associated with academic performance, such as information retrieval, drafting, or routine problem solving, may become less central, while abilities related to cr itical judgment, verification of AI- generated content, creativity, and decision-making gain greater importance. This evolution makes comparisons of student performance before and after the introduction of AI less meaningful, si nce the learning outcomes themselves may have changed and are therefore no longer directly comparable. Simply put, we do not have truly comparable ex ante data, and the educational context in which previous evidence was generated has substantially changed. An additional challenge lies in disentangling improvements in productivity from improvements in learning. Stude nts may complete assignments more efficiently with AI assistance, but greater efficiency does not necessarily imply deeper conceptual understanding and long-term retention. Limitations of current approaches Revising and defining learning outcomes is a complex process that requires substantial effort from the academic community, institutional coordination, and Copyright © FrancoAngeli This work is released under Creative Commons Attribution - Non-Commercial – No Derivatives License. For terms and conditions of usage please see: http://creativecommons.org",
+        "body_language_guess": "en",
+        "regex_candidates": {
+          "title": null,
+          "submitted_date": null,
+          "accepted_date": null,
+          "copyright_holder": "FrancoAngeli",
+          "copyright_year": null,
+          "license_url": "http://creativecommons.org"
+        },
+        "error": null
+      },
+      "pdf_fields": {
+        "title": {
+          "value": null,
+          "confidence": 0.0,
+          "evidence": null,
+          "well_formed": false,
+          "use_allowed": false
+        },
+        "submitted_date": {
+          "value": null,
+          "confidence": 0.0,
+          "evidence": null
+        },
+        "accepted_date": {
+          "value": null,
+          "confidence": 0.0,
+          "evidence": null
+        },
+        "copyright_holder": {
+          "value": "FrancoAngeli",
+          "confidence": 0.97,
+          "evidence": null
+        },
+        "copyright_year": {
+          "value": null,
+          "confidence": 0.0,
+          "evidence": null
+        },
+        "license_url": {
+          "value": "http://creativecommons.org",
+          "confidence": 0.9,
+          "evidence": null
+        }
+      },
+      "comparisons": {
+        "title": {
+          "page_value": "Beyond Tools: Evaluating the impact of AI and foundational AI literacy",
+          "pdf_value": null,
+          "preferred_source": "page",
+          "chosen_value": "Beyond Tools: Evaluating the impact of AI and foundational AI literacy",
+          "confidence": 0.95,
+          "controversial": false,
+          "reason": "PDF non offre un valore utilizzabile."
+        },
+        "submitted_date": {
+          "page_value": "2026-10-12",
+          "pdf_value": null,
+          "preferred_source": "page",
+          "chosen_value": "2026-10-12",
+          "confidence": 0.95,
+          "controversial": false,
+          "reason": "PDF non offre un valore utilizzabile."
+        },
+        "accepted_date": {
+          "page_value": null,
+          "pdf_value": null,
+          "preferred_source": "none",
+          "chosen_value": null,
+          "confidence": 1.0,
+          "controversial": false,
+          "reason": "Valore assente in entrambe le fonti."
+        },
+        "copyright_holder": {
+          "page_value": "Excellence and Innovation in Learning and Teaching - Open Access",
+          "pdf_value": "FrancoAngeli",
+          "preferred_source": "pdf",
+          "chosen_value": "FrancoAngeli",
+          "confidence": 0.97,
+          "controversial": false,
+          "reason": "Il copyright dichiarato in prima pagina PDF è normalmente più affidabile della landing page; valori tipo autori sono sospetti."
+        },
+        "copyright_year": {
+          "page_value": "2026",
+          "pdf_value": null,
+          "preferred_source": "page",
+          "chosen_value": "2026",
+          "confidence": 0.95,
+          "controversial": false,
+          "reason": "PDF non offre un valore utilizzabile."
+        },
+        "license_url": {
+          "page_value": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+          "pdf_value": "http://creativecommons.org",
+          "preferred_source": "page",
+          "chosen_value": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+          "confidence": 0.9,
+          "controversial": false,
+          "reason": "L'URL di licenza della landing page è in genere più pulito; il PDF aiuta solo se la pagina è vuota."
+        }
+      },
+      "ai_raw": null
+    },
+    "conflict_log_temp_path": "C:\\dev\\SCRAPER\\EILT_2026_acquisizione\\tentativi\\23978\\20261207_192607_d6294094\\temp\\2499-507X\\23978\\2499-507X_23978.conflicts.json",
+    "locale_quality": {
+      "canonical_language_hint": {
+        "value": "en",
+        "source": "pdf:body_language_guess",
+        "hints": {
+          "pdf_body_language": "en",
+          "article_language": "en",
+          "internal_resource_language": "en",
+          "description_language_guess": "en"
+        }
+      },
+      "resource_language_normalisation": {
+        "original_article_language": "en",
+        "original_internal_language": "en",
+        "chosen_language": "en",
+        "chosen_source": "pdf:body_language_guess",
+        "note": "Resource language normalised after comparing metadata, literal content, and PDF/body-language hints."
+      },
+      "false_multilingual_literals_removed": {
+        "title_variants": [
+          {
+            "field": "title_variants",
+            "reason": "exact_duplicate_cross_language",
+            "dropped_lang": "it",
+            "kept_lang": "en",
+            "value_preview": "Beyond Tools: Evaluating the impact of AI and foundational AI literacy",
+            "dropped_source": "locale:it_IT:meta:citation_title",
+            "kept_source": "meta:citation_title"
+          }
+        ],
+        "descriptions": [
+          {
+            "field": "descriptions",
+            "reason": "exact_duplicate_cross_language",
+            "dropped_lang": "it",
+            "kept_lang": "en",
+            "value_preview": "Artificial intelligence is rapidly transforming higher education, affecting teaching practices, learning processes, and the competencies expected of graduates. ",
+            "dropped_source": "locale:it_IT:meta:DC.Description",
+            "kept_source": "meta:DC.Description"
+          }
+        ],
+        "subjects": [
+          {
+            "field": "subjects",
+            "reason": "identical_keyword_set_cross_language",
+            "dropped_lang": "it",
+            "kept_lang": "en",
+            "values": [
+              "Artificial intelligence",
+              "AI literacy",
+              "Higher education",
+              "Learning outcomes",
+              "Educational assessment"
+            ]
+          }
+        ]
+      }
+    }
+  }
+}

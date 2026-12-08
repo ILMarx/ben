@@ -1,0 +1,1007 @@
+{
+  "source_url": "https://journals.francoangeli.it/index.php/exioa/article/view/23215",
+  "scraped_at_utc": "2026-12-07T18:25:37Z",
+  "fetched_at_utc": "2026-12-07T18:25:37Z",
+  "source_mode": "live_url",
+  "source_html_sha256": "4a88de0dea937947b85d23d39e71c89689d721dee0e1365bad4222bf28923fbe",
+  "extractor_version": "0.7.9",
+  "strategy": {
+    "mode": "metadata-first, deterministic, OpenAIRE-aligned export plus richer internal JSON",
+    "priority": [
+      "citation_* meta",
+      "DC.* meta",
+      "visible DOM fallback",
+      "explicit null/[]"
+    ],
+    "title_policy": "Single export title only. Multilingual or alternative titles are preserved in internal.title_variants.",
+    "language_policy": "dc:language is treated as the resource language. Multilingual metadata literal languages are tracked separately in internal.metadata_languages.",
+    "dates_policy": "Export dates are limited to Accepted, Available, Issued. Available falls back to Issued when absent. Submitted, Created and Modified stay in internal.internal_dates.",
+    "alternate_identifier_policy": "Internal article IDs are not exported as OpenAIRE alternateIdentifiers; they are preserved only in internal.article_ID/object_ID.",
+    "description_policy": "Preserve multilingual DC.Description entries when present.",
+    "files_policy": "citation_pdf_url is preferred for oaire:file/fulltext extraction; viewer URLs are deterministically converted to download URLs for internal PDF assets and local PDF saving.",
+    "references_policy": "All citation_reference values are preserved as supplemental data; no promotion to OpenAIRE relatedIdentifier.",
+    "warning_diagnostics_policy": "If enabled, warnings can trigger an advisory OpenAI call with automatic second attempt and user-controlled further retry loop; AI output is supplemental and never mutates extracted metadata automatically."
+  },
+  "article": {
+    "title": {
+      "datacite:title": "Approcci collaborativi mediati dalle tecnologie per l’insegnamento delle scienze nella scuola secondaria",
+      "titleType": null,
+      "source": "EILT_Master_migrazione_SEMPLIFICATO.xlsx"
+    },
+    "creators": [
+      {
+        "sequence": 1,
+        "creatorName": "Alice Roffi",
+        "nameType": "Personal",
+        "givenName": "Alice",
+        "familyName": "Roffi",
+        "nameIdentifiers": [],
+        "affiliations": [
+          "Università degli Studi di Firenze"
+        ],
+        "source": "meta:citation_author(+citation_author_institution/+citation_author_orcid)"
+      }
+    ],
+    "contributors": [],
+    "fundingReferences": [],
+    "alternateIdentifiers": [
+      {
+        "value": "https://journals.francoangeli.it/index.php/exioa/article/view/23215",
+        "alternateIdentifierType": "URL",
+        "source": "meta:citation_abstract_html_url"
+      }
+    ],
+    "relatedIdentifiers": [],
+    "dates": [
+      {
+        "value": "2026-07-21",
+        "dateType": "Available",
+        "source": "EILT_Master_migrazione_SEMPLIFICATO.xlsx"
+      },
+      {
+        "value": "2026-07-21",
+        "dateType": "Issued",
+        "source": "EILT_Master_migrazione_SEMPLIFICATO.xlsx"
+      },
+      {
+        "value": "2026-06-29",
+        "dateType": "Accepted",
+        "source": "EILT_Master_migrazione_SEMPLIFICATO.xlsx"
+      }
+    ],
+    "datesByType": {
+      "Available": "2026-07-21",
+      "Issued": "2026-07-21",
+      "Accepted": "2026-06-29"
+    },
+    "language": {
+      "value": "it",
+      "source": "EILT_Master_migrazione_SEMPLIFICATO.xlsx"
+    },
+    "publisher": {
+      "value": "FrancoAngeli.it",
+      "source": "dom:#customblock-publisher"
+    },
+    "resourceType": {
+      "value": "journal article",
+      "resourceTypeGeneral": "literature",
+      "uri": "http://purl.org/coar/resource_type/c_6501",
+      "source": "meta:DC.Type",
+      "local_article_type": "Saggi e ricerche"
+    },
+    "descriptions": [
+      {
+        "value": "Il contributo presenta una ricerca sull’utilizzo di approcci collaborativi mediati dalle tecnologie per l’insegnamento delle scienze nella scuola secondaria di secondo grado. Lo studio descrive l’implementazione di uno scenario didattico sul tema “Acidi e basi”, realizzato nell’anno scolastico 2023/2024 in una classe quarta di un istituto tecnico chimico. La ricerca adotta un disegno pre-post mixed methods, finalizzato a indagare l’impatto dell’intervento su atteggiamento verso le discipline scientifiche, apprendimenti, competenze collaborative e ulteriori effetti su studenti e insegnante. Le attività hanno integrato momenti di peer review collaborativa, lezioni euristiche, laboratorio e uso di strumenti digitali quali simulazioni PhET, Mentimeter e Padlet. I risultati quantitativi mostrano un miglioramento significativo negli apprendimenti, mentre non emergono differenze statisticamente significative né nell’atteggiamento verso la scienza né nelle competenze collaborative. I dati qualitativi, tuttavia, evidenziano un buon coinvolgimento degli studenti soprattutto nelle attività contestualizzate e supportate da tecnologie che favoriscono la visualizzazione dei processi e la riflessione. Emergono inoltre benefici sul piano della mediazione didattica e dello sviluppo professionale dell’insegnante. Sebbene siano necessari ulteriori studi con campioni più ampi e in differenti contesti, lo studio fornisce utili indicazioni per la pratica didattica: l’integrazione tra collaborazione, supporto tecnologico e contestualizzazione dei contenuti sembra sostenere l’apprendimento scientifico, pur richiedendo probabilmente tempi più lunghi e una progettazione più strutturata per incidere stabilmente su atteggiamenti e competenze collaborative.",
+        "lang": "it",
+        "source": "EILT_Master_migrazione_SEMPLIFICATO.xlsx"
+      },
+      {
+        "value": "This paper presents an educational study on technology-mediated collaborative approaches for science teaching in upper secondary education. The research describes the implementation of a learning scenario on the topic of acids and bases, carried out during the 2023/2024 school year in a fourth-year class of an Italian technical secondary school specializing in chemistry. The study adopts a pre-post mixed-methods design aimed at investigating the impact of the intervention on students’ attitudes toward science, learning outcomes, collaborative skills, and further effects on both students and the teacher. The instructional design combined collaborative peer review, heuristic lessons, laboratory activities, and the use of digital tools such as PhET simulations, Mentimeter, and Padlet. Quantitative findings show a significant improvement in learning outcomes, while no statistically significant changes emerged in students’ attitudes toward science or in their collaborative skills. However, qualitative data highlight students’ engagement, especially during contextualized activities supported by technologies that helped visualize scientific processes and foster reflection. Additional benefits also emerged in terms of teacher mediation and professional development. Although further studies with larger samples and in different contexts are needed, the study provides useful insights for teaching practice: the integration of collaboration, technological support, and content contextualization appears to support scientific learning, although it likely requires longer timeframes and more structured planning to have a lasting impact on collaborative attitudes and skills.",
+        "lang": "en",
+        "source": "EILT_Master_migrazione_SEMPLIFICATO.xlsx"
+      }
+    ],
+    "format": {
+      "value": "application/pdf",
+      "source": "meta:DC.Format"
+    },
+    "resourceIdentifier": {
+      "value": "10.3280/exioa1-2026oa23215",
+      "identifierType": "DOI",
+      "source": "EILT_Master_migrazione_SEMPLIFICATO.xlsx"
+    },
+    "accessRights": {
+      "value": "open access",
+      "rightsURI": "http://purl.org/coar/access_right/c_abf2",
+      "source": "dom:copyrightModal"
+    },
+    "source": {
+      "journal_title": "Excellence and Innovation in Learning and Teaching",
+      "journal_title_raw": "Excellence and Innovation in Learning and Teaching - Open Access",
+      "journal_title_source": "meta:citation_journal_title",
+      "journal_abbrev": "EXIOA",
+      "issn": "2499-507X",
+      "uri": "https://journals.francoangeli.it/index.php/exioa",
+      "volume": "11",
+      "issue": "1",
+      "source_string": "Excellence and Innovation in Learning and Teaching - Open Access",
+      "source_string_source": "meta:citation_journal_title",
+      "issue_year": "2026",
+      "issue_title": "Formazione superiore per competenze digitali e trasversali: approcci innovativi",
+      "issue_designation": "1",
+      "is_special_issue": false
+    },
+    "subjects": [
+      {
+        "value": "Approccio collaborativo",
+        "lang": "it",
+        "source": "EILT_Master_migrazione_SEMPLIFICATO.xlsx"
+      },
+      {
+        "value": "Didattica delle STEM",
+        "lang": "it",
+        "source": "EILT_Master_migrazione_SEMPLIFICATO.xlsx"
+      },
+      {
+        "value": "Tecnologie digitali",
+        "lang": "it",
+        "source": "EILT_Master_migrazione_SEMPLIFICATO.xlsx"
+      },
+      {
+        "value": "Progettazione didattica",
+        "lang": "it",
+        "source": "EILT_Master_migrazione_SEMPLIFICATO.xlsx"
+      },
+      {
+        "value": "Collaborative approach",
+        "lang": "en",
+        "source": "EILT_Master_migrazione_SEMPLIFICATO.xlsx"
+      },
+      {
+        "value": "STEM education",
+        "lang": "en",
+        "source": "EILT_Master_migrazione_SEMPLIFICATO.xlsx"
+      },
+      {
+        "value": "Digital technologies",
+        "lang": "en",
+        "source": "EILT_Master_migrazione_SEMPLIFICATO.xlsx"
+      },
+      {
+        "value": "Learning Design",
+        "lang": "en",
+        "source": "EILT_Master_migrazione_SEMPLIFICATO.xlsx"
+      }
+    ],
+    "licenseCondition": {
+      "value": "Creative Commons Attribution - Non-Commercial - No Derivatives 4.0 License (CC BY-NC-ND 4.0)",
+      "uri": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+      "source": "EILT_Master_migrazione_SEMPLIFICATO.xlsx"
+    },
+    "copyright": {
+      "holder": "FrancoAngeli",
+      "holder_source": "EILT_Master_migrazione_SEMPLIFICATO.xlsx",
+      "year": 2026,
+      "year_source": "EILT_Master_migrazione_SEMPLIFICATO.xlsx"
+    },
+    "coverage": null,
+    "size": null,
+    "geoLocation": [],
+    "resourceVersion": null,
+    "files": [
+      {
+        "url": "https://journals.francoangeli.it/index.php/exioa/article/download/23215/4344",
+        "mimeType": "application/pdf",
+        "accessRightsURI": "http://purl.org/coar/access_right/c_abf2",
+        "objectType": "fulltext",
+        "source": "EILT_Master_migrazione_SEMPLIFICATO.xlsx"
+      }
+    ],
+    "citation": {
+      "citationTitle": "Excellence and Innovation in Learning and Teaching",
+      "citationVolume": "11",
+      "citationIssue": "1",
+      "citationStartPage": "25",
+      "citationEndPage": "42",
+      "citationEdition": null,
+      "citationConferencePlace": null,
+      "citationConferenceDate": null,
+      "citationString": "Roffi, A. (2026). Approcci collaborativi mediati dalle tecnologie per l’insegnamento delle scienze nella scuola secondaria . Excellence and Innovation in Learning and Teaching - Open Access , (1). https://doi.org/10.3280/exioa1-2026oa23215",
+      "articleTitleEcho": "Approcci collaborativi mediati dalle tecnologie per l’insegnamento delle scienze nella scuola secondaria"
+    },
+    "audience": null,
+    "references": {
+      "items": [
+        "Al-Balushi S. M., Martin-Hansen L., & Song Y. (Eds.) (2023). Reforming science teacher education programs in the STEM era: International and comparative perspectives. Springer Nature.",
+        "Bonaiuti G., Calvani A., & Ranieri M. (2016). Fondamenti di didattica: Teoria e prassi dei dispositivi formativi. Carocci.",
+        "Braun V., & Clarke V. (2006). Using thematic analysis in psychology. Qualitative Research in Psychology, 3(2): 77-101. Doi: 10.1191/1478088706qp063oa.",
+        "Ceregini D., Persico F., Pozzi L., & Sarti L. (2019). The 4Ts game to develop teachers’ competences for the design of collaborative learning. In: D. Burgos et al. (Eds.). HELMeTO 2019 (CCIS 1091, pp. 192-205). Doi: 10.1007/978-3-030-31284-8_15.",
+        "Correia A. P., Koehler N., Thompson A., & Phye G. (2019). The application of PhET simulation to teach gas behavior on the submicroscopic level: Secondary school students’ perceptions. Research in Science & Technological Education, 37(2): 193-217. Doi: 10.1080/02635143.2018.1487834.",
+        "Day S. P., & Bryce T. G. K. (2013). The benefits of cooperative learning to socio-scientific discussion in secondary school science. International Journal of Science Education, 35(9): 1533-1560. Doi: 10.1080/09500693.2011.642324.",
+        "Doz D. (2020). L’insegnamento della conservazione dell’energia meccanica tramite le simulazioni online PhET. Italian Journal of Educational Technology, 28(1): 91-98. Doi: 10.17471/2499-4324/1131.",
+        "Etikan I., Musa S. A., & Alkassim R. S. (2016). Comparison of convenience sampling and purposive sampling. American Journal of Theoretical and Applied Statistics, 5(1), 1. doi: 10.11648/j.ajtas.20160501.11.",
+        "Fiorentini C. (2018). Rinnovare l’insegnamento delle scienze: Aspetti storici, epistemologici, psicologici, pedagogici e didattici. Aracne.",
+        "Fraser B. J. (1978). Development of a test of science related attitudes. Science Education, 62(4): 509-515. Doi: 10.1002/sce.3730620411.",
+        "Haynes M., Brown A., Nichols K., & Musofer R. P. (2023). Measurement of student attitudes to science and association with inquiry-based learning in regional schools. International Journal of Science Education, 45(8): 593-612. Doi: 10.1080/09500693.2023.2168138.",
+        "Jeong H., Hmelo-Silver C. E., & Jo K. (2019). Ten years of computer-supported collaborative learning: A meta-analysis of CSCL in STEM education during 2005-2014. Educational Research Review, 28, 100284. Doi: 10.1016/j.edurev.2019.100284.",
+        "Lajoie S. P. (2000). Breaking camp to find new summits. Computers as cognitive tools, 2.",
+        "Le H., Janssen J., & Wubbels T. (2018). Collaborative learning practices: Teacher and student perceived obstacles to effective student collaboration. Cambridge Journal of Education, 48(1): 103-122. Doi: 10.1080/0305764X.2016.1259389.",
+        "Lucisano P., & Rubat Du Merac E. E. M. (2019). Soft skills self-evaluation questionnaire (3SQ): Caratteristiche e proprietà psichometriche / Soft skills self-evaluation questionnaire (3SQ): Characteristics and psychometric proprieties. In: Training actions and evaluation processes. Atti del Convegno Internazionale SIRD (pp. 609-622). Pensa MultiMedia.",
+        "Mao P., Cai Z., He J., Chen X., & Fan X. (2021). The relationship between attitude toward science and academic achievement in science: A three-level meta-analysis. Frontiers in psychology, 12, 784068. Doi: 10.3389/fpsyg.2021.784068.",
+        "OECD (2016). PISA 2015 results (Vol. 1): Excellence and equity in education. Organisation for Economic Co-operation and Development. OECD Publishing. Doi: 10.1787/9789264266490-en.",
+        "OECD (2017). PISA 2015 assessment and analytical framework: Science, reading, mathematic, financial literacy and collaborative problem solving (Revised ed.). OECD Publishing. Doi: 10.1787/9789264281820-en.",
+        "OECD (2023). PISA 2022 results (Vol. 1): The state of learning and equity in education. OECD Publishing. Doi: 10.1787/53f23881-en.",
+        "Palmerio L., & Caponera E. (2021). IEA TIMSS 2019. I risultati degli studenti italiani in matematica e scienze. FrancoAngeli.",
+        "Panciroli C., & Rivoltella P. C. (2025). Didattica delle STEAM con gli EAS. Morcelliana.",
+        "Potvin P., Hasni A. (2014). Interest, motivation and attitudes toward science and technology at K-12 levels: a systematic review of 12 years of educational research. Stud. Sci. Educ., 50: 85-129. Doi. 10.1080/03057267.2014.881626.",
+        "Pozzi F., Asensio-Pérez J. I., & Persico D. (2016). The case for multiple representations in the learning design life cycle. In: B. Gros, Kinshuk, & M. Maina (Eds.). The future of ubiquitous learning: Learning designs for emerging pedagogies (pp. 171-196). Springer.",
+        "Ranieri M. (2022). Competenze digitali per insegnare: Modelli e proposte operative. Carocci.",
+        "Roffi A. (2024). Attività collaborative e tecnologie digitali per le discipline scientifiche: un approccio alla co-progettazione didattica nella scuola secondaria superiore. In: V. Boffo, F. Togni (edited by). La formazione alla ricerca. Il dottorato fra qualità e prospettive future, pp. 229-237, Firenze University Press. Doi: 10.36253/979-12-215-0504-7.24.",
+        "Ranieri M., Sangrà A. (Eds.). Exploring self-regulated learning in digital education: Learning design, technology and practice (pp. 59-90). Pensa MultiMedia.",
+        "Scippo S., & Rubat Du Mérac E. (2021). Criterion validation of the scales of autonomy, collaboration, empathy, problem-solving and self-confidence of the 3SQ: Soft Skills Self-evaluation Questionnaire adapted for lower secondary school. Journal of Educational, Cultural and Psychological Studies (ECPS Journal), 24, 9.",
+        "Tocchioni V., Galluccio C., Morabito M. F., & Petrucci A. (2022). Students enrolled in STEM discipline in Italy: Patterns of retention, dropout and switch. In: Book of the short paper SIS 2022 (pp. 0-0). Pearson.",
+        "Trinchero R., & Robasto D. (2019). I mixed methods nella ricerca educativa. Mondadori Università.",
+        "Vygotskij L. S. (1978). Mind in society: Development of higher psychological processes. Harvard University Press. Doi: 10.2307/j.ctvjf9vz4."
+      ],
+      "count": 30,
+      "source": "meta:citation_reference"
+    }
+  },
+  "internal": {
+    "object_ID": "2499-507X_23215",
+    "article_ID": "23215",
+    "slug": "23215",
+    "journal_key": "2499-507X",
+    "raw_identifiers": {
+      "DC.Identifier": "23215",
+      "url_slug": "23215"
+    },
+    "resource_language": "it",
+    "title_variants": [
+      {
+        "value": "Approcci collaborativi mediati dalle tecnologie per l’insegnamento delle scienze nella scuola secondaria",
+        "lang": "it",
+        "role": "main",
+        "source": "EILT_Master_migrazione_SEMPLIFICATO.xlsx"
+      },
+      {
+        "value": "Technology-mediated collaborative approaches to science teaching in secondary schools",
+        "lang": "en",
+        "role": "alternative",
+        "source": "EILT_Master_migrazione_SEMPLIFICATO.xlsx"
+      }
+    ],
+    "metadata_languages": {
+      "resource_language": "it",
+      "title_literal_languages": [
+        "en",
+        "it"
+      ],
+      "description_literal_languages": [
+        "en",
+        "it"
+      ],
+      "subject_literal_languages_raw": [
+        "en",
+        "it"
+      ],
+      "all_literal_languages": [
+        "en",
+        "it"
+      ]
+    },
+    "internal_dates": {
+      "submitted": "2026-04-18",
+      "accepted": "2026-06-29",
+      "created": "2026-07-21",
+      "modified": "2026-07-21",
+      "issued": "2026-07-21",
+      "available": "2026-07-21",
+      "submitted_page": "2026-07-06",
+      "submitted_pdf": null,
+      "accepted_page": null,
+      "accepted_pdf": null
+    },
+    "resolved_metadata": {
+      "title": {
+        "field": "title",
+        "page_value": "Approcci collaborativi mediati dalle tecnologie per l’insegnamento delle scienze nella scuola secondaria",
+        "pdf_value": null,
+        "chosen_value": "Approcci collaborativi mediati dalle tecnologie per l’insegnamento delle scienze nella scuola secondaria",
+        "chosen_source": "page",
+        "discrepancy": true,
+        "ai_reason": "PDF non offre un valore utilizzabile.",
+        "confidence": 0.95,
+        "controversial": false
+      },
+      "submitted": {
+        "field": "submitted_date",
+        "page_value": "2026-07-06",
+        "pdf_value": null,
+        "chosen_value": "2026-07-06",
+        "chosen_source": "page",
+        "discrepancy": true,
+        "ai_reason": "PDF non offre un valore utilizzabile.",
+        "confidence": 0.95,
+        "controversial": false
+      },
+      "accepted": {
+        "field": "accepted_date",
+        "page_value": null,
+        "pdf_value": null,
+        "chosen_value": null,
+        "chosen_source": "none",
+        "discrepancy": false,
+        "ai_reason": "Valore assente in entrambe le fonti.",
+        "confidence": 1.0,
+        "controversial": false
+      },
+      "copyright_holder": {
+        "field": "copyright_holder",
+        "page_value": "Excellence and Innovation in Learning and Teaching - Open Access",
+        "pdf_value": "FrancoAngeli",
+        "chosen_value": "FrancoAngeli",
+        "chosen_source": "pdf",
+        "discrepancy": true,
+        "ai_reason": "Il copyright dichiarato in prima pagina PDF è normalmente più affidabile della landing page; valori tipo autori sono sospetti.",
+        "confidence": 0.97,
+        "controversial": false
+      },
+      "copyright_year": {
+        "field": "copyright_year",
+        "page_value": "2026",
+        "pdf_value": null,
+        "chosen_value": "2026",
+        "chosen_source": "page",
+        "discrepancy": true,
+        "ai_reason": "PDF non offre un valore utilizzabile.",
+        "confidence": 0.95,
+        "controversial": false
+      },
+      "license_url": {
+        "field": "license_url",
+        "page_value": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+        "pdf_value": "http://creativecommons.org",
+        "chosen_value": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+        "chosen_source": "page",
+        "discrepancy": true,
+        "ai_reason": "L'URL di licenza della landing page è in genere più pulito; il PDF aiuta solo se la pagina è vuota.",
+        "confidence": 0.9,
+        "controversial": false
+      }
+    },
+    "pdf_assets": {
+      "viewer_url": "https://journals.francoangeli.it/index.php/exioa/article/view/23215/4344",
+      "effective_download_url": "https://journals.francoangeli.it/index.php/exioa/article/download/23215/4344",
+      "local_relative_path": "2499-507X_23215.pdf",
+      "saved": true,
+      "sha256": "1549f102ea167a5422f0221a33f1277978ec125ca314cc5ad636c0231249484b",
+      "mimeType": "application/pdf",
+      "http_status": 200,
+      "size_bytes": 750634,
+      "source": "meta:citation_pdf_url",
+      "error": null
+    },
+    "ben_editorial_issue": {
+      "year": "2026",
+      "volume": "11",
+      "issue": "1",
+      "ojs_issue_id": "1713",
+      "is_special_issue": false,
+      "issue_designation": "1",
+      "issue_id": "2026-v11-n1",
+      "issue_label": "Vol. 11, No. 1 (2026)",
+      "issue_title": "Formazione superiore per competenze digitali e trasversali: approcci innovativi",
+      "issue_url": "https://journals.francoangeli.it/index.php/exioa/issue/view/1713"
+    },
+    "ben_migration_v3": {
+      "master": "EILT_Master_migrazione_SEMPLIFICATO.xlsx",
+      "master_sha256": "26a1eed130be7be16621597eab028fe615871809f14fa339ff2bb84c3e1fc5e5",
+      "source_json_sha256": "be58d7f59f2f56d20fcef9c7193ce843999366baaabe6c02a28868c2ef38f595",
+      "generated_at_utc": "2026-12-08T12:53:55Z",
+      "original_title": "Approcci collaborativi mediati dalle tecnologie per l’insegnamento delle scienze nella scuola secondaria",
+      "original_citation": "Roffi, A. (2026). Approcci collaborativi mediati dalle tecnologie per l’insegnamento delle scienze nella scuola secondaria . Excellence and Innovation in Learning and Teaching - Open Access , (1). https://doi.org/10.3280/exioa1-2026oa23215",
+      "title_language": "it",
+      "notes": "2026: metadati dal JSON originale; date e pagine verificate nei PDF (pagine fisiche 1–2 e sequenza marginale). Volume 11 inferito dalla serie annuale; fascicolo da censimento. Vedere Conflitti e registro EILT_2026_verificato.json.",
+      "bilingual_provenance": "{\"Titolo IT\":\"JSON originale: article/title/descriptions/subjects\",\"Abstract IT\":\"JSON originale: article/title/descriptions/subjects\",\"Keywords IT\":\"JSON originale: article/title/descriptions/subjects\",\"Abstract EN\":\"JSON originale: article/title/descriptions/subjects\",\"Keywords EN\":\"JSON originale: article/title/descriptions/subjects\",\"Titolo EN\":\"PDF p.1: variante inglese attestata, etichetta it errata nel JSON\"}",
+      "source_validation": {
+        "openaire_profile": {
+          "schema_loaded": true,
+          "schema_profile_name": "OpenAIRE Guidelines for Literature Repository Managers v4.0.0",
+          "missing_mandatory": [],
+          "compatibility_notes": [],
+          "notes": [
+            "Validation is limited to high-confidence mandatory field presence checks and export-profile compatibility checks.",
+            "The JSON may retain richer internal data outside the direct OpenAIRE export slice."
+          ]
+        },
+        "internal_output_schema": {
+          "schema_loaded": true,
+          "validator_available": true,
+          "valid": true,
+          "errors": [],
+          "schema_title": "SEA OJS/OpenAIRE extractor output profile v2.0",
+          "notes": []
+        }
+      },
+      "policy": "Reviewed Excel fields override extracted fields, including empty optional fields. Raw extraction evidence and earlier resolution logs are historical, not current validation."
+    }
+  },
+  "validation": {
+    "openaire_profile": {
+      "schema_loaded": false,
+      "notes": [
+        "Historical source validation retained in internal.ben_migration_v3; no fresh OpenAIRE validation claimed."
+      ]
+    },
+    "internal_output_schema": {
+      "schema_loaded": true,
+      "validator_available": true,
+      "valid": true,
+      "errors": [],
+      "schema_title": "SEA OJS/OpenAIRE extractor output profile v2.0",
+      "notes": [
+        "Validated during BEN migration against bundled schema v2."
+      ]
+    }
+  },
+  "unmapped": {
+    "raw_meta_snapshot": {
+      "citation_journal_title": [
+        "Excellence and Innovation in Learning and Teaching - Open Access"
+      ],
+      "citation_journal_abbrev": [
+        "EXIOA"
+      ],
+      "citation_issn": [
+        "2499-507X"
+      ],
+      "citation_author": [
+        "Alice Roffi"
+      ],
+      "citation_author_institution": [
+        "Università degli Studi di Firenze"
+      ],
+      "citation_author_orcid": [],
+      "citation_title": [
+        "Approcci collaborativi mediati dalle tecnologie per l’insegnamento delle scienze nella scuola secondaria"
+      ],
+      "citation_language": [
+        "it"
+      ],
+      "citation_date": [
+        "2026/07/21"
+      ],
+      "citation_volume": [],
+      "citation_issue": [
+        "1"
+      ],
+      "citation_doi": [
+        "10.3280/exioa1-2026oa23215"
+      ],
+      "citation_abstract_html_url": [
+        "https://journals.francoangeli.it/index.php/exioa/article/view/23215"
+      ],
+      "citation_keywords": [
+        "Approccio collaborativo",
+        "Didattica delle STEM",
+        "Tecnologie digitali",
+        "Progettazione didattica"
+      ],
+      "citation_pdf_url": [
+        "https://journals.francoangeli.it/index.php/exioa/article/download/23215/4344"
+      ],
+      "citation_reference_count": 30,
+      "DC.Date.created": [
+        "2026-07-21"
+      ],
+      "DC.Date.dateSubmitted": [
+        "2026-07-06"
+      ],
+      "DC.Date.issued": [
+        "2026-07-21"
+      ],
+      "DC.Date.modified": [
+        "2026-07-21"
+      ],
+      "DC.Description_count": 2,
+      "DC.Format": [
+        "application/pdf"
+      ],
+      "DC.Identifier": [
+        "23215"
+      ],
+      "DC.Identifier.DOI": [
+        "10.3280/exioa1-2026oa23215"
+      ],
+      "DC.Identifier.URI": [
+        "https://journals.francoangeli.it/index.php/exioa/article/view/23215"
+      ],
+      "DC.Language": [
+        "it"
+      ],
+      "DC.Rights": [
+        "Copyright (c) 2026 Excellence and Innovation in Learning and Teaching - Open Access",
+        ""
+      ],
+      "DC.Source": [
+        "Excellence and Innovation in Learning and Teaching - Open Access"
+      ],
+      "DC.Source.ISSN": [
+        "2499-507X"
+      ],
+      "DC.Source.Volume": [],
+      "DC.Source.Issue": [
+        "1"
+      ],
+      "DC.Subject_count": 4,
+      "DC.Title": [
+        "Approcci collaborativi mediati dalle tecnologie per l’insegnamento delle scienze nella scuola secondaria"
+      ],
+      "DC.Title.Alternative": [
+        "Technology-mediated collaborative approaches to science teaching in secondary schools"
+      ],
+      "DC.Type": [
+        "Text.Serial.Journal"
+      ],
+      "DC.Type.articleType": [
+        "Saggi e ricerche"
+      ]
+    },
+    "creator_raw": {
+      "citation_author": [
+        "Alice Roffi"
+      ],
+      "citation_author_institution": [
+        "Università degli Studi di Firenze"
+      ],
+      "citation_author_orcid": [],
+      "DC.Creator.PersonalName": [
+        "Alice Roffi"
+      ]
+    },
+    "description_raw": {
+      "DC.Description": [
+        {
+          "content": "This paper presents an educational study on technology-mediated collaborative approaches for science teaching in upper secondary education. The research describes the implementation of a learning scenario on the topic of acids and bases, carried out during the 2023/2024 school year in a fourth-year class of an Italian technical secondary school specializing in chemistry. The study adopts a pre-post mixed-methods design aimed at investigating the impact of the intervention on students’ attitudes toward science, learning outcomes, collaborative skills, and further effects on both students and the teacher. The instructional design combined collaborative peer review, heuristic lessons, laboratory activities, and the use of digital tools such as PhET simulations, Mentimeter, and Padlet. Quantitative findings show a significant improvement in learning outcomes, while no statistically significant changes emerged in students’ attitudes toward science or in their collaborative skills. However, qualitative data highlight students’ engagement, especially during contextualized activities supported by technologies that helped visualize scientific processes and foster reflection. Additional benefits also emerged in terms of teacher mediation and professional development. Although further studies with larger samples and in different contexts are needed, the study provides useful insights for teaching practice: the integration of collaboration, technological support, and content contextualization appears to support scientific learning, although it likely requires longer timeframes and more structured planning to have a lasting impact on collaborative attitudes and skills.",
+          "attrs": {
+            "name": "DC.Description",
+            "xml:lang": "en",
+            "content": "This paper presents an educational study on technology-mediated collaborative approaches for science teaching in upper secondary education. The research describes the implementation of a learning scenario on the topic of acids and bases, carried out during the 2023/2024 school year in a fourth-year class of an Italian technical secondary school specializing in chemistry. The study adopts a pre-post mixed-methods design aimed at investigating the impact of the intervention on students’ attitudes toward science, learning outcomes, collaborative skills, and further effects on both students and the teacher. The instructional design combined collaborative peer review, heuristic lessons, laboratory activities, and the use of digital tools such as PhET simulations, Mentimeter, and Padlet. Quantitative findings show a significant improvement in learning outcomes, while no statistically significant changes emerged in students’ attitudes toward science or in their collaborative skills. However, qualitative data highlight students’ engagement, especially during contextualized activities supported by technologies that helped visualize scientific processes and foster reflection. Additional benefits also emerged in terms of teacher mediation and professional development. Although further studies with larger samples and in different contexts are needed, the study provides useful insights for teaching practice: the integration of collaboration, technological support, and content contextualization appears to support scientific learning, although it likely requires longer timeframes and more structured planning to have a lasting impact on collaborative attitudes and skills."
+          }
+        },
+        {
+          "content": "Il contributo presenta una ricerca sull’utilizzo di approcci collaborativi mediati dalle tecnologie per l’insegnamento delle scienze nella scuola secondaria di secondo grado. Lo studio descrive l’implementazione di uno scenario didattico sul tema “Acidi e basi”, realizzato nell’anno scolastico 2023/2024 in una classe quarta di un istituto tecnico chimico. La ricerca adotta un disegno pre-post mixed methods, finalizzato a indagare l’impatto dell’intervento su atteggiamento verso le discipline scientifiche, apprendimenti, competenze collaborative e ulteriori effetti su studenti e insegnante. Le attività hanno integrato momenti di peer review collaborativa, lezioni euristiche, laboratorio e uso di strumenti digitali quali simulazioni PhET, Mentimeter e Padlet. I risultati quantitativi mostrano un miglioramento significativo negli apprendimenti, mentre non emergono differenze statisticamente significative né nell’atteggiamento verso la scienza né nelle competenze collaborative. I dati qualitativi, tuttavia, evidenziano un buon coinvolgimento degli studenti soprattutto nelle attività contestualizzate e supportate da tecnologie che favoriscono la visualizzazione dei processi e la riflessione. Emergono inoltre benefici sul piano della mediazione didattica e dello sviluppo professionale dell’insegnante. Sebbene siano necessari ulteriori studi con campioni più ampi e in differenti contesti, lo studio fornisce utili indicazioni per la pratica didattica: l’integrazione tra collaborazione, supporto tecnologico e contestualizzazione dei contenuti sembra sostenere l’apprendimento scientifico, pur richiedendo probabilmente tempi più lunghi e una progettazione più strutturata per incidere stabilmente su atteggiamenti e competenze collaborative.",
+          "attrs": {
+            "name": "DC.Description",
+            "xml:lang": "it",
+            "content": "Il contributo presenta una ricerca sull’utilizzo di approcci collaborativi mediati dalle tecnologie per l’insegnamento delle scienze nella scuola secondaria di secondo grado. Lo studio descrive l’implementazione di uno scenario didattico sul tema “Acidi e basi”, realizzato nell’anno scolastico 2023/2024 in una classe quarta di un istituto tecnico chimico. La ricerca adotta un disegno pre-post mixed methods, finalizzato a indagare l’impatto dell’intervento su atteggiamento verso le discipline scientifiche, apprendimenti, competenze collaborative e ulteriori effetti su studenti e insegnante. Le attività hanno integrato momenti di peer review collaborativa, lezioni euristiche, laboratorio e uso di strumenti digitali quali simulazioni PhET, Mentimeter e Padlet. I risultati quantitativi mostrano un miglioramento significativo negli apprendimenti, mentre non emergono differenze statisticamente significative né nell’atteggiamento verso la scienza né nelle competenze collaborative. I dati qualitativi, tuttavia, evidenziano un buon coinvolgimento degli studenti soprattutto nelle attività contestualizzate e supportate da tecnologie che favoriscono la visualizzazione dei processi e la riflessione. Emergono inoltre benefici sul piano della mediazione didattica e dello sviluppo professionale dell’insegnante. Sebbene siano necessari ulteriori studi con campioni più ampi e in differenti contesti, lo studio fornisce utili indicazioni per la pratica didattica: l’integrazione tra collaborazione, supporto tecnologico e contestualizzazione dei contenuti sembra sostenere l’apprendimento scientifico, pur richiedendo probabilmente tempi più lunghi e una progettazione più strutturata per incidere stabilmente su atteggiamenti e competenze collaborative."
+          }
+        }
+      ],
+      "citation_abstract": null
+    },
+    "subject_raw": {
+      "citation_keywords": [
+        {
+          "content": "Approccio collaborativo",
+          "attrs": {
+            "name": "citation_keywords",
+            "xml:lang": "it",
+            "content": "Approccio collaborativo"
+          }
+        },
+        {
+          "content": "Didattica delle STEM",
+          "attrs": {
+            "name": "citation_keywords",
+            "xml:lang": "it",
+            "content": "Didattica delle STEM"
+          }
+        },
+        {
+          "content": "Tecnologie digitali",
+          "attrs": {
+            "name": "citation_keywords",
+            "xml:lang": "it",
+            "content": "Tecnologie digitali"
+          }
+        },
+        {
+          "content": "Progettazione didattica",
+          "attrs": {
+            "name": "citation_keywords",
+            "xml:lang": "it",
+            "content": "Progettazione didattica"
+          }
+        }
+      ],
+      "DC.Subject": []
+    },
+    "file_raw": {
+      "items": [
+        {
+          "url": "https://journals.francoangeli.it/index.php/exioa/article/download/23215/4344",
+          "mimeType": "application/pdf",
+          "accessRightsURI": "http://purl.org/coar/access_right/c_abf2",
+          "objectType": "fulltext",
+          "source": "meta:citation_pdf_url"
+        }
+      ],
+      "raw_pdf_url": "https://journals.francoangeli.it/index.php/exioa/article/download/23215/4344",
+      "raw_dom_pdf_url": "https://journals.francoangeli.it/index.php/exioa/article/view/23215/4344",
+      "viewer_url": "https://journals.francoangeli.it/index.php/exioa/article/view/23215/4344",
+      "effective_download_url": "https://journals.francoangeli.it/index.php/exioa/article/download/23215/4344",
+      "raw_dc_format": "application/pdf",
+      "effective_source": "meta:citation_pdf_url"
+    },
+    "pdf_editorial_dates": {
+      "submitted_pdf": null,
+      "accepted_pdf": null,
+      "copyright_holder_pdf": "FrancoAngeli",
+      "copyright_year_pdf": null,
+      "license_url_pdf": "http://creativecommons.org",
+      "embedded_metadata": {
+        "title": null,
+        "author": null,
+        "subject": null,
+        "creator": "Adobe InDesign CS6 (Macintosh)",
+        "producer": "Adobe PDF Library 10.0.1",
+        "keywords": null,
+        "creation_date": "2026-07-21",
+        "mod_date": "2026-07-21"
+      },
+      "front_text_excerpt": "Saggi e ricerche Excellence and Innovation in Learning and Teaching (ISSNe 2499-507X), 2026, 1 Doi: 10.3280/exioa1-2026oa23215 Approcci collaborativi mediati dalle tecnologie per l’insegnamento delle scienze nella scuola secondaria Technology-mediated collaborative approaches to science teaching in secondary schools Alice Roffi * Abstract Il contributo presenta una ricerca sull’utilizzo di approcci collaborativi mediati dalle tecnologie per l’insegnamento delle scienze nella scuola secondaria di se- condo grado. Lo studio descrive l’impl ementazione di uno scenario didattico sul tema “Acidi e basi”, realizzato nell’anno scolastico 2023/2024 in una classe quarta di un istituto tecnico chimico. La ricerca adotta un disegno pre-post mi- xed methods, finalizzato a indagare l’impatto dell’intervento su atteggiamento verso le discipline scientifiche, appre ndimenti, competenze collaborative e ul- teriori effetti su studenti e insegnante. Le attività hanno integrato momenti di peer review collaborativa, lezioni euris tiche, laboratorio e uso di strumenti di- gitali quali simulazioni PhET, Mentimeter e Padlet. I risultati quantitativi mo- strano un miglioramento significativo negli apprendimenti, mentre non emer- gono differenze statisticamente significative né nell’atteggiamento verso la scienza né nelle competenze collaborative. I dati qualitativi, tuttavia, eviden- ziano un buon coinvolgimento degli studenti soprattutto nelle attività contestua- lizzate e supportate da tecnologie che favoriscono la visualizzazione dei pro- cessi e la riflessione. Emergono inoltre benefici sul piano della mediazione di- dattica e dello sviluppo professionale dell’insegnante. Sebbene siano necessari ulteriori studi con campioni più ampi e in differenti contesti, lo studio fornisce utili indicazioni per la pratica didattica: l’integrazione tra collaborazione, sup- porto tecnologico e contestualizzazione dei contenuti sembra sostenere l’ap- prendimento scientifico, pur richiedendo probabilmente tempi più lunghi e una progettazione più strutturata per incide re stabilmente su atteggiamenti e com- petenze collaborative. Parole chiave: Approccio collaborativo; Didattica delle STEM; Tecnologie di- gitali; Progettazione didattica. * Università degli Studi di Firenze, e-mail: alice.roffi@unifi.it. Copyright © FrancoAngeli This work is released under Creative Commons Attribution - Non-Commercial – No Derivatives License. For terms and conditions of usage please see: http://creativecommons.org",
+      "source": "C:\\dev\\SCRAPER\\EILT_2026_acquisizione\\tentativi\\23215\\20261207_192537_bf09bb11\\output\\2499-507X\\23215\\2499-507X_23215.pdf",
+      "error": null
+    },
+    "page_rights": {
+      "copyright_holder_page": "Excellence and Innovation in Learning and Teaching - Open Access",
+      "copyright_year_page": 2026,
+      "raw_dc_rights": [
+        "Copyright (c) 2026 Excellence and Innovation in Learning and Teaching - Open Access"
+      ]
+    },
+    "resolution_log": {
+      "title": {
+        "field": "title",
+        "page_value": "Approcci collaborativi mediati dalle tecnologie per l’insegnamento delle scienze nella scuola secondaria",
+        "pdf_value": null,
+        "chosen_value": "Approcci collaborativi mediati dalle tecnologie per l’insegnamento delle scienze nella scuola secondaria",
+        "chosen_source": "page",
+        "discrepancy": true,
+        "ai_reason": "PDF non offre un valore utilizzabile.",
+        "confidence": 0.95,
+        "controversial": false
+      },
+      "submitted": {
+        "field": "submitted_date",
+        "page_value": "2026-07-06",
+        "pdf_value": null,
+        "chosen_value": "2026-07-06",
+        "chosen_source": "page",
+        "discrepancy": true,
+        "ai_reason": "PDF non offre un valore utilizzabile.",
+        "confidence": 0.95,
+        "controversial": false
+      },
+      "accepted": {
+        "field": "accepted_date",
+        "page_value": null,
+        "pdf_value": null,
+        "chosen_value": null,
+        "chosen_source": "none",
+        "discrepancy": false,
+        "ai_reason": "Valore assente in entrambe le fonti.",
+        "confidence": 1.0,
+        "controversial": false
+      },
+      "copyright_holder": {
+        "field": "copyright_holder",
+        "page_value": "Excellence and Innovation in Learning and Teaching - Open Access",
+        "pdf_value": "FrancoAngeli",
+        "chosen_value": "FrancoAngeli",
+        "chosen_source": "pdf",
+        "discrepancy": true,
+        "ai_reason": "Il copyright dichiarato in prima pagina PDF è normalmente più affidabile della landing page; valori tipo autori sono sospetti.",
+        "confidence": 0.97,
+        "controversial": false
+      },
+      "copyright_year": {
+        "field": "copyright_year",
+        "page_value": "2026",
+        "pdf_value": null,
+        "chosen_value": "2026",
+        "chosen_source": "page",
+        "discrepancy": true,
+        "ai_reason": "PDF non offre un valore utilizzabile.",
+        "confidence": 0.95,
+        "controversial": false
+      },
+      "license_url": {
+        "field": "license_url",
+        "page_value": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+        "pdf_value": "http://creativecommons.org",
+        "chosen_value": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+        "chosen_source": "page",
+        "discrepancy": true,
+        "ai_reason": "L'URL di licenza della landing page è in genere più pulito; il PDF aiuta solo se la pagina è vuota.",
+        "confidence": 0.9,
+        "controversial": false
+      }
+    },
+    "pdf_ai_resolution": null,
+    "raw_dc_rights": [
+      "Copyright (c) 2026 Excellence and Innovation in Learning and Teaching - Open Access"
+    ],
+    "tdm_notice": "FrancoAngeli - All rights for Text and Data Mining (TDM), AI training, and all similar technologies are reserved.",
+    "dc_context": {
+      "dc_type": "Text.Serial.Journal",
+      "dc_article_type": "Saggi e ricerche",
+      "meta_generator": "Open Journal Systems 3.3.0.16"
+    },
+    "html_title": "Approcci collaborativi mediati dalle tecnologie per l’insegnamento delle scienze nella scuola secondaria | Excellence and Innovation in Learning and Teaching - Open Access",
+    "warnings": [],
+    "warning_objects": [],
+    "ai_diagnostics": null,
+    "transport": {
+      "requested_url": "https://journals.francoangeli.it/index.php/exioa/article/view/23215",
+      "final_url": "https://journals.francoangeli.it/index.php/exioa/article/view/23215",
+      "http_status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "last_modified_header": null,
+      "etag_header": null,
+      "retrieved_at_utc": "2026-12-07T18:25:37Z"
+    },
+    "schema_profile_name": "OpenAIRE Guidelines for Literature Repository Managers v4.0.0",
+    "internal_schema_title": "SEA OJS/OpenAIRE extractor output profile v2.0",
+    "locale_sweep": {
+      "enabled": true,
+      "generated_at_utc": "2026-12-07T18:25:38Z",
+      "variants": [
+        {
+          "locale": "en_US",
+          "lang": "en",
+          "status": "ok",
+          "set_locale_url": "https://journals.francoangeli.it/index.php/exioa/user/setLocale/en_US?source=%2Findex.php%2Fexioa%2Farticle%2Fview%2F23215",
+          "final_url": "https://journals.francoangeli.it/index.php/exioa/article/view/23215",
+          "added_titles": 2,
+          "added_descriptions": 1,
+          "added_subjects": 4,
+          "raw_counts": {
+            "title_variants": 2,
+            "descriptions": 2,
+            "subjects": 4
+          }
+        },
+        {
+          "locale": "it_IT",
+          "lang": "it",
+          "status": "ok",
+          "set_locale_url": "https://journals.francoangeli.it/index.php/exioa/user/setLocale/it_IT?source=%2Findex.php%2Fexioa%2Farticle%2Fview%2F23215",
+          "final_url": "https://journals.francoangeli.it/index.php/exioa/article/view/23215",
+          "added_titles": 1,
+          "added_descriptions": 1,
+          "added_subjects": 0,
+          "raw_counts": {
+            "title_variants": 2,
+            "descriptions": 2,
+            "subjects": 4
+          }
+        }
+      ],
+      "policy": "Localized OJS pages are harvested through /user/setLocale links. Literal fields from localized pages are added as candidates for titles, descriptions, and subjects; hard bibliographic fields are not overwritten by locale sweep."
+    },
+    "pdf_compare_temp_path": "C:\\dev\\SCRAPER\\EILT_2026_acquisizione\\tentativi\\23215\\20261207_192537_bf09bb11\\temp\\2499-507X\\23215\\2499-507X_23215.pdf_compare.json",
+    "pdf_first_page_merge": {
+      "generated_at_utc": "2026-12-07T18:25:40Z",
+      "source_pdf_path": "C:\\dev\\SCRAPER\\EILT_2026_acquisizione\\tentativi\\23215\\20261207_192537_bf09bb11\\output\\2499-507X\\23215\\2499-507X_23215.pdf",
+      "mode": "rule_based_pdf_merge",
+      "page_candidates": {
+        "title": "Approcci collaborativi mediati dalle tecnologie per l’insegnamento delle scienze nella scuola secondaria",
+        "submitted_date": "2026-07-06",
+        "accepted_date": null,
+        "copyright_holder": "Excellence and Innovation in Learning and Teaching - Open Access",
+        "copyright_year": "2026",
+        "license_url": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+        "publisher": "FrancoAngeli.it",
+        "journal_title": "Excellence and Innovation in Learning and Teaching - Open Access",
+        "resource_language": "it",
+        "creator_names": [
+          "Alice Roffi"
+        ]
+      },
+      "pdf_first_page": {
+        "pdf_path": "C:\\dev\\SCRAPER\\EILT_2026_acquisizione\\tentativi\\23215\\20261207_192537_bf09bb11\\output\\2499-507X\\23215\\2499-507X_23215.pdf",
+        "generated_at_utc": "2026-12-07T18:25:40Z",
+        "reader_available": true,
+        "embedded_metadata": {
+          "title": null,
+          "author": null,
+          "subject": null,
+          "creator": "Adobe InDesign CS6 (Macintosh)",
+          "producer": "Adobe PDF Library 10.0.1",
+          "keywords": null,
+          "creation_date": "2026-07-21",
+          "mod_date": "2026-07-21"
+        },
+        "front_text_excerpt": "Saggi e ricerche Excellence and Innovation in Learning and Teaching (ISSNe 2499-507X), 2026, 1 Doi: 10.3280/exioa1-2026oa23215 Approcci collaborativi mediati dalle tecnologie per l’insegnamento delle scienze nella scuola secondaria Technology-mediated collaborative approaches to science teaching in secondary schools Alice Roffi * Abstract Il contributo presenta una ricerca sull’utilizzo di approcci collaborativi mediati dalle tecnologie per l’insegnamento delle scienze nella scuola secondaria di se- condo grado. Lo studio descrive l’impl ementazione di uno scenario didattico sul tema “Acidi e basi”, realizzato nell’anno scolastico 2023/2024 in una classe quarta di un istituto tecnico chimico. La ricerca adotta un disegno pre-post mi- xed methods, finalizzato a indagare l’impatto dell’intervento su atteggiamento verso le discipline scientifiche, appre ndimenti, competenze collaborative e ul- teriori effetti su studenti e insegnante. Le attività hanno integrato momenti di peer review collaborativa, lezioni euris tiche, laboratorio e uso di strumenti di- gitali quali simulazioni PhET, Mentimeter e Padlet. I risultati quantitativi mo- strano un miglioramento significativo negli apprendimenti, mentre non emer- gono differenze statisticamente significative né nell’atteggiamento verso la scienza né nelle competenze collaborative. I dati qualitativi, tuttavia, eviden- ziano un buon coinvolgimento degli studenti soprattutto nelle attività contestua- lizzate e supportate da tecnologie che favoriscono la visualizzazione dei pro- cessi e la riflessione. Emergono inoltre benefici sul piano della mediazione di- dattica e dello sviluppo professionale dell’insegnante. Sebbene siano necessari ulteriori studi con campioni più ampi e in differenti contesti, lo studio fornisce utili indicazioni per la pratica didattica: l’integrazione tra collaborazione, sup- porto tecnologico e contestualizzazione dei contenuti sembra sostenere l’ap- prendimento scientifico, pur richiedendo probabilmente tempi più lunghi e una progettazione più strutturata per incide re stabilmente su atteggiamenti e com- petenze collaborative. Parole chiave: Approccio collaborativo; Didattica delle STEM; Tecnologie di- gitali; Progettazione didattica. * Università degli Studi di Firenze, e-mail: alice.roffi@unifi.it. Copyright © FrancoAngeli This work is released under Creative Commons Attribution - Non-Commercial – No Derivatives License. For terms and conditions of usage please see: http://creativecommons.org",
+        "body_language_sample_page": 3,
+        "body_text_excerpt": "27 La letteratura scientifica ha evidenziato la necessità di un cambiamento nell’approccio didattico che superi i modelli trasmissivi promuovendo pratiche didattiche che coinvolgano attivamente gli studenti nei processi di indagine, nella risoluzione dei problemi, nella costruzione condivisa della conoscenza, e nell’argomentazione scientifica (Panciroli e Rivoltella, 2025; Al-Balushi, Mar- tin-Hansen, Song, 2023; Fiorentini, 2018) . Tale prospettiva è in linea con la definizione corrente di literacy scientifica promossa dall’OECD (2017), che non si compone delle sole conoscenze disciplinari, ma comprende anche le di- mensioni della conoscenza procedurale, relativa ai processi dell’indagine scien- tifica, e della conoscenza epistemica, ossia la comprensione del modo in cui le scienze producono, giustificano e validano il sapere. Nella prospettiva quindi di innovare la didattica delle scienze, le strategie collaborative rappresentano un valido approccio, in cui la conoscenza scienti- fica diventa il risultato di una co-costruzione attraverso l’interazione tra pari (Vygotskij, 1978). Le tecnologie digitali possono supportare ulteriormente que- sto processo, come cognitive tool (Lajoie, 2000), cioè strumenti con cui appren- dere possono alleggerire il carico cognitivo e permettere la realizzazione di at- tività difficilmente implementabili. La letteratura ha evidenziato un impatto po- sitivo delle tecnologie nella mediazione delle attività collaborative in ambito scientifico, con un effect size di 0,51, e benefici non solo sui processi di ap- prendimento (Doz, 2020; Correia et al., 2019), ma anche sull’atteggiamento verso la scienza (Jeong, Hmelo-Silver, & Jo, 2019). In particolare, l’atteggia- mento verso la scienza è un aspetto rile vante nell’apprendimento delle disci- pline scientifiche. Si tratta di un co strutto multidimensionale che può include autoefficacia, divertimento, motivazione e l’intenzione a perseguire una car- riera scientifica (Potvin, & Hasni, 2014), la cui promozione potrebbe favorire gli apprendimenti scientifici (Mao, et al., 2021). Sulla base di queste premesse è stata condotta una ricerca nell’anno scola- stico 2023/2024, oggetto del presente cont ributo, in una scuola secondaria di secondo grado sul tema “Acidi e Basi”. Le attività didattiche progettate hanno alternato momenti collaborativi e momen ti di lezione euristica, supportati dall’utilizzo di tecnologie digitali. Le domande di ricerca (DR) che hanno guidato questo studio sono le se- guenti: DR1: Un approccio collaborativo medi ato dalle tecnologie può contribuire (e in quale misura) a migliorare l’a tteggiamento degli studenti nei confronti delle discipline scientifiche? DR2: Un approccio collaborativo mediato dalle tecnologie può favorire (e in quale misura) l’apprendimento delle discipline scientifiche? DR3: Un approccio collaborativo mediato dalle tecnologie può promuovere (e in quale misura) le competenze collaborative degli studenti? Copyright © FrancoAngeli This work is released under Creative Commons Attribution - Non-Commercial – No Derivatives License. For terms and conditions of usage please see: http://creativecommons.org",
+        "body_language_guess": "it",
+        "regex_candidates": {
+          "title": null,
+          "submitted_date": null,
+          "accepted_date": null,
+          "copyright_holder": "FrancoAngeli",
+          "copyright_year": null,
+          "license_url": "http://creativecommons.org"
+        },
+        "error": null
+      },
+      "pdf_fields": {
+        "title": {
+          "value": null,
+          "confidence": 0.0,
+          "evidence": null,
+          "well_formed": false,
+          "use_allowed": false
+        },
+        "submitted_date": {
+          "value": null,
+          "confidence": 0.0,
+          "evidence": null
+        },
+        "accepted_date": {
+          "value": null,
+          "confidence": 0.0,
+          "evidence": null
+        },
+        "copyright_holder": {
+          "value": "FrancoAngeli",
+          "confidence": 0.97,
+          "evidence": null
+        },
+        "copyright_year": {
+          "value": null,
+          "confidence": 0.0,
+          "evidence": null
+        },
+        "license_url": {
+          "value": "http://creativecommons.org",
+          "confidence": 0.9,
+          "evidence": null
+        }
+      },
+      "comparisons": {
+        "title": {
+          "page_value": "Approcci collaborativi mediati dalle tecnologie per l’insegnamento delle scienze nella scuola secondaria",
+          "pdf_value": null,
+          "preferred_source": "page",
+          "chosen_value": "Approcci collaborativi mediati dalle tecnologie per l’insegnamento delle scienze nella scuola secondaria",
+          "confidence": 0.95,
+          "controversial": false,
+          "reason": "PDF non offre un valore utilizzabile."
+        },
+        "submitted_date": {
+          "page_value": "2026-07-06",
+          "pdf_value": null,
+          "preferred_source": "page",
+          "chosen_value": "2026-07-06",
+          "confidence": 0.95,
+          "controversial": false,
+          "reason": "PDF non offre un valore utilizzabile."
+        },
+        "accepted_date": {
+          "page_value": null,
+          "pdf_value": null,
+          "preferred_source": "none",
+          "chosen_value": null,
+          "confidence": 1.0,
+          "controversial": false,
+          "reason": "Valore assente in entrambe le fonti."
+        },
+        "copyright_holder": {
+          "page_value": "Excellence and Innovation in Learning and Teaching - Open Access",
+          "pdf_value": "FrancoAngeli",
+          "preferred_source": "pdf",
+          "chosen_value": "FrancoAngeli",
+          "confidence": 0.97,
+          "controversial": false,
+          "reason": "Il copyright dichiarato in prima pagina PDF è normalmente più affidabile della landing page; valori tipo autori sono sospetti."
+        },
+        "copyright_year": {
+          "page_value": "2026",
+          "pdf_value": null,
+          "preferred_source": "page",
+          "chosen_value": "2026",
+          "confidence": 0.95,
+          "controversial": false,
+          "reason": "PDF non offre un valore utilizzabile."
+        },
+        "license_url": {
+          "page_value": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+          "pdf_value": "http://creativecommons.org",
+          "preferred_source": "page",
+          "chosen_value": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+          "confidence": 0.9,
+          "controversial": false,
+          "reason": "L'URL di licenza della landing page è in genere più pulito; il PDF aiuta solo se la pagina è vuota."
+        }
+      },
+      "ai_raw": null
+    },
+    "conflict_log_temp_path": "C:\\dev\\SCRAPER\\EILT_2026_acquisizione\\tentativi\\23215\\20261207_192537_bf09bb11\\temp\\2499-507X\\23215\\2499-507X_23215.conflicts.json",
+    "locale_quality": {
+      "canonical_language_hint": {
+        "value": "it",
+        "source": "pdf:body_language_guess",
+        "hints": {
+          "pdf_body_language": "it",
+          "article_language": "it",
+          "internal_resource_language": "it",
+          "description_language_guess": "it"
+        }
+      },
+      "resource_language_normalisation": {
+        "original_article_language": "it",
+        "original_internal_language": "it",
+        "chosen_language": "it",
+        "chosen_source": "pdf:body_language_guess",
+        "note": "Resource language normalised after comparing metadata, literal content, and PDF/body-language hints."
+      },
+      "false_multilingual_literals_removed": {
+        "title_variants": [
+          {
+            "field": "title_variants",
+            "reason": "exact_duplicate_cross_language",
+            "dropped_lang": "en",
+            "kept_lang": "it",
+            "value_preview": "Approcci collaborativi mediati dalle tecnologie per l’insegnamento delle scienze nella scuola secondaria",
+            "dropped_source": "locale:en_US:meta:citation_title",
+            "kept_source": "meta:citation_title"
+          },
+          {
+            "field": "title_variants",
+            "reason": "exact_duplicate_cross_language",
+            "dropped_lang": "en",
+            "kept_lang": "it",
+            "value_preview": "Technology-mediated collaborative approaches to science teaching in secondary schools",
+            "dropped_source": "meta:DC.Title.Alternative",
+            "kept_source": "locale:it_IT:meta:DC.Title.Alternative"
+          },
+          {
+            "field": "title_variants",
+            "reason": "exact_duplicate_cross_language",
+            "dropped_lang": "en",
+            "kept_lang": "it",
+            "value_preview": "Technology-mediated collaborative approaches to science teaching in secondary schools",
+            "dropped_source": "locale:en_US:meta:DC.Title",
+            "kept_source": "locale:it_IT:meta:DC.Title.Alternative"
+          }
+        ],
+        "descriptions": [
+          {
+            "field": "descriptions",
+            "reason": "exact_duplicate_cross_language",
+            "dropped_lang": "it",
+            "kept_lang": "en",
+            "value_preview": "This paper presents an educational study on technology-mediated collaborative approaches for science teaching in upper secondary education. The research describ",
+            "dropped_source": "locale:it_IT:meta:DC.Description",
+            "kept_source": "meta:DC.Description"
+          },
+          {
+            "field": "descriptions",
+            "reason": "exact_duplicate_cross_language",
+            "dropped_lang": "en",
+            "kept_lang": "it",
+            "value_preview": "Il contributo presenta una ricerca sull’utilizzo di approcci collaborativi mediati dalle tecnologie per l’insegnamento delle scienze nella scuola secondaria di ",
+            "dropped_source": "locale:en_US:meta:DC.Description",
+            "kept_source": "meta:DC.Description"
+          }
+        ],
+        "subjects": []
+      }
+    }
+  }
+}

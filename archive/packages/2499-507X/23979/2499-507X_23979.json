@@ -1,0 +1,1000 @@
+{
+  "source_url": "https://journals.francoangeli.it/index.php/exioa/article/view/23979",
+  "scraped_at_utc": "2026-12-07T18:26:12Z",
+  "fetched_at_utc": "2026-12-07T18:26:12Z",
+  "source_mode": "live_url",
+  "source_html_sha256": "2ad4809c3fdd52ea07626a21e457ca80081c2166d1251c80a62fcd32cd7ab81f",
+  "extractor_version": "0.7.9",
+  "strategy": {
+    "mode": "metadata-first, deterministic, OpenAIRE-aligned export plus richer internal JSON",
+    "priority": [
+      "citation_* meta",
+      "DC.* meta",
+      "visible DOM fallback",
+      "explicit null/[]"
+    ],
+    "title_policy": "Single export title only. Multilingual or alternative titles are preserved in internal.title_variants.",
+    "language_policy": "dc:language is treated as the resource language. Multilingual metadata literal languages are tracked separately in internal.metadata_languages.",
+    "dates_policy": "Export dates are limited to Accepted, Available, Issued. Available falls back to Issued when absent. Submitted, Created and Modified stay in internal.internal_dates.",
+    "alternate_identifier_policy": "Internal article IDs are not exported as OpenAIRE alternateIdentifiers; they are preserved only in internal.article_ID/object_ID.",
+    "description_policy": "Preserve multilingual DC.Description entries when present.",
+    "files_policy": "citation_pdf_url is preferred for oaire:file/fulltext extraction; viewer URLs are deterministically converted to download URLs for internal PDF assets and local PDF saving.",
+    "references_policy": "All citation_reference values are preserved as supplemental data; no promotion to OpenAIRE relatedIdentifier.",
+    "warning_diagnostics_policy": "If enabled, warnings can trigger an advisory OpenAI call with automatic second attempt and user-controlled further retry loop; AI output is supplemental and never mutates extracted metadata automatically."
+  },
+  "article": {
+    "title": {
+      "datacite:title": "From Bloom’s 2-Sigma to AI Tutoring: The UPDAIT Framework for Pedagogically Grounded Prompt Design",
+      "titleType": null,
+      "source": "EILT_Master_migrazione_SEMPLIFICATO.xlsx"
+    },
+    "creators": [
+      {
+        "sequence": 1,
+        "creatorName": "Corrado Petrucco",
+        "nameType": "Personal",
+        "givenName": "Corrado",
+        "familyName": "Petrucco",
+        "nameIdentifiers": [],
+        "affiliations": [
+          "University of Padova"
+        ],
+        "source": "meta:citation_author(+citation_author_institution/+citation_author_orcid)"
+      }
+    ],
+    "contributors": [],
+    "fundingReferences": [],
+    "alternateIdentifiers": [
+      {
+        "value": "https://journals.francoangeli.it/index.php/exioa/article/view/23979",
+        "alternateIdentifierType": "URL",
+        "source": "meta:citation_abstract_html_url"
+      }
+    ],
+    "relatedIdentifiers": [],
+    "dates": [
+      {
+        "value": "2026-11-04",
+        "dateType": "Available",
+        "source": "EILT_Master_migrazione_SEMPLIFICATO.xlsx"
+      },
+      {
+        "value": "2026-11-04",
+        "dateType": "Issued",
+        "source": "EILT_Master_migrazione_SEMPLIFICATO.xlsx"
+      },
+      {
+        "value": "2026-07-28",
+        "dateType": "Accepted",
+        "source": "EILT_Master_migrazione_SEMPLIFICATO.xlsx"
+      }
+    ],
+    "datesByType": {
+      "Available": "2026-11-04",
+      "Issued": "2026-11-04",
+      "Accepted": "2026-07-28"
+    },
+    "language": {
+      "value": "en",
+      "source": "EILT_Master_migrazione_SEMPLIFICATO.xlsx"
+    },
+    "publisher": {
+      "value": "FrancoAngeli.it",
+      "source": "dom:#customblock-publisher"
+    },
+    "resourceType": {
+      "value": "journal article",
+      "resourceTypeGeneral": "literature",
+      "uri": "http://purl.org/coar/resource_type/c_6501",
+      "source": "meta:DC.Type",
+      "local_article_type": "Saggi e ricerche"
+    },
+    "descriptions": [
+      {
+        "value": "Il problema dei 2 sigma di Bloom ha dimostrato che il tutoraggio individuale produce risultati superiori di due deviazioni standard rispetto all’insegnamento in aula, una soglia che nessun metodo applicato ai grandi numeri di studenti ha ancora raggiunto. L’IA generativa apre nuove prospettive, ma, senza una progettazione pedagogica, può favorire delega cognitiva e dipendenza. UPDAIT (Università di Padova AI Tutor Generator) è un wizard che guida i docenti nella creazione di prompt di sistema teoricamente fondati per tutor basati sull’IA. Fondato sulla Zona di Sviluppo Prossimale di Vygotskij, sulla Cognitive Load Theory, sul Self-Regulated Learning, sull’autoefficacia di Bandura e sulla tassonomia di Bloom, implementa un approccio di “Authentic Pedagogical Identity”.",
+        "lang": "it",
+        "source": "EILT_Master_migrazione_SEMPLIFICATO.xlsx"
+      },
+      {
+        "value": "Bloom’s 2-sigma problem demonstrated the effectiveness of one-to-one tutoring. Generative AI seems to solve its scalability, but without adequate pedagogical design an AI tutor can generate cognitive offloading and a gap between immediate performance and durable learning. The problem, then, is no longer personalized access to an AI tutor, but the pedagogical intentionality written into its configuration. UPDAIT (Università di Padova AI Tutor Generator) is a wizard that guides instructors in building customized tutors, with prompts grounded in pedagogical theories and in the instructor's own teaching strategies.",
+        "lang": "en",
+        "source": "EILT_Master_migrazione_SEMPLIFICATO.xlsx"
+      }
+    ],
+    "format": {
+      "value": "application/pdf",
+      "source": "meta:DC.Format"
+    },
+    "resourceIdentifier": {
+      "value": "10.3280/exioa1-2026oa23979",
+      "identifierType": "DOI",
+      "source": "EILT_Master_migrazione_SEMPLIFICATO.xlsx"
+    },
+    "accessRights": {
+      "value": "open access",
+      "rightsURI": "http://purl.org/coar/access_right/c_abf2",
+      "source": "dom:copyrightModal"
+    },
+    "source": {
+      "journal_title": "Excellence and Innovation in Learning and Teaching",
+      "journal_title_raw": "Excellence and Innovation in Learning and Teaching - Open Access",
+      "journal_title_source": "meta:citation_journal_title",
+      "journal_abbrev": "EXIOA",
+      "issn": "2499-507X",
+      "uri": "https://journals.francoangeli.it/index.php/exioa",
+      "volume": "11",
+      "issue": "S1",
+      "source_string": "Excellence and Innovation in Learning and Teaching - Open Access",
+      "source_string_source": "meta:citation_journal_title",
+      "issue_year": "2026",
+      "issue_title": "Rethinking the University in the Age of Artificial Intelligence",
+      "issue_designation": "S1",
+      "is_special_issue": true
+    },
+    "subjects": [
+      {
+        "value": "Tutor basati sull’intelligenza artificiale",
+        "lang": "it",
+        "source": "EILT_Master_migrazione_SEMPLIFICATO.xlsx"
+      },
+      {
+        "value": "Istruzione superiore",
+        "lang": "it",
+        "source": "EILT_Master_migrazione_SEMPLIFICATO.xlsx"
+      },
+      {
+        "value": "UPDAIT",
+        "lang": "it",
+        "source": "EILT_Master_migrazione_SEMPLIFICATO.xlsx"
+      },
+      {
+        "value": "Progettazione pedagogica",
+        "lang": "it",
+        "source": "EILT_Master_migrazione_SEMPLIFICATO.xlsx"
+      },
+      {
+        "value": "Apprendimento autoregolato",
+        "lang": "it",
+        "source": "EILT_Master_migrazione_SEMPLIFICATO.xlsx"
+      },
+      {
+        "value": "AI tutoring",
+        "lang": "en",
+        "source": "EILT_Master_migrazione_SEMPLIFICATO.xlsx"
+      },
+      {
+        "value": "higher education",
+        "lang": "en",
+        "source": "EILT_Master_migrazione_SEMPLIFICATO.xlsx"
+      },
+      {
+        "value": "UPDAIT",
+        "lang": "en",
+        "source": "EILT_Master_migrazione_SEMPLIFICATO.xlsx"
+      },
+      {
+        "value": "pedagogical design",
+        "lang": "en",
+        "source": "EILT_Master_migrazione_SEMPLIFICATO.xlsx"
+      },
+      {
+        "value": "self-regulated learning",
+        "lang": "en",
+        "source": "EILT_Master_migrazione_SEMPLIFICATO.xlsx"
+      }
+    ],
+    "licenseCondition": {
+      "value": "Creative Commons Attribution - Non-Commercial - No Derivatives 4.0 License (CC BY-NC-ND 4.0)",
+      "uri": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+      "source": "EILT_Master_migrazione_SEMPLIFICATO.xlsx"
+    },
+    "copyright": {
+      "holder": "FrancoAngeli",
+      "holder_source": "EILT_Master_migrazione_SEMPLIFICATO.xlsx",
+      "year": 2026,
+      "year_source": "EILT_Master_migrazione_SEMPLIFICATO.xlsx"
+    },
+    "coverage": null,
+    "size": null,
+    "geoLocation": [],
+    "resourceVersion": null,
+    "files": [
+      {
+        "url": "https://journals.francoangeli.it/index.php/exioa/article/download/23979/4616",
+        "mimeType": "application/pdf",
+        "accessRightsURI": "http://purl.org/coar/access_right/c_abf2",
+        "objectType": "fulltext",
+        "source": "EILT_Master_migrazione_SEMPLIFICATO.xlsx"
+      }
+    ],
+    "citation": {
+      "citationTitle": "Excellence and Innovation in Learning and Teaching",
+      "citationVolume": "11",
+      "citationIssue": "S1",
+      "citationStartPage": "23",
+      "citationEndPage": "34",
+      "citationEdition": null,
+      "citationConferencePlace": null,
+      "citationConferenceDate": null,
+      "citationString": "Petrucco, C. (2026). From Bloom’s 2-Sigma to AI Tutoring: The UPDAIT Framework for Pedagogically Grounded Prompt Design. Excellence and Innovation in Learning and Teaching - Open Access , (1). https://doi.org/10.3280/exioa1-2026oa23979",
+      "articleTitleEcho": "From Bloom’s 2-Sigma to AI Tutoring: The UPDAIT Framework for Pedagogically Grounded Prompt Design"
+    },
+    "audience": null,
+    "references": {
+      "items": [
+        "Aamir A., Munir S., Hafsa H., & Khalid W. (2026). Neural parasitism: Could adaptive artificial intelligence systems incrementally reconfigure human neural plasticity and challenge the foundations of cognitive autonomy?. Annals of Medicine and Surgery, 88(3): 2240-2244. Doi: 10.1097/MS9.0000000000004677.",
+        "Akhtar N., Mazhar U., Shehzadi N., Dildar H., Waseem M., & Zafar I. (2026). AI dependency and cognitive offloading: Effects of generative artificial intelligence on memory retention, critical thinking, and decision-making among university students. ACADEMIA International Journal for Social Sciences, 5(3, Suppl. 4): 159-177. Doi: 10.63056/academia.5.3(s4).2026.1921.",
+        "Anderson L. W., & Krathwohl D. R. (2001). A taxonomy for learning, teaching, and assessing. Longman.",
+        "Bastani H., Bastani O., Sungu A., Ge H., Kabakcı Ö., & Mariman R. (2024). Generative AI can harm learning (SSRN Scholarly Paper No. 4895486). Social Science Research Network. Doi: 10.2139/ssrn.4895486.",
+        "Bjork E. L., & Bjork R. A. (2011). Making things hard on yourself, but in a good way: Creating desirable difficulties to enhance learning. In: M. A. Gernsbacher, R. W. Pew, L. M. Hough, & J. R. Pomerantz (Eds.). Psychology and the real world: Essays illustrating fundamental contributions to society (pp. 56-64). Worth Publishers.",
+        "Bloom B. S. (1984). The 2 sigma problem: The search for methods of group instruction as effective as one-to-one tutoring. Educational Researcher, 13(6): 4-16. Doi: 10.3102/0013189X013006004.",
+        "Chen S., Molnar I., Hua T., Li P., Khiem L. H., Ambrose G. A., Lang J., Metoyer R., & Chawla N. V. (2025). Building scaffolding dialogue data with LLM-simulated novices [Preprint]. arXiv. Doi: 10.48550/arXiv.2508.04428.",
+        "Collins A., Brown J. S., & Newman S. E. (1989). Cognitive apprenticeship: Teaching the crafts of reading, writing, and mathematics. In: L. B. Resnick (Ed.). Knowing, learning, and instruction: Essays in honor of Robert Glaser (pp. 453-494). Lawrence Erlbaum Associates.",
+        "Córdova-Esparza D.-M. (2025). AI-powered educational agents: Opportunities, innovations, and ethical challenges. Information, 16(6), 469. Doi: 10.3390/info16060469.",
+        "Degen P., & Asanov I. (2025). Beyond automation: Socratic AI, epistemic agency, and the implications of the emergence of orchestrated multi-agent learning architectures [Preprint]. arXiv. Doi: 10.48550/arXiv.2508.05116.",
+        "Foschi L. C., & Petrucco C. (2026). Delegators or self-regulators? Exploring university students’ self-regulated learning with AI. Research Trends in Humanities Education & Philosophy, 13(1): 1-14. Doi: 10.6093/2284-0184/12914.",
+        "Hattie J., & Timperley H. (2007). The power of feedback. Review of Educational Research, 77(1): 81-112. Doi: 10.3102/003465430298487.",
+        "Hong H., Vate-U-Lan P., & Viriyavejakul C. (2025). Cognitive offload instruction with generative AI: A quasi-experimental study on critical thinking gains in English writing. Forum for Linguistic Studies, 7(7): 325-334. Doi: 10.30564/fls.v7i7.10072.",
+        "Jose B., Joseph D., Mohan V., Alexander E., Varghese S. K., & Roy A. (2025). Outsourcing cognition: The psychological costs of AI-era convenience. Frontiers in Psychology, 16, 1645237. Doi: 10.3389/fpsyg.2025.1645237.",
+        "Khosravi H., Gasevic D., Sadiq S., Yan L., & Baker R. S. (2026). Building AI companions that prioritise learning over performance [Preprint]. arXiv. Doi: 10.48550/arXiv.2605.04816.",
+        "Ma N., & Zhong Z. (2025). A meta-analysis of the impact of generative artificial intelligence on learning outcomes. Journal of Computer Assisted Learning, 41(5), e70117. Doi: 10.1111/jcal.70117.",
+        "Melanou C., & Beege M. (2026). Scaffolding generative AI as a tutor: A quasi-experimental study of learning outcomes and motivational, cognitive and metacognitive processes. Education Sciences, 16(4), 651. Doi: 10.3390/educsci16040651.",
+        "Rotter J., Benazet i Montobbio P., & Hernández-Leo D. (2026). Access timing as scaffolding: A reinforcement learning approach to GenAI in education [Preprint]. arXiv. Doi: 10.48550/arXiv.2605.15850.",
+        "Schell J., Ford K., & Markman A. B. (2025). Building responsible AI chatbot platforms in higher education: An evidence-based framework from design to implementation. Frontiers in Education, 10, 1604934. Doi: 10.3389/feduc.2025.1604934.",
+        "Tufino E., & Gregorcic B. (2025). Creating a customisable Socratic AI physics tutor. Physics Education, 60. Doi: 10.1088/1361-6552/ae0d23.",
+        "Wood D., Bruner J. S., & Ross G. (1976). The role of tutoring in problem solving. Journal of Child Psychology and Psychiatry, 17(2): 89-100. Doi: 10.1111/j.1469-7610.1976.tb00381.x.",
+        "Zhai C., Wibowo S., & Li L. D. (2024). The effects of over-reliance on AI dialogue systems on students’ cognitive abilities: A systematic review. Smart Learning Environments, 11(1), 28. Doi: 10.1186/s40561-024-00316-7.",
+        "Zilberman N. (2026). Generative AI in higher education: Conditions for supporting students’ metacognitive regulation. Open Education, 30(1): 15-22. Doi: 10.21686/1818-4243-2026-1-15-22.",
+        "Zimmerman B. J. (2000). Attaining self-regulation: A social cognitive perspective. In: M. Boekaerts, P. R. Pintrich, & M. Zeidner (Eds.). Handbook of self-regulation (pp. 13-39). Academic Press. Doi: 10.1016/B978-012109890-2/50031-7."
+      ],
+      "count": 24,
+      "source": "meta:citation_reference"
+    }
+  },
+  "internal": {
+    "object_ID": "2499-507X_23979",
+    "article_ID": "23979",
+    "slug": "23979",
+    "journal_key": "2499-507X",
+    "raw_identifiers": {
+      "DC.Identifier": "23979",
+      "url_slug": "23979"
+    },
+    "resource_language": "en",
+    "title_variants": [
+      {
+        "value": "From Bloom’s 2-Sigma to AI Tutoring: The UPDAIT Framework for Pedagogically Grounded Prompt Design",
+        "lang": "en",
+        "role": "main",
+        "source": "EILT_Master_migrazione_SEMPLIFICATO.xlsx"
+      }
+    ],
+    "metadata_languages": {
+      "resource_language": "en",
+      "title_literal_languages": [
+        "en"
+      ],
+      "description_literal_languages": [
+        "en",
+        "it"
+      ],
+      "subject_literal_languages_raw": [
+        "en",
+        "it"
+      ],
+      "all_literal_languages": [
+        "en",
+        "it"
+      ]
+    },
+    "internal_dates": {
+      "submitted": "2026-05-23",
+      "accepted": "2026-07-28",
+      "created": "2026-11-04",
+      "modified": "2026-11-04",
+      "issued": "2026-11-04",
+      "available": "2026-11-04",
+      "submitted_page": "2026-10-12",
+      "submitted_pdf": null,
+      "accepted_page": null,
+      "accepted_pdf": null
+    },
+    "resolved_metadata": {
+      "title": {
+        "field": "title",
+        "page_value": "From Bloom’s 2-Sigma to AI Tutoring: The UPDAIT Framework for Pedagogically Grounded Prompt Design",
+        "pdf_value": null,
+        "chosen_value": "From Bloom’s 2-Sigma to AI Tutoring: The UPDAIT Framework for Pedagogically Grounded Prompt Design",
+        "chosen_source": "page",
+        "discrepancy": true,
+        "ai_reason": "PDF non offre un valore utilizzabile.",
+        "confidence": 0.95,
+        "controversial": false
+      },
+      "submitted": {
+        "field": "submitted_date",
+        "page_value": "2026-10-12",
+        "pdf_value": null,
+        "chosen_value": "2026-10-12",
+        "chosen_source": "page",
+        "discrepancy": true,
+        "ai_reason": "PDF non offre un valore utilizzabile.",
+        "confidence": 0.95,
+        "controversial": false
+      },
+      "accepted": {
+        "field": "accepted_date",
+        "page_value": null,
+        "pdf_value": null,
+        "chosen_value": null,
+        "chosen_source": "none",
+        "discrepancy": false,
+        "ai_reason": "Valore assente in entrambe le fonti.",
+        "confidence": 1.0,
+        "controversial": false
+      },
+      "copyright_holder": {
+        "field": "copyright_holder",
+        "page_value": "Excellence and Innovation in Learning and Teaching - Open Access",
+        "pdf_value": "FrancoAngeli",
+        "chosen_value": "FrancoAngeli",
+        "chosen_source": "pdf",
+        "discrepancy": true,
+        "ai_reason": "Il copyright dichiarato in prima pagina PDF è normalmente più affidabile della landing page; valori tipo autori sono sospetti.",
+        "confidence": 0.97,
+        "controversial": false
+      },
+      "copyright_year": {
+        "field": "copyright_year",
+        "page_value": "2026",
+        "pdf_value": null,
+        "chosen_value": "2026",
+        "chosen_source": "page",
+        "discrepancy": true,
+        "ai_reason": "PDF non offre un valore utilizzabile.",
+        "confidence": 0.95,
+        "controversial": false
+      },
+      "license_url": {
+        "field": "license_url",
+        "page_value": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+        "pdf_value": "http://creativecommons.org",
+        "chosen_value": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+        "chosen_source": "page",
+        "discrepancy": true,
+        "ai_reason": "L'URL di licenza della landing page è in genere più pulito; il PDF aiuta solo se la pagina è vuota.",
+        "confidence": 0.9,
+        "controversial": false
+      }
+    },
+    "pdf_assets": {
+      "viewer_url": "https://journals.francoangeli.it/index.php/exioa/article/view/23979/4616",
+      "effective_download_url": "https://journals.francoangeli.it/index.php/exioa/article/download/23979/4616",
+      "local_relative_path": "2499-507X_23979.pdf",
+      "saved": true,
+      "sha256": "3c9f73aa44ea0cbaed0505aa745c0fa014d6a813ddacfa556944045a6202e888",
+      "mimeType": "application/pdf",
+      "http_status": 200,
+      "size_bytes": 1193223,
+      "source": "meta:citation_pdf_url",
+      "error": null
+    },
+    "ben_editorial_issue": {
+      "year": "2026",
+      "volume": "11",
+      "issue": "S1",
+      "ojs_issue_id": "1759",
+      "is_special_issue": true,
+      "issue_designation": "S1",
+      "issue_id": "2026-special-issue",
+      "issue_label": "Vol. 11, S1 (2026) — Special Issue",
+      "issue_title": "Rethinking the University in the Age of Artificial Intelligence",
+      "issue_url": "https://journals.francoangeli.it/index.php/exioa/issue/view/1759"
+    },
+    "ben_migration_v3": {
+      "master": "EILT_Master_migrazione_SEMPLIFICATO.xlsx",
+      "master_sha256": "26a1eed130be7be16621597eab028fe615871809f14fa339ff2bb84c3e1fc5e5",
+      "source_json_sha256": "8b398912781871e67adb0c8b56ff9f85f45c22cc412a17e9f66a8aa799ecb094",
+      "generated_at_utc": "2026-12-08T12:53:55Z",
+      "original_title": "From Bloom’s 2-Sigma to AI Tutoring: The UPDAIT Framework for Pedagogically Grounded Prompt Design",
+      "original_citation": "Petrucco, C. (2026). From Bloom’s 2-Sigma to AI Tutoring: The UPDAIT Framework for Pedagogically Grounded Prompt Design. Excellence and Innovation in Learning and Teaching - Open Access , (1). https://doi.org/10.3280/exioa1-2026oa23979",
+      "title_language": "en",
+      "notes": "2026: metadati dal JSON originale; date e pagine verificate nei PDF (pagine fisiche 1–2 e sequenza marginale). Volume 11 inferito dalla serie annuale; fascicolo da censimento. Vedere Conflitti e registro EILT_2026_verificato.json.",
+      "bilingual_provenance": "{\"Titolo EN\":\"JSON originale: article/title/descriptions/subjects\",\"Abstract EN\":\"JSON originale: article/title/descriptions/subjects\",\"Keywords EN\":\"JSON originale: article/title/descriptions/subjects\",\"Abstract IT\":\"PDF originale p.1: Riassunto / Parole chiave\",\"Keywords IT\":\"PDF originale p.1: Riassunto / Parole chiave\"}",
+      "source_validation": {
+        "openaire_profile": {
+          "schema_loaded": true,
+          "schema_profile_name": "OpenAIRE Guidelines for Literature Repository Managers v4.0.0",
+          "missing_mandatory": [],
+          "compatibility_notes": [],
+          "notes": [
+            "Validation is limited to high-confidence mandatory field presence checks and export-profile compatibility checks.",
+            "The JSON may retain richer internal data outside the direct OpenAIRE export slice."
+          ]
+        },
+        "internal_output_schema": {
+          "schema_loaded": true,
+          "validator_available": true,
+          "valid": true,
+          "errors": [],
+          "schema_title": "SEA OJS/OpenAIRE extractor output profile v2.0",
+          "notes": []
+        }
+      },
+      "policy": "Reviewed Excel fields override extracted fields, including empty optional fields. Raw extraction evidence and earlier resolution logs are historical, not current validation."
+    }
+  },
+  "validation": {
+    "openaire_profile": {
+      "schema_loaded": false,
+      "notes": [
+        "Historical source validation retained in internal.ben_migration_v3; no fresh OpenAIRE validation claimed."
+      ]
+    },
+    "internal_output_schema": {
+      "schema_loaded": true,
+      "validator_available": true,
+      "valid": true,
+      "errors": [],
+      "schema_title": "SEA OJS/OpenAIRE extractor output profile v2.0",
+      "notes": [
+        "Validated during BEN migration against bundled schema v2."
+      ]
+    }
+  },
+  "unmapped": {
+    "raw_meta_snapshot": {
+      "citation_journal_title": [
+        "Excellence and Innovation in Learning and Teaching - Open Access"
+      ],
+      "citation_journal_abbrev": [
+        "EXIOA"
+      ],
+      "citation_issn": [
+        "2499-507X"
+      ],
+      "citation_author": [
+        "Corrado Petrucco"
+      ],
+      "citation_author_institution": [
+        "University of Padova"
+      ],
+      "citation_author_orcid": [],
+      "citation_title": [
+        "From Bloom’s 2-Sigma to AI Tutoring: The UPDAIT Framework for Pedagogically Grounded Prompt Design"
+      ],
+      "citation_language": [
+        "en"
+      ],
+      "citation_date": [
+        "2026/11/04"
+      ],
+      "citation_volume": [],
+      "citation_issue": [
+        "1"
+      ],
+      "citation_doi": [
+        "10.3280/exioa1-2026oa23979"
+      ],
+      "citation_abstract_html_url": [
+        "https://journals.francoangeli.it/index.php/exioa/article/view/23979"
+      ],
+      "citation_keywords": [
+        "AI tutoring",
+        "higher education",
+        "UPDAIT",
+        "pedagogical design",
+        "self-regulated learning"
+      ],
+      "citation_pdf_url": [
+        "https://journals.francoangeli.it/index.php/exioa/article/download/23979/4616"
+      ],
+      "citation_reference_count": 24,
+      "DC.Date.created": [
+        "2026-11-04"
+      ],
+      "DC.Date.dateSubmitted": [
+        "2026-10-12"
+      ],
+      "DC.Date.issued": [
+        "2026-11-04"
+      ],
+      "DC.Date.modified": [
+        "2026-11-04"
+      ],
+      "DC.Description_count": 2,
+      "DC.Format": [
+        "application/pdf"
+      ],
+      "DC.Identifier": [
+        "23979"
+      ],
+      "DC.Identifier.DOI": [
+        "10.3280/exioa1-2026oa23979"
+      ],
+      "DC.Identifier.URI": [
+        "https://journals.francoangeli.it/index.php/exioa/article/view/23979"
+      ],
+      "DC.Language": [
+        "en"
+      ],
+      "DC.Rights": [
+        "Copyright (c) 2026 Excellence and Innovation in Learning and Teaching - Open Access",
+        ""
+      ],
+      "DC.Source": [
+        "Excellence and Innovation in Learning and Teaching - Open Access"
+      ],
+      "DC.Source.ISSN": [
+        "2499-507X"
+      ],
+      "DC.Source.Volume": [],
+      "DC.Source.Issue": [
+        "1"
+      ],
+      "DC.Subject_count": 5,
+      "DC.Title": [
+        "From Bloom’s 2-Sigma to AI Tutoring: The UPDAIT Framework for Pedagogically Grounded Prompt Design"
+      ],
+      "DC.Title.Alternative": [
+        "From Bloom’s 2-Sigma to AI Tutoring: The UPDAIT Framework for Pedagogically Grounded Prompt Design"
+      ],
+      "DC.Type": [
+        "Text.Serial.Journal"
+      ],
+      "DC.Type.articleType": [
+        "Rethinking the University in the Age of Artificial Intelligence a cura di Marina De Rossi, Ettore Bolisani, Carlo Mariconda"
+      ]
+    },
+    "creator_raw": {
+      "citation_author": [
+        "Corrado Petrucco"
+      ],
+      "citation_author_institution": [
+        "University of Padova"
+      ],
+      "citation_author_orcid": [],
+      "DC.Creator.PersonalName": [
+        "Corrado Petrucco"
+      ]
+    },
+    "description_raw": {
+      "DC.Description": [
+        {
+          "content": "Bloom’s 2-sigma problem demonstrated the effectiveness of one-to-one tutoring. Generative AI seems to solve its scalability, but without adequate pedagogical design an AI tutor can generate cognitive offloading and a gap between immediate performance and durable learning. The problem, then, is no longer personalized access to an AI tutor, but the pedagogical intentionality written into its configuration. UPDAIT (Università di Padova AI Tutor Generator) is a wizard that guides instructors in building customized tutors, with prompts grounded in pedagogical theories and in the instructor's own teaching strategies.",
+          "attrs": {
+            "name": "DC.Description",
+            "xml:lang": "en",
+            "content": "Bloom’s 2-sigma problem demonstrated the effectiveness of one-to-one tutoring. Generative AI seems to solve its scalability, but without adequate pedagogical design an AI tutor can generate cognitive offloading and a gap between immediate performance and durable learning. The problem, then, is no longer personalized access to an AI tutor, but the pedagogical intentionality written into its configuration. UPDAIT (Università di Padova AI Tutor Generator) is a wizard that guides instructors in building customized tutors, with prompts grounded in pedagogical theories and in the instructor's own teaching strategies."
+          }
+        },
+        {
+          "content": "Bloom’s 2-sigma problem demonstrated the effectiveness of one-to-one tutoring. Generative AI seems to solve its scalability, but without adequate pedagogical design an AI tutor can generate cognitive offloading and a gap between immediate performance and durable learning. The problem, then, is no longer personalized access to an AI tutor, but the pedagogical intentionality written into its configuration. UPDAIT (Università di Padova AI Tutor Generator) is a wizard that guides instructors in building customized tutors, with prompts grounded in pedagogical theories and in the instructor's own teaching strategies.",
+          "attrs": {
+            "name": "DC.Description",
+            "xml:lang": "it",
+            "content": "Bloom’s 2-sigma problem demonstrated the effectiveness of one-to-one tutoring. Generative AI seems to solve its scalability, but without adequate pedagogical design an AI tutor can generate cognitive offloading and a gap between immediate performance and durable learning. The problem, then, is no longer personalized access to an AI tutor, but the pedagogical intentionality written into its configuration. UPDAIT (Università di Padova AI Tutor Generator) is a wizard that guides instructors in building customized tutors, with prompts grounded in pedagogical theories and in the instructor's own teaching strategies."
+          }
+        }
+      ],
+      "citation_abstract": null
+    },
+    "subject_raw": {
+      "citation_keywords": [
+        {
+          "content": "AI tutoring",
+          "attrs": {
+            "name": "citation_keywords",
+            "xml:lang": "it",
+            "content": "AI tutoring"
+          }
+        },
+        {
+          "content": "higher education",
+          "attrs": {
+            "name": "citation_keywords",
+            "xml:lang": "it",
+            "content": "higher education"
+          }
+        },
+        {
+          "content": "UPDAIT",
+          "attrs": {
+            "name": "citation_keywords",
+            "xml:lang": "it",
+            "content": "UPDAIT"
+          }
+        },
+        {
+          "content": "pedagogical design",
+          "attrs": {
+            "name": "citation_keywords",
+            "xml:lang": "it",
+            "content": "pedagogical design"
+          }
+        },
+        {
+          "content": "self-regulated learning",
+          "attrs": {
+            "name": "citation_keywords",
+            "xml:lang": "it",
+            "content": "self-regulated learning"
+          }
+        }
+      ],
+      "DC.Subject": []
+    },
+    "file_raw": {
+      "items": [
+        {
+          "url": "https://journals.francoangeli.it/index.php/exioa/article/download/23979/4616",
+          "mimeType": "application/pdf",
+          "accessRightsURI": "http://purl.org/coar/access_right/c_abf2",
+          "objectType": "fulltext",
+          "source": "meta:citation_pdf_url"
+        }
+      ],
+      "raw_pdf_url": "https://journals.francoangeli.it/index.php/exioa/article/download/23979/4616",
+      "raw_dom_pdf_url": "https://journals.francoangeli.it/index.php/exioa/article/view/23979/4616",
+      "viewer_url": "https://journals.francoangeli.it/index.php/exioa/article/view/23979/4616",
+      "effective_download_url": "https://journals.francoangeli.it/index.php/exioa/article/download/23979/4616",
+      "raw_dc_format": "application/pdf",
+      "effective_source": "meta:citation_pdf_url"
+    },
+    "pdf_editorial_dates": {
+      "submitted_pdf": null,
+      "accepted_pdf": null,
+      "copyright_holder_pdf": "FrancoAngeli",
+      "copyright_year_pdf": null,
+      "license_url_pdf": "http://creativecommons.org",
+      "embedded_metadata": {
+        "title": null,
+        "author": null,
+        "subject": null,
+        "creator": "Adobe InDesign CS6 (Macintosh)",
+        "producer": "Adobe PDF Library 10.0.1",
+        "keywords": null,
+        "creation_date": "2026-11-04",
+        "mod_date": "2026-11-04"
+      },
+      "front_text_excerpt": "Excellence and Innovation in Learning and Teaching (ISSNe 2499-507X), 2026, 1 Special Issue Doi: 10.3280/exioa1-2026oa23979 From Bloom’s 2-Sigma to AI Tutoring: The UPDAIT Framework for Pedagogically Grounded Prompt Design Corrado Petrucco* Riassunto Il problema dei 2 sigma di Bloom ha dimostrato che il tutoraggio individuale produce risultati superiori di due deviazioni standard rispetto all’insegnamento in aula, una soglia che nessun metodo applicato ai grandi numeri di studenti ha ancora raggiunto. L’IA generativa apre nuove prospettive, ma, senza una progettazione pedagogica, può favorire delega cognitiva e dipendenza. UPDAIT (Università di Padova AI Tutor Generator) è un wizard che guida i docenti nella creazione di prompt di sistema teoricamente fondati per tutor basati sull’IA. Fondato sulla Zona di Sviluppo Prossimale di Vygotskij, sulla Cognitive Load Theory, sul Self-Regul ated Learning, sull’autoefficacia di Bandura e sulla tassonomia di Bloom, implementa un approccio di “Authentic Pedagogical Identity”. Parole chiave : Tutor basati sull’intelligenza artificiale; Istruzione superiore; UPDAIT; Progettazione pedagogica; Apprendimento autoregolato Abstract Bloom’s 2-sigma problem demonstrated the effectiveness of one-to-one tutoring. Generative AI seems to solv e its scalability, but without adequate pedagogical design an AI tutor can generate cognitive offloading and a gap between immediate performance and durable learning. The problem, then, is no longer personalized access to an AI tu tor, but the pedagogical intentionality written into its configuration. UPDAI T (Università di Padova AI Tutor * Department of Philosophy, Sociology, Educa tion and Applied Psychology, University of Padova. Copyright © FrancoAngeli This work is released under Creative Commons Attribution - Non-Commercial – No Derivatives License. For terms and conditions of usage please see: http://creativecommons.org",
+      "source": "C:\\dev\\SCRAPER\\EILT_2026_acquisizione\\tentativi\\23979\\20261207_192612_f456f953\\output\\2499-507X\\23979\\2499-507X_23979.pdf",
+      "error": null
+    },
+    "page_rights": {
+      "copyright_holder_page": "Excellence and Innovation in Learning and Teaching - Open Access",
+      "copyright_year_page": 2026,
+      "raw_dc_rights": [
+        "Copyright (c) 2026 Excellence and Innovation in Learning and Teaching - Open Access"
+      ]
+    },
+    "resolution_log": {
+      "title": {
+        "field": "title",
+        "page_value": "From Bloom’s 2-Sigma to AI Tutoring: The UPDAIT Framework for Pedagogically Grounded Prompt Design",
+        "pdf_value": null,
+        "chosen_value": "From Bloom’s 2-Sigma to AI Tutoring: The UPDAIT Framework for Pedagogically Grounded Prompt Design",
+        "chosen_source": "page",
+        "discrepancy": true,
+        "ai_reason": "PDF non offre un valore utilizzabile.",
+        "confidence": 0.95,
+        "controversial": false
+      },
+      "submitted": {
+        "field": "submitted_date",
+        "page_value": "2026-10-12",
+        "pdf_value": null,
+        "chosen_value": "2026-10-12",
+        "chosen_source": "page",
+        "discrepancy": true,
+        "ai_reason": "PDF non offre un valore utilizzabile.",
+        "confidence": 0.95,
+        "controversial": false
+      },
+      "accepted": {
+        "field": "accepted_date",
+        "page_value": null,
+        "pdf_value": null,
+        "chosen_value": null,
+        "chosen_source": "none",
+        "discrepancy": false,
+        "ai_reason": "Valore assente in entrambe le fonti.",
+        "confidence": 1.0,
+        "controversial": false
+      },
+      "copyright_holder": {
+        "field": "copyright_holder",
+        "page_value": "Excellence and Innovation in Learning and Teaching - Open Access",
+        "pdf_value": "FrancoAngeli",
+        "chosen_value": "FrancoAngeli",
+        "chosen_source": "pdf",
+        "discrepancy": true,
+        "ai_reason": "Il copyright dichiarato in prima pagina PDF è normalmente più affidabile della landing page; valori tipo autori sono sospetti.",
+        "confidence": 0.97,
+        "controversial": false
+      },
+      "copyright_year": {
+        "field": "copyright_year",
+        "page_value": "2026",
+        "pdf_value": null,
+        "chosen_value": "2026",
+        "chosen_source": "page",
+        "discrepancy": true,
+        "ai_reason": "PDF non offre un valore utilizzabile.",
+        "confidence": 0.95,
+        "controversial": false
+      },
+      "license_url": {
+        "field": "license_url",
+        "page_value": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+        "pdf_value": "http://creativecommons.org",
+        "chosen_value": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+        "chosen_source": "page",
+        "discrepancy": true,
+        "ai_reason": "L'URL di licenza della landing page è in genere più pulito; il PDF aiuta solo se la pagina è vuota.",
+        "confidence": 0.9,
+        "controversial": false
+      }
+    },
+    "pdf_ai_resolution": null,
+    "raw_dc_rights": [
+      "Copyright (c) 2026 Excellence and Innovation in Learning and Teaching - Open Access"
+    ],
+    "tdm_notice": "FrancoAngeli - All rights for Text and Data Mining (TDM), AI training, and all similar technologies are reserved.",
+    "dc_context": {
+      "dc_type": "Text.Serial.Journal",
+      "dc_article_type": "Rethinking the University in the Age of Artificial Intelligence a cura di Marina De Rossi, Ettore Bolisani, Carlo Mariconda",
+      "meta_generator": "Open Journal Systems 3.3.0.16"
+    },
+    "html_title": "From Bloom’s 2-Sigma to AI Tutoring: The UPDAIT Framework for Pedagogically Grounded Prompt Design | Excellence and Innovation in Learning and Teaching - Open Access",
+    "warnings": [],
+    "warning_objects": [],
+    "ai_diagnostics": null,
+    "transport": {
+      "requested_url": "https://journals.francoangeli.it/index.php/exioa/article/view/23979",
+      "final_url": "https://journals.francoangeli.it/index.php/exioa/article/view/23979",
+      "http_status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "last_modified_header": null,
+      "etag_header": null,
+      "retrieved_at_utc": "2026-12-07T18:26:12Z"
+    },
+    "schema_profile_name": "OpenAIRE Guidelines for Literature Repository Managers v4.0.0",
+    "internal_schema_title": "SEA OJS/OpenAIRE extractor output profile v2.0",
+    "locale_sweep": {
+      "enabled": true,
+      "generated_at_utc": "2026-12-07T18:26:14Z",
+      "variants": [
+        {
+          "locale": "en_US",
+          "lang": "en",
+          "status": "ok",
+          "set_locale_url": "https://journals.francoangeli.it/index.php/exioa/user/setLocale/en_US?source=%2Findex.php%2Fexioa%2Farticle%2Fview%2F23979",
+          "final_url": "https://journals.francoangeli.it/index.php/exioa/article/view/23979",
+          "added_titles": 0,
+          "added_descriptions": 0,
+          "added_subjects": 5,
+          "raw_counts": {
+            "title_variants": 1,
+            "descriptions": 1,
+            "subjects": 5
+          }
+        },
+        {
+          "locale": "it_IT",
+          "lang": "it",
+          "status": "ok",
+          "set_locale_url": "https://journals.francoangeli.it/index.php/exioa/user/setLocale/it_IT?source=%2Findex.php%2Fexioa%2Farticle%2Fview%2F23979",
+          "final_url": "https://journals.francoangeli.it/index.php/exioa/article/view/23979",
+          "added_titles": 1,
+          "added_descriptions": 1,
+          "added_subjects": 0,
+          "raw_counts": {
+            "title_variants": 1,
+            "descriptions": 1,
+            "subjects": 5
+          }
+        }
+      ],
+      "policy": "Localized OJS pages are harvested through /user/setLocale links. Literal fields from localized pages are added as candidates for titles, descriptions, and subjects; hard bibliographic fields are not overwritten by locale sweep."
+    },
+    "pdf_compare_temp_path": "C:\\dev\\SCRAPER\\EILT_2026_acquisizione\\tentativi\\23979\\20261207_192612_f456f953\\temp\\2499-507X\\23979\\2499-507X_23979.pdf_compare.json",
+    "pdf_first_page_merge": {
+      "generated_at_utc": "2026-12-07T18:26:15Z",
+      "source_pdf_path": "C:\\dev\\SCRAPER\\EILT_2026_acquisizione\\tentativi\\23979\\20261207_192612_f456f953\\output\\2499-507X\\23979\\2499-507X_23979.pdf",
+      "mode": "rule_based_pdf_merge",
+      "page_candidates": {
+        "title": "From Bloom’s 2-Sigma to AI Tutoring: The UPDAIT Framework for Pedagogically Grounded Prompt Design",
+        "submitted_date": "2026-10-12",
+        "accepted_date": null,
+        "copyright_holder": "Excellence and Innovation in Learning and Teaching - Open Access",
+        "copyright_year": "2026",
+        "license_url": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+        "publisher": "FrancoAngeli.it",
+        "journal_title": "Excellence and Innovation in Learning and Teaching - Open Access",
+        "resource_language": "en",
+        "creator_names": [
+          "Corrado Petrucco"
+        ]
+      },
+      "pdf_first_page": {
+        "pdf_path": "C:\\dev\\SCRAPER\\EILT_2026_acquisizione\\tentativi\\23979\\20261207_192612_f456f953\\output\\2499-507X\\23979\\2499-507X_23979.pdf",
+        "generated_at_utc": "2026-12-07T18:26:15Z",
+        "reader_available": true,
+        "embedded_metadata": {
+          "title": null,
+          "author": null,
+          "subject": null,
+          "creator": "Adobe InDesign CS6 (Macintosh)",
+          "producer": "Adobe PDF Library 10.0.1",
+          "keywords": null,
+          "creation_date": "2026-11-04",
+          "mod_date": "2026-11-04"
+        },
+        "front_text_excerpt": "Excellence and Innovation in Learning and Teaching (ISSNe 2499-507X), 2026, 1 Special Issue Doi: 10.3280/exioa1-2026oa23979 From Bloom’s 2-Sigma to AI Tutoring: The UPDAIT Framework for Pedagogically Grounded Prompt Design Corrado Petrucco* Riassunto Il problema dei 2 sigma di Bloom ha dimostrato che il tutoraggio individuale produce risultati superiori di due deviazioni standard rispetto all’insegnamento in aula, una soglia che nessun metodo applicato ai grandi numeri di studenti ha ancora raggiunto. L’IA generativa apre nuove prospettive, ma, senza una progettazione pedagogica, può favorire delega cognitiva e dipendenza. UPDAIT (Università di Padova AI Tutor Generator) è un wizard che guida i docenti nella creazione di prompt di sistema teoricamente fondati per tutor basati sull’IA. Fondato sulla Zona di Sviluppo Prossimale di Vygotskij, sulla Cognitive Load Theory, sul Self-Regul ated Learning, sull’autoefficacia di Bandura e sulla tassonomia di Bloom, implementa un approccio di “Authentic Pedagogical Identity”. Parole chiave : Tutor basati sull’intelligenza artificiale; Istruzione superiore; UPDAIT; Progettazione pedagogica; Apprendimento autoregolato Abstract Bloom’s 2-sigma problem demonstrated the effectiveness of one-to-one tutoring. Generative AI seems to solv e its scalability, but without adequate pedagogical design an AI tutor can generate cognitive offloading and a gap between immediate performance and durable learning. The problem, then, is no longer personalized access to an AI tu tor, but the pedagogical intentionality written into its configuration. UPDAI T (Università di Padova AI Tutor * Department of Philosophy, Sociology, Educa tion and Applied Psychology, University of Padova. Copyright © FrancoAngeli This work is released under Creative Commons Attribution - Non-Commercial – No Derivatives License. For terms and conditions of usage please see: http://creativecommons.org",
+        "body_language_sample_page": 3,
+        "body_text_excerpt": "25 below control groups on subsequent assessments once AI support was withdrawn. One can therefore hypothesize that AI tutor assistance had displaced the cognitive work that supports learning, rather than reinforcing it. Zhai et al. (2024) found a complementary pattern: heavy users of conversational AI showed weakened metacognitive activity. In short, what gets externalized is precisely the monitoring and evaluation that normally accompany problem solving (Aamir et al., 2026). Longitudinal evidence has helped refine this picture. Akhtar et al. (2026) conducted a longitudinal study of 412 university students and found that those with unrestricted access to AI performed worse on memory, critical thinking, and metacognitive calibration. The same study, however, identified a moderating factor: when AI use was paired with metacognitive prompts, the adverse effects diminished considerab ly. What emerged as the contributing factor was the structure of the interaction to which the subject was exposed, a variable largely independent of the technology itself. Khosravi et al. (2026) gave th is phenomenon a name: the learning- performance paradox. In chatbot-supported learning, the effectiveness of delivering fast, immediate answers ca n systematically undermine durable learning; in other words, a fast and thorough response can compromise deep understanding, transfer to novel contexts, metacognitive development, and student autonomy. Recognizing this pa radox therefore means evaluating two distinct elements: the quality of what students produce with the tutor, and their capacity to retain and further develop, over time, the content and cognitive processes they preserve without it. The most useful approach for organizing this set of elements comes from Jose et al. (2025), who distinguish between assistive, substitutive, and disruptive co gnitive offloading. Offloading can be defined as: - assistive, when the AI absorbs lowe r-order cognitive burdens while the student retains the reasoning; - substitutive, when it takes over the very processes the task was meant to exercise; and - disruptive, when repeated substitution begins to erode the cognitive capacity itself. The authors propose introducing a constructive approach into interactions with AI, through pauses, reflective ques tions, and checks before answers are delivered. In practice, an effective AI tutor design has a narrower goal, i.e. keeping offloading in its assistive form, rather than attempting to eliminate it. What, then, determines which form emer ges in students’ interactions with AI? Foschi and Petrucco (2026), studying self-regulated learning profiles in AI- supported university study, found that the decisive variable was not how often Copyright © FrancoAngeli This work is released under Creative Commons Attribution - Non-Commercial – No Derivatives License. For terms and conditions of usage please see: http://creativecommons.org",
+        "body_language_guess": "en",
+        "regex_candidates": {
+          "title": null,
+          "submitted_date": null,
+          "accepted_date": null,
+          "copyright_holder": "FrancoAngeli",
+          "copyright_year": null,
+          "license_url": "http://creativecommons.org"
+        },
+        "error": null
+      },
+      "pdf_fields": {
+        "title": {
+          "value": null,
+          "confidence": 0.0,
+          "evidence": null,
+          "well_formed": false,
+          "use_allowed": false
+        },
+        "submitted_date": {
+          "value": null,
+          "confidence": 0.0,
+          "evidence": null
+        },
+        "accepted_date": {
+          "value": null,
+          "confidence": 0.0,
+          "evidence": null
+        },
+        "copyright_holder": {
+          "value": "FrancoAngeli",
+          "confidence": 0.97,
+          "evidence": null
+        },
+        "copyright_year": {
+          "value": null,
+          "confidence": 0.0,
+          "evidence": null
+        },
+        "license_url": {
+          "value": "http://creativecommons.org",
+          "confidence": 0.9,
+          "evidence": null
+        }
+      },
+      "comparisons": {
+        "title": {
+          "page_value": "From Bloom’s 2-Sigma to AI Tutoring: The UPDAIT Framework for Pedagogically Grounded Prompt Design",
+          "pdf_value": null,
+          "preferred_source": "page",
+          "chosen_value": "From Bloom’s 2-Sigma to AI Tutoring: The UPDAIT Framework for Pedagogically Grounded Prompt Design",
+          "confidence": 0.95,
+          "controversial": false,
+          "reason": "PDF non offre un valore utilizzabile."
+        },
+        "submitted_date": {
+          "page_value": "2026-10-12",
+          "pdf_value": null,
+          "preferred_source": "page",
+          "chosen_value": "2026-10-12",
+          "confidence": 0.95,
+          "controversial": false,
+          "reason": "PDF non offre un valore utilizzabile."
+        },
+        "accepted_date": {
+          "page_value": null,
+          "pdf_value": null,
+          "preferred_source": "none",
+          "chosen_value": null,
+          "confidence": 1.0,
+          "controversial": false,
+          "reason": "Valore assente in entrambe le fonti."
+        },
+        "copyright_holder": {
+          "page_value": "Excellence and Innovation in Learning and Teaching - Open Access",
+          "pdf_value": "FrancoAngeli",
+          "preferred_source": "pdf",
+          "chosen_value": "FrancoAngeli",
+          "confidence": 0.97,
+          "controversial": false,
+          "reason": "Il copyright dichiarato in prima pagina PDF è normalmente più affidabile della landing page; valori tipo autori sono sospetti."
+        },
+        "copyright_year": {
+          "page_value": "2026",
+          "pdf_value": null,
+          "preferred_source": "page",
+          "chosen_value": "2026",
+          "confidence": 0.95,
+          "controversial": false,
+          "reason": "PDF non offre un valore utilizzabile."
+        },
+        "license_url": {
+          "page_value": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+          "pdf_value": "http://creativecommons.org",
+          "preferred_source": "page",
+          "chosen_value": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+          "confidence": 0.9,
+          "controversial": false,
+          "reason": "L'URL di licenza della landing page è in genere più pulito; il PDF aiuta solo se la pagina è vuota."
+        }
+      },
+      "ai_raw": null
+    },
+    "conflict_log_temp_path": "C:\\dev\\SCRAPER\\EILT_2026_acquisizione\\tentativi\\23979\\20261207_192612_f456f953\\temp\\2499-507X\\23979\\2499-507X_23979.conflicts.json",
+    "locale_quality": {
+      "canonical_language_hint": {
+        "value": "en",
+        "source": "pdf:body_language_guess",
+        "hints": {
+          "pdf_body_language": "en",
+          "article_language": "en",
+          "internal_resource_language": "en",
+          "description_language_guess": "en"
+        }
+      },
+      "resource_language_normalisation": {
+        "original_article_language": "en",
+        "original_internal_language": "en",
+        "chosen_language": "en",
+        "chosen_source": "pdf:body_language_guess",
+        "note": "Resource language normalised after comparing metadata, literal content, and PDF/body-language hints."
+      },
+      "false_multilingual_literals_removed": {
+        "title_variants": [
+          {
+            "field": "title_variants",
+            "reason": "exact_duplicate_cross_language",
+            "dropped_lang": "it",
+            "kept_lang": "en",
+            "value_preview": "From Bloom’s 2-Sigma to AI Tutoring: The UPDAIT Framework for Pedagogically Grounded Prompt Design",
+            "dropped_source": "locale:it_IT:meta:citation_title",
+            "kept_source": "meta:citation_title"
+          }
+        ],
+        "descriptions": [
+          {
+            "field": "descriptions",
+            "reason": "exact_duplicate_cross_language",
+            "dropped_lang": "it",
+            "kept_lang": "en",
+            "value_preview": "Bloom’s 2-sigma problem demonstrated the effectiveness of one-to-one tutoring. Generative AI seems to solve its scalability, but without adequate pedagogical de",
+            "dropped_source": "locale:it_IT:meta:DC.Description",
+            "kept_source": "meta:DC.Description"
+          }
+        ],
+        "subjects": [
+          {
+            "field": "subjects",
+            "reason": "identical_keyword_set_cross_language",
+            "dropped_lang": "it",
+            "kept_lang": "en",
+            "values": [
+              "AI tutoring",
+              "higher education",
+              "UPDAIT",
+              "pedagogical design",
+              "self-regulated learning"
+            ]
+          }
+        ]
+      }
+    }
+  }
+}

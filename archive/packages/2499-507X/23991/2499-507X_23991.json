@@ -1,0 +1,1090 @@
+{
+  "source_url": "https://journals.francoangeli.it/index.php/exioa/article/view/23991",
+  "scraped_at_utc": "2026-12-07T18:26:33Z",
+  "fetched_at_utc": "2026-12-07T18:26:33Z",
+  "source_mode": "live_url",
+  "source_html_sha256": "c86d8942eb5dc546867e505ac9d45cdeac0c97c7fd3f08718f1c7a41560a4738",
+  "extractor_version": "0.7.9",
+  "strategy": {
+    "mode": "metadata-first, deterministic, OpenAIRE-aligned export plus richer internal JSON",
+    "priority": [
+      "citation_* meta",
+      "DC.* meta",
+      "visible DOM fallback",
+      "explicit null/[]"
+    ],
+    "title_policy": "Single export title only. Multilingual or alternative titles are preserved in internal.title_variants.",
+    "language_policy": "dc:language is treated as the resource language. Multilingual metadata literal languages are tracked separately in internal.metadata_languages.",
+    "dates_policy": "Export dates are limited to Accepted, Available, Issued. Available falls back to Issued when absent. Submitted, Created and Modified stay in internal.internal_dates.",
+    "alternate_identifier_policy": "Internal article IDs are not exported as OpenAIRE alternateIdentifiers; they are preserved only in internal.article_ID/object_ID.",
+    "description_policy": "Preserve multilingual DC.Description entries when present.",
+    "files_policy": "citation_pdf_url is preferred for oaire:file/fulltext extraction; viewer URLs are deterministically converted to download URLs for internal PDF assets and local PDF saving.",
+    "references_policy": "All citation_reference values are preserved as supplemental data; no promotion to OpenAIRE relatedIdentifier.",
+    "warning_diagnostics_policy": "If enabled, warnings can trigger an advisory OpenAI call with automatic second attempt and user-controlled further retry loop; AI output is supplemental and never mutates extracted metadata automatically."
+  },
+  "article": {
+    "title": {
+      "datacite:title": "Digital Education Hub and Teaching and Learning Center and integrated experience of “Sapienza” University of Rome",
+      "titleType": null,
+      "source": "EILT_Master_migrazione_SEMPLIFICATO.xlsx"
+    },
+    "creators": [
+      {
+        "sequence": 1,
+        "creatorName": "Ersilia Barbato",
+        "nameType": "Personal",
+        "givenName": "Ersilia",
+        "familyName": "Barbato",
+        "nameIdentifiers": [],
+        "affiliations": [
+          "Sapienza University of Rome"
+        ],
+        "source": "meta:citation_author(+citation_author_institution/+citation_author_orcid)"
+      },
+      {
+        "sequence": 2,
+        "creatorName": "Riccardo Faccini",
+        "nameType": "Personal",
+        "givenName": "Riccardo",
+        "familyName": "Faccini",
+        "nameIdentifiers": [],
+        "affiliations": [
+          "Sapienza University of Rome"
+        ],
+        "source": "meta:citation_author(+citation_author_institution/+citation_author_orcid)"
+      },
+      {
+        "sequence": 3,
+        "creatorName": "Arianna Punzi",
+        "nameType": "Personal",
+        "givenName": "Arianna",
+        "familyName": "Punzi",
+        "nameIdentifiers": [],
+        "affiliations": [
+          "Sapienza University of Rome"
+        ],
+        "source": "meta:citation_author(+citation_author_institution/+citation_author_orcid)"
+      },
+      {
+        "sequence": 4,
+        "creatorName": "Daniela Secci",
+        "nameType": "Personal",
+        "givenName": "Daniela",
+        "familyName": "Secci",
+        "nameIdentifiers": [],
+        "affiliations": [
+          "Sapienza University of Rome"
+        ],
+        "source": "meta:citation_author(+citation_author_institution/+citation_author_orcid)"
+      },
+      {
+        "sequence": 5,
+        "creatorName": "Emidio Spinelli",
+        "nameType": "Personal",
+        "givenName": "Emidio",
+        "familyName": "Spinelli",
+        "nameIdentifiers": [],
+        "affiliations": [
+          "Sapienza University of Rome"
+        ],
+        "source": "meta:citation_author(+citation_author_institution/+citation_author_orcid)"
+      },
+      {
+        "sequence": 6,
+        "creatorName": "Silvia Tatti",
+        "nameType": "Personal",
+        "givenName": "Silvia",
+        "familyName": "Tatti",
+        "nameIdentifiers": [],
+        "affiliations": [
+          "Sapienza University of Rome"
+        ],
+        "source": "meta:citation_author(+citation_author_institution/+citation_author_orcid)"
+      },
+      {
+        "sequence": 7,
+        "creatorName": "Barbara Vantaggi",
+        "nameType": "Personal",
+        "givenName": "Barbara",
+        "familyName": "Vantaggi",
+        "nameIdentifiers": [],
+        "affiliations": [
+          "Sapienza University of Rome"
+        ],
+        "source": "meta:citation_author(+citation_author_institution/+citation_author_orcid)"
+      }
+    ],
+    "contributors": [],
+    "fundingReferences": [],
+    "alternateIdentifiers": [
+      {
+        "value": "https://journals.francoangeli.it/index.php/exioa/article/view/23991",
+        "alternateIdentifierType": "URL",
+        "source": "meta:citation_abstract_html_url"
+      }
+    ],
+    "relatedIdentifiers": [],
+    "dates": [
+      {
+        "value": "2026-11-04",
+        "dateType": "Available",
+        "source": "EILT_Master_migrazione_SEMPLIFICATO.xlsx"
+      },
+      {
+        "value": "2026-11-04",
+        "dateType": "Issued",
+        "source": "EILT_Master_migrazione_SEMPLIFICATO.xlsx"
+      },
+      {
+        "value": "2026-09-07",
+        "dateType": "Accepted",
+        "source": "EILT_Master_migrazione_SEMPLIFICATO.xlsx"
+      }
+    ],
+    "datesByType": {
+      "Available": "2026-11-04",
+      "Issued": "2026-11-04",
+      "Accepted": "2026-09-07"
+    },
+    "language": {
+      "value": "en",
+      "source": "EILT_Master_migrazione_SEMPLIFICATO.xlsx"
+    },
+    "publisher": {
+      "value": "FrancoAngeli.it",
+      "source": "dom:#customblock-publisher"
+    },
+    "resourceType": {
+      "value": "journal article",
+      "resourceTypeGeneral": "literature",
+      "uri": "http://purl.org/coar/resource_type/c_6501",
+      "source": "meta:DC.Type",
+      "local_article_type": "Saggi e ricerche"
+    },
+    "descriptions": [
+      {
+        "value": "L’Università Sapienza di Roma ha sviluppato un modello integrato di innovazione didattica che coniuga la formazione del personale docente con la trasformazione digitale attraverso il Teaching and Learning Center e il Digital Education Hub ALMA. Pensata per rispondere alle esigenze di una comunità accademica ampia e diversificata, l’iniziativa promuove una didattica centrata sullo studente, mediante sviluppo professionale, coordinamento istituzionale e tecnologie digitali avanzate. Tutor basati sull’intelligenza artificiale, laboratori remoti, ambienti immersivi, MOOC e piattaforme collaborative sostengono pratiche didattiche innovative, favorendo al contempo accessibilità, apprendimento permanente e collaborazione interdisciplinare. L’esperienza dimostra come una governance coordinata e adeguate infrastrutture tecnologiche possano promuovere un’innovazione sostenibile e rafforzare la qualità dell’istruzione superiore.",
+        "lang": "it",
+        "source": "EILT_Master_migrazione_SEMPLIFICATO.xlsx"
+      },
+      {
+        "value": "Sapienza University of Rome has developed an integrated model for educational innovation that combines faculty development with digital transformation through the Teaching and Learning Center and the Digital Education Hub ALMA. Designed to address the needs of a large and diverse academic community, the initiative promotes student-centered teaching by combining professional development, institutional coordination, and advanced digital technologies. AI-based tutors, remote laboratories, immersive learning environments, MOOCs, and collaborative platforms support innovative teaching practices while fostering accessibility, lifelong learning, and interdisciplinary collaboration. The experience demonstrates how coordinated governance and technological infrastructures can drive sustainable innovation and strengthen the quality of higher education.",
+        "lang": "en",
+        "source": "EILT_Master_migrazione_SEMPLIFICATO.xlsx"
+      }
+    ],
+    "format": {
+      "value": "application/pdf",
+      "source": "meta:DC.Format"
+    },
+    "resourceIdentifier": {
+      "value": "10.3280/exioa1-2026oa23991",
+      "identifierType": "DOI",
+      "source": "EILT_Master_migrazione_SEMPLIFICATO.xlsx"
+    },
+    "accessRights": {
+      "value": "open access",
+      "rightsURI": "http://purl.org/coar/access_right/c_abf2",
+      "source": "dom:copyrightModal"
+    },
+    "source": {
+      "journal_title": "Excellence and Innovation in Learning and Teaching",
+      "journal_title_raw": "Excellence and Innovation in Learning and Teaching - Open Access",
+      "journal_title_source": "meta:citation_journal_title",
+      "journal_abbrev": "EXIOA",
+      "issn": "2499-507X",
+      "uri": "https://journals.francoangeli.it/index.php/exioa",
+      "volume": "11",
+      "issue": "S1",
+      "source_string": "Excellence and Innovation in Learning and Teaching - Open Access",
+      "source_string_source": "meta:citation_journal_title",
+      "issue_year": "2026",
+      "issue_title": "Rethinking the University in the Age of Artificial Intelligence",
+      "issue_designation": "S1",
+      "is_special_issue": true
+    },
+    "subjects": [
+      {
+        "value": "educazione digitale",
+        "lang": "it",
+        "source": "EILT_Master_migrazione_SEMPLIFICATO.xlsx"
+      },
+      {
+        "value": "teaching and learning center",
+        "lang": "it",
+        "source": "EILT_Master_migrazione_SEMPLIFICATO.xlsx"
+      },
+      {
+        "value": "formazione personale docente",
+        "lang": "it",
+        "source": "EILT_Master_migrazione_SEMPLIFICATO.xlsx"
+      },
+      {
+        "value": "formazione continua",
+        "lang": "it",
+        "source": "EILT_Master_migrazione_SEMPLIFICATO.xlsx"
+      },
+      {
+        "value": "innovazione didattica",
+        "lang": "it",
+        "source": "EILT_Master_migrazione_SEMPLIFICATO.xlsx"
+      },
+      {
+        "value": "digital education",
+        "lang": "en",
+        "source": "EILT_Master_migrazione_SEMPLIFICATO.xlsx"
+      },
+      {
+        "value": "teaching and learning center",
+        "lang": "en",
+        "source": "EILT_Master_migrazione_SEMPLIFICATO.xlsx"
+      },
+      {
+        "value": "faculty development",
+        "lang": "en",
+        "source": "EILT_Master_migrazione_SEMPLIFICATO.xlsx"
+      },
+      {
+        "value": "educational innovation",
+        "lang": "en",
+        "source": "EILT_Master_migrazione_SEMPLIFICATO.xlsx"
+      },
+      {
+        "value": "life-long-learning",
+        "lang": "en",
+        "source": "EILT_Master_migrazione_SEMPLIFICATO.xlsx"
+      }
+    ],
+    "licenseCondition": {
+      "value": "Creative Commons Attribution - Non-Commercial - No Derivatives 4.0 License (CC BY-NC-ND 4.0)",
+      "uri": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+      "source": "EILT_Master_migrazione_SEMPLIFICATO.xlsx"
+    },
+    "copyright": {
+      "holder": "FrancoAngeli",
+      "holder_source": "EILT_Master_migrazione_SEMPLIFICATO.xlsx",
+      "year": 2026,
+      "year_source": "EILT_Master_migrazione_SEMPLIFICATO.xlsx"
+    },
+    "coverage": null,
+    "size": null,
+    "geoLocation": [],
+    "resourceVersion": null,
+    "files": [
+      {
+        "url": "https://journals.francoangeli.it/index.php/exioa/article/download/23991/4620",
+        "mimeType": "application/pdf",
+        "accessRightsURI": "http://purl.org/coar/access_right/c_abf2",
+        "objectType": "fulltext",
+        "source": "EILT_Master_migrazione_SEMPLIFICATO.xlsx"
+      }
+    ],
+    "citation": {
+      "citationTitle": "Excellence and Innovation in Learning and Teaching",
+      "citationVolume": "11",
+      "citationIssue": "S1",
+      "citationStartPage": "48",
+      "citationEndPage": "52",
+      "citationEdition": null,
+      "citationConferencePlace": null,
+      "citationConferenceDate": null,
+      "citationString": "Barbato, E., Faccini, R., Punzi, A., Secci, D., Spinelli, E., Tatti, S., & Vantaggi, B. (2026). Digital Education Hub and Teaching and Learning Center and integrated experience of “Sapienza” University of Rome. Excellence and Innovation in Learning and Teaching - Open Access , (1). https://doi.org/10.3280/exioa1-2026oa23991",
+      "articleTitleEcho": "Digital Education Hub and Teaching and Learning Center and integrated experience of “Sapienza” University of Rome"
+    },
+    "audience": null,
+    "references": {
+      "items": [
+        "Alma (2025). Digital Education HUB Advanced Learning Multimedia Alliance (ALMA). -- https://www.almarete.it/.",
+        "Felisatti E. et al. (2023). Documento. Linee guida: riconoscimento e valorizzazione della docenza universitaria. -- https://www.anvur.it/sites/default/files/2025-02/Linee-Guida-riconoscimento-e-valorizzazione-docenza-universitaria_Final.pdf.",
+        "Miller K., Lukoff B., King G., & Mazur E. (2018). Use of a social annotation platform for pre-class reading assignments in a flipped introductory physics class. Frontiers in Education, 3, 8. Doi: 10.3389/feduc.2018.00008.",
+        "Pascucci T., & Viteritti A. (2020). Innovare la didattica all’Università. L’esperienza del progetto QuID Sapienza. In: A. Lotti & P. A. Lampugnani (a cura di). Faculty development in Italia. Valorizzazione delle competenze didattiche dei docenti universitari. Genova: Genova University Press.",
+        "Sapienza (2025). Piattaforma IDEA Sapienza. -- https://idea.uniroma1.it/.",
+        "TLC (2025). The Sapienza Teaching and Learning Center Strategic Document. -- https://tlc-s.web.uniroma1.it/sites/default/files/allegati/2026-01/Documento-Strategico-TLC.sito_.pdf."
+      ],
+      "count": 6,
+      "source": "meta:citation_reference"
+    }
+  },
+  "internal": {
+    "object_ID": "2499-507X_23991",
+    "article_ID": "23991",
+    "slug": "23991",
+    "journal_key": "2499-507X",
+    "raw_identifiers": {
+      "DC.Identifier": "23991",
+      "url_slug": "23991"
+    },
+    "resource_language": "en",
+    "title_variants": [
+      {
+        "value": "Digital Education Hub and Teaching and Learning Center and integrated experience of “Sapienza” University of Rome",
+        "lang": "en",
+        "role": "main",
+        "source": "EILT_Master_migrazione_SEMPLIFICATO.xlsx"
+      }
+    ],
+    "metadata_languages": {
+      "resource_language": "en",
+      "title_literal_languages": [
+        "en"
+      ],
+      "description_literal_languages": [
+        "en",
+        "it"
+      ],
+      "subject_literal_languages_raw": [
+        "en",
+        "it"
+      ],
+      "all_literal_languages": [
+        "en",
+        "it"
+      ]
+    },
+    "internal_dates": {
+      "submitted": "2026-07-02",
+      "accepted": "2026-09-07",
+      "created": "2026-11-04",
+      "modified": "2026-11-04",
+      "issued": "2026-11-04",
+      "available": "2026-11-04",
+      "submitted_page": "2026-10-13",
+      "submitted_pdf": null,
+      "accepted_page": null,
+      "accepted_pdf": null
+    },
+    "resolved_metadata": {
+      "title": {
+        "field": "title",
+        "page_value": "Digital Education Hub and Teaching and Learning Center and integrated experience of “Sapienza” University of Rome",
+        "pdf_value": null,
+        "chosen_value": "Digital Education Hub and Teaching and Learning Center and integrated experience of “Sapienza” University of Rome",
+        "chosen_source": "page",
+        "discrepancy": true,
+        "ai_reason": "PDF non offre un valore utilizzabile.",
+        "confidence": 0.95,
+        "controversial": false
+      },
+      "submitted": {
+        "field": "submitted_date",
+        "page_value": "2026-10-13",
+        "pdf_value": null,
+        "chosen_value": "2026-10-13",
+        "chosen_source": "page",
+        "discrepancy": true,
+        "ai_reason": "PDF non offre un valore utilizzabile.",
+        "confidence": 0.95,
+        "controversial": false
+      },
+      "accepted": {
+        "field": "accepted_date",
+        "page_value": null,
+        "pdf_value": null,
+        "chosen_value": null,
+        "chosen_source": "none",
+        "discrepancy": false,
+        "ai_reason": "Valore assente in entrambe le fonti.",
+        "confidence": 1.0,
+        "controversial": false
+      },
+      "copyright_holder": {
+        "field": "copyright_holder",
+        "page_value": "Excellence and Innovation in Learning and Teaching - Open Access",
+        "pdf_value": "FrancoAngeli",
+        "chosen_value": "FrancoAngeli",
+        "chosen_source": "pdf",
+        "discrepancy": true,
+        "ai_reason": "Il copyright dichiarato in prima pagina PDF è normalmente più affidabile della landing page; valori tipo autori sono sospetti.",
+        "confidence": 0.97,
+        "controversial": false
+      },
+      "copyright_year": {
+        "field": "copyright_year",
+        "page_value": "2026",
+        "pdf_value": null,
+        "chosen_value": "2026",
+        "chosen_source": "page",
+        "discrepancy": true,
+        "ai_reason": "PDF non offre un valore utilizzabile.",
+        "confidence": 0.95,
+        "controversial": false
+      },
+      "license_url": {
+        "field": "license_url",
+        "page_value": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+        "pdf_value": "http://creativecommons.org",
+        "chosen_value": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+        "chosen_source": "page",
+        "discrepancy": true,
+        "ai_reason": "L'URL di licenza della landing page è in genere più pulito; il PDF aiuta solo se la pagina è vuota.",
+        "confidence": 0.9,
+        "controversial": false
+      }
+    },
+    "pdf_assets": {
+      "viewer_url": "https://journals.francoangeli.it/index.php/exioa/article/view/23991/4620",
+      "effective_download_url": "https://journals.francoangeli.it/index.php/exioa/article/download/23991/4620",
+      "local_relative_path": "2499-507X_23991.pdf",
+      "saved": true,
+      "sha256": "019988930c118ad9d248e9847459b2967528c948a629866efd00e4ddd438a3ff",
+      "mimeType": "application/pdf",
+      "http_status": 200,
+      "size_bytes": 807373,
+      "source": "meta:citation_pdf_url",
+      "error": null
+    },
+    "ben_editorial_issue": {
+      "year": "2026",
+      "volume": "11",
+      "issue": "S1",
+      "ojs_issue_id": "1759",
+      "is_special_issue": true,
+      "issue_designation": "S1",
+      "issue_id": "2026-special-issue",
+      "issue_label": "Vol. 11, S1 (2026) — Special Issue",
+      "issue_title": "Rethinking the University in the Age of Artificial Intelligence",
+      "issue_url": "https://journals.francoangeli.it/index.php/exioa/issue/view/1759"
+    },
+    "ben_migration_v3": {
+      "master": "EILT_Master_migrazione_SEMPLIFICATO.xlsx",
+      "master_sha256": "26a1eed130be7be16621597eab028fe615871809f14fa339ff2bb84c3e1fc5e5",
+      "source_json_sha256": "499f369a64d72945470a743d21923f8190a9a16b4a098562987f613999445356",
+      "generated_at_utc": "2026-12-08T12:53:55Z",
+      "original_title": "Digital Education Hub and Teaching and Learning Center and integrated experience of “Sapienza” University of Rome",
+      "original_citation": "Barbato, E., Faccini, R., Punzi, A., Secci, D., Spinelli, E., Tatti, S., & Vantaggi, B. (2026). Digital Education Hub and Teaching and Learning Center and integrated experience of “Sapienza” University of Rome. Excellence and Innovation in Learning and Teaching - Open Access , (1). https://doi.org/10.3280/exioa1-2026oa23991",
+      "title_language": "en",
+      "notes": "2026: metadati dal JSON originale; date e pagine verificate nei PDF (pagine fisiche 1–2 e sequenza marginale). Volume 11 inferito dalla serie annuale; fascicolo da censimento. Vedere Conflitti e registro EILT_2026_verificato.json.",
+      "bilingual_provenance": "{\"Titolo EN\":\"JSON originale: article/title/descriptions/subjects\",\"Abstract EN\":\"JSON originale: article/title/descriptions/subjects\",\"Keywords EN\":\"JSON originale: article/title/descriptions/subjects\",\"Abstract IT\":\"PDF originale p.1: Riassunto / Parole chiave\",\"Keywords IT\":\"PDF originale p.1: Riassunto / Parole chiave\"}",
+      "source_validation": {
+        "openaire_profile": {
+          "schema_loaded": true,
+          "schema_profile_name": "OpenAIRE Guidelines for Literature Repository Managers v4.0.0",
+          "missing_mandatory": [],
+          "compatibility_notes": [],
+          "notes": [
+            "Validation is limited to high-confidence mandatory field presence checks and export-profile compatibility checks.",
+            "The JSON may retain richer internal data outside the direct OpenAIRE export slice."
+          ]
+        },
+        "internal_output_schema": {
+          "schema_loaded": true,
+          "validator_available": true,
+          "valid": true,
+          "errors": [],
+          "schema_title": "SEA OJS/OpenAIRE extractor output profile v2.0",
+          "notes": []
+        }
+      },
+      "policy": "Reviewed Excel fields override extracted fields, including empty optional fields. Raw extraction evidence and earlier resolution logs are historical, not current validation."
+    }
+  },
+  "validation": {
+    "openaire_profile": {
+      "schema_loaded": false,
+      "notes": [
+        "Historical source validation retained in internal.ben_migration_v3; no fresh OpenAIRE validation claimed."
+      ]
+    },
+    "internal_output_schema": {
+      "schema_loaded": true,
+      "validator_available": true,
+      "valid": true,
+      "errors": [],
+      "schema_title": "SEA OJS/OpenAIRE extractor output profile v2.0",
+      "notes": [
+        "Validated during BEN migration against bundled schema v2."
+      ]
+    }
+  },
+  "unmapped": {
+    "raw_meta_snapshot": {
+      "citation_journal_title": [
+        "Excellence and Innovation in Learning and Teaching - Open Access"
+      ],
+      "citation_journal_abbrev": [
+        "EXIOA"
+      ],
+      "citation_issn": [
+        "2499-507X"
+      ],
+      "citation_author": [
+        "Ersilia Barbato",
+        "Riccardo Faccini",
+        "Arianna Punzi",
+        "Daniela Secci",
+        "Emidio Spinelli",
+        "Silvia Tatti",
+        "Barbara Vantaggi"
+      ],
+      "citation_author_institution": [
+        "Sapienza University of Rome",
+        "Sapienza University of Rome",
+        "Sapienza University of Rome",
+        "Sapienza University of Rome",
+        "Sapienza University of Rome",
+        "Sapienza University of Rome",
+        "Sapienza University of Rome"
+      ],
+      "citation_author_orcid": [],
+      "citation_title": [
+        "Digital Education Hub and Teaching and Learning Center and integrated experience of “Sapienza” University of Rome"
+      ],
+      "citation_language": [
+        "en"
+      ],
+      "citation_date": [
+        "2026/11/04"
+      ],
+      "citation_volume": [],
+      "citation_issue": [
+        "1"
+      ],
+      "citation_doi": [
+        "10.3280/exioa1-2026oa23991"
+      ],
+      "citation_abstract_html_url": [
+        "https://journals.francoangeli.it/index.php/exioa/article/view/23991"
+      ],
+      "citation_keywords": [
+        "digital education",
+        "teaching and learning center",
+        "faculty development",
+        "educational innovation",
+        "life-long-learning"
+      ],
+      "citation_pdf_url": [
+        "https://journals.francoangeli.it/index.php/exioa/article/download/23991/4620"
+      ],
+      "citation_reference_count": 6,
+      "DC.Date.created": [
+        "2026-11-04"
+      ],
+      "DC.Date.dateSubmitted": [
+        "2026-10-13"
+      ],
+      "DC.Date.issued": [
+        "2026-11-04"
+      ],
+      "DC.Date.modified": [
+        "2026-11-04"
+      ],
+      "DC.Description_count": 2,
+      "DC.Format": [
+        "application/pdf"
+      ],
+      "DC.Identifier": [
+        "23991"
+      ],
+      "DC.Identifier.DOI": [
+        "10.3280/exioa1-2026oa23991"
+      ],
+      "DC.Identifier.URI": [
+        "https://journals.francoangeli.it/index.php/exioa/article/view/23991"
+      ],
+      "DC.Language": [
+        "en"
+      ],
+      "DC.Rights": [
+        "Copyright (c) 2026 Excellence and Innovation in Learning and Teaching - Open Access",
+        ""
+      ],
+      "DC.Source": [
+        "Excellence and Innovation in Learning and Teaching - Open Access"
+      ],
+      "DC.Source.ISSN": [
+        "2499-507X"
+      ],
+      "DC.Source.Volume": [],
+      "DC.Source.Issue": [
+        "1"
+      ],
+      "DC.Subject_count": 5,
+      "DC.Title": [
+        "Digital Education Hub and Teaching and Learning Center and integrated experience of “Sapienza” University of Rome"
+      ],
+      "DC.Title.Alternative": [
+        "Digital Education Hub and Teaching and Learning Center and integrated experience of “Sapienza” University of Rome"
+      ],
+      "DC.Type": [
+        "Text.Serial.Journal"
+      ],
+      "DC.Type.articleType": [
+        "Rethinking the University in the Age of Artificial Intelligence a cura di Marina De Rossi, Ettore Bolisani, Carlo Mariconda"
+      ]
+    },
+    "creator_raw": {
+      "citation_author": [
+        "Ersilia Barbato",
+        "Riccardo Faccini",
+        "Arianna Punzi",
+        "Daniela Secci",
+        "Emidio Spinelli",
+        "Silvia Tatti",
+        "Barbara Vantaggi"
+      ],
+      "citation_author_institution": [
+        "Sapienza University of Rome",
+        "Sapienza University of Rome",
+        "Sapienza University of Rome",
+        "Sapienza University of Rome",
+        "Sapienza University of Rome",
+        "Sapienza University of Rome",
+        "Sapienza University of Rome"
+      ],
+      "citation_author_orcid": [],
+      "DC.Creator.PersonalName": [
+        "Ersilia Barbato",
+        "Riccardo Faccini",
+        "Arianna Punzi",
+        "Daniela Secci",
+        "Emidio Spinelli",
+        "Silvia Tatti",
+        "Barbara Vantaggi"
+      ]
+    },
+    "description_raw": {
+      "DC.Description": [
+        {
+          "content": "Sapienza University of Rome has developed an integrated model for educational innovation that combines faculty development with digital transformation through the Teaching and Learning Center and the Digital Education Hub ALMA. Designed to address the needs of a large and diverse academic community, the initiative promotes student-centered teaching by combining professional development, institutional coordination, and advanced digital technologies. AI-based tutors, remote laboratories, immersive learning environments, MOOCs, and collaborative platforms support innovative teaching practices while fostering accessibility, lifelong learning, and interdisciplinary collaboration. The experience demonstrates how coordinated governance and technological infrastructures can drive sustainable innovation and strengthen the quality of higher education.",
+          "attrs": {
+            "name": "DC.Description",
+            "xml:lang": "en",
+            "content": "Sapienza University of Rome has developed an integrated model for educational innovation that combines faculty development with digital transformation through the Teaching and Learning Center and the Digital Education Hub ALMA. Designed to address the needs of a large and diverse academic community, the initiative promotes student-centered teaching by combining professional development, institutional coordination, and advanced digital technologies. AI-based tutors, remote laboratories, immersive learning environments, MOOCs, and collaborative platforms support innovative teaching practices while fostering accessibility, lifelong learning, and interdisciplinary collaboration. The experience demonstrates how coordinated governance and technological infrastructures can drive sustainable innovation and strengthen the quality of higher education."
+          }
+        },
+        {
+          "content": "Sapienza University of Rome has developed an integrated model for educational innovation that combines faculty development with digital transformation through the Teaching and Learning Center and the Digital Education Hub ALMA. Designed to address the needs of a large and diverse academic community, the initiative promotes student-centered teaching by combining professional development, institutional coordination, and advanced digital technologies. AI-based tutors, remote laboratories, immersive learning environments, MOOCs, and collaborative platforms support innovative teaching practices while fostering accessibility, lifelong learning, and interdisciplinary collaboration. The experience demonstrates how coordinated governance and technological infrastructures can drive sustainable innovation and strengthen the quality of higher education.",
+          "attrs": {
+            "name": "DC.Description",
+            "xml:lang": "it",
+            "content": "Sapienza University of Rome has developed an integrated model for educational innovation that combines faculty development with digital transformation through the Teaching and Learning Center and the Digital Education Hub ALMA. Designed to address the needs of a large and diverse academic community, the initiative promotes student-centered teaching by combining professional development, institutional coordination, and advanced digital technologies. AI-based tutors, remote laboratories, immersive learning environments, MOOCs, and collaborative platforms support innovative teaching practices while fostering accessibility, lifelong learning, and interdisciplinary collaboration. The experience demonstrates how coordinated governance and technological infrastructures can drive sustainable innovation and strengthen the quality of higher education."
+          }
+        }
+      ],
+      "citation_abstract": null
+    },
+    "subject_raw": {
+      "citation_keywords": [
+        {
+          "content": "digital education",
+          "attrs": {
+            "name": "citation_keywords",
+            "xml:lang": "it",
+            "content": "digital education"
+          }
+        },
+        {
+          "content": "teaching and learning center",
+          "attrs": {
+            "name": "citation_keywords",
+            "xml:lang": "it",
+            "content": "teaching and learning center"
+          }
+        },
+        {
+          "content": "faculty development",
+          "attrs": {
+            "name": "citation_keywords",
+            "xml:lang": "it",
+            "content": "faculty development"
+          }
+        },
+        {
+          "content": "educational innovation",
+          "attrs": {
+            "name": "citation_keywords",
+            "xml:lang": "it",
+            "content": "educational innovation"
+          }
+        },
+        {
+          "content": "life-long-learning",
+          "attrs": {
+            "name": "citation_keywords",
+            "xml:lang": "it",
+            "content": "life-long-learning"
+          }
+        }
+      ],
+      "DC.Subject": []
+    },
+    "file_raw": {
+      "items": [
+        {
+          "url": "https://journals.francoangeli.it/index.php/exioa/article/download/23991/4620",
+          "mimeType": "application/pdf",
+          "accessRightsURI": "http://purl.org/coar/access_right/c_abf2",
+          "objectType": "fulltext",
+          "source": "meta:citation_pdf_url"
+        }
+      ],
+      "raw_pdf_url": "https://journals.francoangeli.it/index.php/exioa/article/download/23991/4620",
+      "raw_dom_pdf_url": "https://journals.francoangeli.it/index.php/exioa/article/view/23991/4620",
+      "viewer_url": "https://journals.francoangeli.it/index.php/exioa/article/view/23991/4620",
+      "effective_download_url": "https://journals.francoangeli.it/index.php/exioa/article/download/23991/4620",
+      "raw_dc_format": "application/pdf",
+      "effective_source": "meta:citation_pdf_url"
+    },
+    "pdf_editorial_dates": {
+      "submitted_pdf": null,
+      "accepted_pdf": null,
+      "copyright_holder_pdf": "FrancoAngeli",
+      "copyright_year_pdf": null,
+      "license_url_pdf": "http://creativecommons.org",
+      "embedded_metadata": {
+        "title": null,
+        "author": null,
+        "subject": null,
+        "creator": "Adobe InDesign CS6 (Macintosh)",
+        "producer": "Adobe PDF Library 10.0.1",
+        "keywords": null,
+        "creation_date": "2026-11-04",
+        "mod_date": "2026-11-04"
+      },
+      "front_text_excerpt": "Excellence and Innovation in Learning and Teaching (ISSNe 2499-507X), 2026, 1 Special Issue Doi: 10.3280/exioa1-2026oa23991 Digital Education Hub and Teaching and Learning Center and integrated experience of “Sapienza” University of Rome Ersilia Barbato, Riccardo Faccini, Arianna Punzi, Daniela Secci, Emidio Spinelli, Silvia Tatti, Barbara Vantaggi* Riassunto L’Università Sapienza di Roma ha sviluppato un modello integrato di innovazione didattica che coniuga la form azione del personale docente con la trasformazione digitale attraverso il Teaching and Learning Center e il Digital Education Hub ALMA. Pensata per risponde re alle esigenze di una comunità accademica ampia e diversificata, l’iniziativa promuove una didattica centrata sullo studente, mediante sviluppo professionale, coordinamento istituzionale e tecnologie digitali avanzate. Tutor basati sull’intelligenza artificiale, laboratori remoti, ambienti immersivi, MOOC e piattaforme collaborative sostengono pratiche didattiche innovative, favorendo al contempo accessibilità, apprendimento permanente e collaborazi one interdisciplinare. L’esperienza dimostra come una governance coordinata e adeguate infrastrutture tecnologiche possano promuovere un’innovazione sostenibile e rafforzare la qualità dell’istruzione superiore. Parole chiave: educazione digitale, teaching and learning center, formazione personale docente, formazione continua, innovazione didattica. Abstract Sapienza University of Rome has developed an integrated model for educational innovation that combines faculty development with digital transformation through the Teaching and Learning Center and the Digital Education Hub ALMA. Designed to address the needs of a large and diverse academic community, the initiative prom otes student-centered teaching by * Sapienza University of Rome. Copyright © FrancoAngeli This work is released under Creative Commons Attribution - Non-Commercial – No Derivatives License. For terms and conditions of usage please see: http://creativecommons.org",
+      "source": "C:\\dev\\SCRAPER\\EILT_2026_acquisizione\\tentativi\\23991\\20261207_192632_7bc67418\\output\\2499-507X\\23991\\2499-507X_23991.pdf",
+      "error": null
+    },
+    "page_rights": {
+      "copyright_holder_page": "Excellence and Innovation in Learning and Teaching - Open Access",
+      "copyright_year_page": 2026,
+      "raw_dc_rights": [
+        "Copyright (c) 2026 Excellence and Innovation in Learning and Teaching - Open Access"
+      ]
+    },
+    "resolution_log": {
+      "title": {
+        "field": "title",
+        "page_value": "Digital Education Hub and Teaching and Learning Center and integrated experience of “Sapienza” University of Rome",
+        "pdf_value": null,
+        "chosen_value": "Digital Education Hub and Teaching and Learning Center and integrated experience of “Sapienza” University of Rome",
+        "chosen_source": "page",
+        "discrepancy": true,
+        "ai_reason": "PDF non offre un valore utilizzabile.",
+        "confidence": 0.95,
+        "controversial": false
+      },
+      "submitted": {
+        "field": "submitted_date",
+        "page_value": "2026-10-13",
+        "pdf_value": null,
+        "chosen_value": "2026-10-13",
+        "chosen_source": "page",
+        "discrepancy": true,
+        "ai_reason": "PDF non offre un valore utilizzabile.",
+        "confidence": 0.95,
+        "controversial": false
+      },
+      "accepted": {
+        "field": "accepted_date",
+        "page_value": null,
+        "pdf_value": null,
+        "chosen_value": null,
+        "chosen_source": "none",
+        "discrepancy": false,
+        "ai_reason": "Valore assente in entrambe le fonti.",
+        "confidence": 1.0,
+        "controversial": false
+      },
+      "copyright_holder": {
+        "field": "copyright_holder",
+        "page_value": "Excellence and Innovation in Learning and Teaching - Open Access",
+        "pdf_value": "FrancoAngeli",
+        "chosen_value": "FrancoAngeli",
+        "chosen_source": "pdf",
+        "discrepancy": true,
+        "ai_reason": "Il copyright dichiarato in prima pagina PDF è normalmente più affidabile della landing page; valori tipo autori sono sospetti.",
+        "confidence": 0.97,
+        "controversial": false
+      },
+      "copyright_year": {
+        "field": "copyright_year",
+        "page_value": "2026",
+        "pdf_value": null,
+        "chosen_value": "2026",
+        "chosen_source": "page",
+        "discrepancy": true,
+        "ai_reason": "PDF non offre un valore utilizzabile.",
+        "confidence": 0.95,
+        "controversial": false
+      },
+      "license_url": {
+        "field": "license_url",
+        "page_value": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+        "pdf_value": "http://creativecommons.org",
+        "chosen_value": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+        "chosen_source": "page",
+        "discrepancy": true,
+        "ai_reason": "L'URL di licenza della landing page è in genere più pulito; il PDF aiuta solo se la pagina è vuota.",
+        "confidence": 0.9,
+        "controversial": false
+      }
+    },
+    "pdf_ai_resolution": null,
+    "raw_dc_rights": [
+      "Copyright (c) 2026 Excellence and Innovation in Learning and Teaching - Open Access"
+    ],
+    "tdm_notice": "FrancoAngeli - All rights for Text and Data Mining (TDM), AI training, and all similar technologies are reserved.",
+    "dc_context": {
+      "dc_type": "Text.Serial.Journal",
+      "dc_article_type": "Rethinking the University in the Age of Artificial Intelligence a cura di Marina De Rossi, Ettore Bolisani, Carlo Mariconda",
+      "meta_generator": "Open Journal Systems 3.3.0.16"
+    },
+    "html_title": "Digital Education Hub and Teaching and Learning Center and integrated experience of “Sapienza” University of Rome | Excellence and Innovation in Learning and Teaching - Open Access",
+    "warnings": [],
+    "warning_objects": [],
+    "ai_diagnostics": null,
+    "transport": {
+      "requested_url": "https://journals.francoangeli.it/index.php/exioa/article/view/23991",
+      "final_url": "https://journals.francoangeli.it/index.php/exioa/article/view/23991",
+      "http_status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "last_modified_header": null,
+      "etag_header": null,
+      "retrieved_at_utc": "2026-12-07T18:26:33Z"
+    },
+    "schema_profile_name": "OpenAIRE Guidelines for Literature Repository Managers v4.0.0",
+    "internal_schema_title": "SEA OJS/OpenAIRE extractor output profile v2.0",
+    "locale_sweep": {
+      "enabled": true,
+      "generated_at_utc": "2026-12-07T18:26:34Z",
+      "variants": [
+        {
+          "locale": "en_US",
+          "lang": "en",
+          "status": "ok",
+          "set_locale_url": "https://journals.francoangeli.it/index.php/exioa/user/setLocale/en_US?source=%2Findex.php%2Fexioa%2Farticle%2Fview%2F23991",
+          "final_url": "https://journals.francoangeli.it/index.php/exioa/article/view/23991",
+          "added_titles": 0,
+          "added_descriptions": 0,
+          "added_subjects": 5,
+          "raw_counts": {
+            "title_variants": 1,
+            "descriptions": 1,
+            "subjects": 5
+          }
+        },
+        {
+          "locale": "it_IT",
+          "lang": "it",
+          "status": "ok",
+          "set_locale_url": "https://journals.francoangeli.it/index.php/exioa/user/setLocale/it_IT?source=%2Findex.php%2Fexioa%2Farticle%2Fview%2F23991",
+          "final_url": "https://journals.francoangeli.it/index.php/exioa/article/view/23991",
+          "added_titles": 1,
+          "added_descriptions": 1,
+          "added_subjects": 0,
+          "raw_counts": {
+            "title_variants": 1,
+            "descriptions": 1,
+            "subjects": 5
+          }
+        }
+      ],
+      "policy": "Localized OJS pages are harvested through /user/setLocale links. Literal fields from localized pages are added as candidates for titles, descriptions, and subjects; hard bibliographic fields are not overwritten by locale sweep."
+    },
+    "pdf_compare_temp_path": "C:\\dev\\SCRAPER\\EILT_2026_acquisizione\\tentativi\\23991\\20261207_192632_7bc67418\\temp\\2499-507X\\23991\\2499-507X_23991.pdf_compare.json",
+    "pdf_first_page_merge": {
+      "generated_at_utc": "2026-12-07T18:26:35Z",
+      "source_pdf_path": "C:\\dev\\SCRAPER\\EILT_2026_acquisizione\\tentativi\\23991\\20261207_192632_7bc67418\\output\\2499-507X\\23991\\2499-507X_23991.pdf",
+      "mode": "rule_based_pdf_merge",
+      "page_candidates": {
+        "title": "Digital Education Hub and Teaching and Learning Center and integrated experience of “Sapienza” University of Rome",
+        "submitted_date": "2026-10-13",
+        "accepted_date": null,
+        "copyright_holder": "Excellence and Innovation in Learning and Teaching - Open Access",
+        "copyright_year": "2026",
+        "license_url": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+        "publisher": "FrancoAngeli.it",
+        "journal_title": "Excellence and Innovation in Learning and Teaching - Open Access",
+        "resource_language": "en",
+        "creator_names": [
+          "Ersilia Barbato",
+          "Riccardo Faccini",
+          "Arianna Punzi",
+          "Daniela Secci",
+          "Emidio Spinelli",
+          "Silvia Tatti",
+          "Barbara Vantaggi"
+        ]
+      },
+      "pdf_first_page": {
+        "pdf_path": "C:\\dev\\SCRAPER\\EILT_2026_acquisizione\\tentativi\\23991\\20261207_192632_7bc67418\\output\\2499-507X\\23991\\2499-507X_23991.pdf",
+        "generated_at_utc": "2026-12-07T18:26:35Z",
+        "reader_available": true,
+        "embedded_metadata": {
+          "title": null,
+          "author": null,
+          "subject": null,
+          "creator": "Adobe InDesign CS6 (Macintosh)",
+          "producer": "Adobe PDF Library 10.0.1",
+          "keywords": null,
+          "creation_date": "2026-11-04",
+          "mod_date": "2026-11-04"
+        },
+        "front_text_excerpt": "Excellence and Innovation in Learning and Teaching (ISSNe 2499-507X), 2026, 1 Special Issue Doi: 10.3280/exioa1-2026oa23991 Digital Education Hub and Teaching and Learning Center and integrated experience of “Sapienza” University of Rome Ersilia Barbato, Riccardo Faccini, Arianna Punzi, Daniela Secci, Emidio Spinelli, Silvia Tatti, Barbara Vantaggi* Riassunto L’Università Sapienza di Roma ha sviluppato un modello integrato di innovazione didattica che coniuga la form azione del personale docente con la trasformazione digitale attraverso il Teaching and Learning Center e il Digital Education Hub ALMA. Pensata per risponde re alle esigenze di una comunità accademica ampia e diversificata, l’iniziativa promuove una didattica centrata sullo studente, mediante sviluppo professionale, coordinamento istituzionale e tecnologie digitali avanzate. Tutor basati sull’intelligenza artificiale, laboratori remoti, ambienti immersivi, MOOC e piattaforme collaborative sostengono pratiche didattiche innovative, favorendo al contempo accessibilità, apprendimento permanente e collaborazi one interdisciplinare. L’esperienza dimostra come una governance coordinata e adeguate infrastrutture tecnologiche possano promuovere un’innovazione sostenibile e rafforzare la qualità dell’istruzione superiore. Parole chiave: educazione digitale, teaching and learning center, formazione personale docente, formazione continua, innovazione didattica. Abstract Sapienza University of Rome has developed an integrated model for educational innovation that combines faculty development with digital transformation through the Teaching and Learning Center and the Digital Education Hub ALMA. Designed to address the needs of a large and diverse academic community, the initiative prom otes student-centered teaching by * Sapienza University of Rome. Copyright © FrancoAngeli This work is released under Creative Commons Attribution - Non-Commercial – No Derivatives License. For terms and conditions of usage please see: http://creativecommons.org",
+        "body_language_sample_page": 3,
+        "body_text_excerpt": "50 communication tools like a website and a bi-weekly newsletter to create a community. Sapienza’s Faculty Development relies on a dual-track approach: - Newly Hired Researchers (RTDb/RTT): A mandatory, certified two-year pathway managed by a Working Group separated from TLC (QUID). Year one focuses on active learning, observational internships, and course redesign. Year two targets qualitative innovation and syllabus planning. - In-Service Faculty: aimed at minimizing innovation barriers by providing access to technologies, mentoring, and resources. Implementation utilizes a distributed network strategy linking the TLC, central administrative offices, and educational structures. A Commission for Innovative Teaching ‒ comprising experts and departmental delegates ‒ coordinates these actions. Experts handle specialized training and web resources, while delegates communicate lo cal disciplinary needs back to the TLC and disseminate innovative practices within their own departments. Educational Innovation and Technologies Whilst therefore setting up the structure to diffuse the culture for innovative didactics throughout the university, the participation in the Digital Education Hub – ALMA (Alma, 2025) project has given a powerful boost to the identification and implementation of novel didactical technologies. In particular Sapienza has significantly upgraded its digital infrastructure by developing: - Platforms & Multimedia: Launched the IDEA Moodle platform (Sapienza, 2025) open outside Sapienza and upgraded the Audiovisual Laboratory (LABS) to produce high-quality MOOCs and micro-credentials. The LABS is equipped with Reflect Media™ green screen technology and LED-wall- based virtual production set designed to integrate live-action footage, motion graphics, and digital visual effects. This system enables a level of integration between live-action footag e and virtual imagery. The LABS allows professors to record high-defin ition visual content, demonstrations, and simulated environments. The soft ware HeyGen is used in production studios for automatic audio translation featuring instructor voice. - Immersive Teaching: five labs were equipped with headsets and haptic sensors. Skills were developed to cr eate educational environments and games for teaching. Exploring the interior of a hemoglobin molecule, operating a minimally invasive surgery robot, managing a financial intermediary crisis, or setting up a successful exhibition ‒ all within immersive, gamified environments using virtual reality headsets and haptic Copyright © FrancoAngeli This work is released under Creative Commons Attribution - Non-Commercial – No Derivatives License. For terms and conditions of usage please see: http://creativecommons.org",
+        "body_language_guess": "en",
+        "regex_candidates": {
+          "title": null,
+          "submitted_date": null,
+          "accepted_date": null,
+          "copyright_holder": "FrancoAngeli",
+          "copyright_year": null,
+          "license_url": "http://creativecommons.org"
+        },
+        "error": null
+      },
+      "pdf_fields": {
+        "title": {
+          "value": null,
+          "confidence": 0.0,
+          "evidence": null,
+          "well_formed": false,
+          "use_allowed": false
+        },
+        "submitted_date": {
+          "value": null,
+          "confidence": 0.0,
+          "evidence": null
+        },
+        "accepted_date": {
+          "value": null,
+          "confidence": 0.0,
+          "evidence": null
+        },
+        "copyright_holder": {
+          "value": "FrancoAngeli",
+          "confidence": 0.97,
+          "evidence": null
+        },
+        "copyright_year": {
+          "value": null,
+          "confidence": 0.0,
+          "evidence": null
+        },
+        "license_url": {
+          "value": "http://creativecommons.org",
+          "confidence": 0.9,
+          "evidence": null
+        }
+      },
+      "comparisons": {
+        "title": {
+          "page_value": "Digital Education Hub and Teaching and Learning Center and integrated experience of “Sapienza” University of Rome",
+          "pdf_value": null,
+          "preferred_source": "page",
+          "chosen_value": "Digital Education Hub and Teaching and Learning Center and integrated experience of “Sapienza” University of Rome",
+          "confidence": 0.95,
+          "controversial": false,
+          "reason": "PDF non offre un valore utilizzabile."
+        },
+        "submitted_date": {
+          "page_value": "2026-10-13",
+          "pdf_value": null,
+          "preferred_source": "page",
+          "chosen_value": "2026-10-13",
+          "confidence": 0.95,
+          "controversial": false,
+          "reason": "PDF non offre un valore utilizzabile."
+        },
+        "accepted_date": {
+          "page_value": null,
+          "pdf_value": null,
+          "preferred_source": "none",
+          "chosen_value": null,
+          "confidence": 1.0,
+          "controversial": false,
+          "reason": "Valore assente in entrambe le fonti."
+        },
+        "copyright_holder": {
+          "page_value": "Excellence and Innovation in Learning and Teaching - Open Access",
+          "pdf_value": "FrancoAngeli",
+          "preferred_source": "pdf",
+          "chosen_value": "FrancoAngeli",
+          "confidence": 0.97,
+          "controversial": false,
+          "reason": "Il copyright dichiarato in prima pagina PDF è normalmente più affidabile della landing page; valori tipo autori sono sospetti."
+        },
+        "copyright_year": {
+          "page_value": "2026",
+          "pdf_value": null,
+          "preferred_source": "page",
+          "chosen_value": "2026",
+          "confidence": 0.95,
+          "controversial": false,
+          "reason": "PDF non offre un valore utilizzabile."
+        },
+        "license_url": {
+          "page_value": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+          "pdf_value": "http://creativecommons.org",
+          "preferred_source": "page",
+          "chosen_value": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+          "confidence": 0.9,
+          "controversial": false,
+          "reason": "L'URL di licenza della landing page è in genere più pulito; il PDF aiuta solo se la pagina è vuota."
+        }
+      },
+      "ai_raw": null
+    },
+    "conflict_log_temp_path": "C:\\dev\\SCRAPER\\EILT_2026_acquisizione\\tentativi\\23991\\20261207_192632_7bc67418\\temp\\2499-507X\\23991\\2499-507X_23991.conflicts.json",
+    "locale_quality": {
+      "canonical_language_hint": {
+        "value": "en",
+        "source": "pdf:body_language_guess",
+        "hints": {
+          "pdf_body_language": "en",
+          "article_language": "en",
+          "internal_resource_language": "en",
+          "description_language_guess": "en"
+        }
+      },
+      "resource_language_normalisation": {
+        "original_article_language": "en",
+        "original_internal_language": "en",
+        "chosen_language": "en",
+        "chosen_source": "pdf:body_language_guess",
+        "note": "Resource language normalised after comparing metadata, literal content, and PDF/body-language hints."
+      },
+      "false_multilingual_literals_removed": {
+        "title_variants": [
+          {
+            "field": "title_variants",
+            "reason": "exact_duplicate_cross_language",
+            "dropped_lang": "it",
+            "kept_lang": "en",
+            "value_preview": "Digital Education Hub and Teaching and Learning Center and integrated experience of “Sapienza” University of Rome",
+            "dropped_source": "locale:it_IT:meta:citation_title",
+            "kept_source": "meta:citation_title"
+          }
+        ],
+        "descriptions": [
+          {
+            "field": "descriptions",
+            "reason": "exact_duplicate_cross_language",
+            "dropped_lang": "it",
+            "kept_lang": "en",
+            "value_preview": "Sapienza University of Rome has developed an integrated model for educational innovation that combines faculty development with digital transformation through t",
+            "dropped_source": "locale:it_IT:meta:DC.Description",
+            "kept_source": "meta:DC.Description"
+          }
+        ],
+        "subjects": [
+          {
+            "field": "subjects",
+            "reason": "identical_keyword_set_cross_language",
+            "dropped_lang": "it",
+            "kept_lang": "en",
+            "values": [
+              "digital education",
+              "teaching and learning center",
+              "faculty development",
+              "educational innovation",
+              "life-long-learning"
+            ]
+          }
+        ]
+      }
+    }
+  }
+}

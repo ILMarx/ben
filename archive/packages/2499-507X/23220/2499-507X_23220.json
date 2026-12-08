@@ -1,0 +1,967 @@
+{
+  "source_url": "https://journals.francoangeli.it/index.php/exioa/article/view/23220",
+  "scraped_at_utc": "2026-12-07T18:25:57Z",
+  "fetched_at_utc": "2026-12-07T18:25:57Z",
+  "source_mode": "live_url",
+  "source_html_sha256": "b923cbc558ca2280cdf8bf508bf8b79b7d1f718249b4531328f6f2782cb9b83a",
+  "extractor_version": "0.7.9",
+  "strategy": {
+    "mode": "metadata-first, deterministic, OpenAIRE-aligned export plus richer internal JSON",
+    "priority": [
+      "citation_* meta",
+      "DC.* meta",
+      "visible DOM fallback",
+      "explicit null/[]"
+    ],
+    "title_policy": "Single export title only. Multilingual or alternative titles are preserved in internal.title_variants.",
+    "language_policy": "dc:language is treated as the resource language. Multilingual metadata literal languages are tracked separately in internal.metadata_languages.",
+    "dates_policy": "Export dates are limited to Accepted, Available, Issued. Available falls back to Issued when absent. Submitted, Created and Modified stay in internal.internal_dates.",
+    "alternate_identifier_policy": "Internal article IDs are not exported as OpenAIRE alternateIdentifiers; they are preserved only in internal.article_ID/object_ID.",
+    "description_policy": "Preserve multilingual DC.Description entries when present.",
+    "files_policy": "citation_pdf_url is preferred for oaire:file/fulltext extraction; viewer URLs are deterministically converted to download URLs for internal PDF assets and local PDF saving.",
+    "references_policy": "All citation_reference values are preserved as supplemental data; no promotion to OpenAIRE relatedIdentifier.",
+    "warning_diagnostics_policy": "If enabled, warnings can trigger an advisory OpenAI call with automatic second attempt and user-controlled further retry loop; AI output is supplemental and never mutates extracted metadata automatically."
+  },
+  "article": {
+    "title": {
+      "datacite:title": "Self-Assessment in Higher Education: Students’ Experience, Perceived Usefulness, and Support Needs",
+      "titleType": null,
+      "source": "EILT_Master_migrazione_SEMPLIFICATO.xlsx"
+    },
+    "creators": [
+      {
+        "sequence": 1,
+        "creatorName": "Marta Salvucci",
+        "nameType": "Personal",
+        "givenName": "Marta",
+        "familyName": "Salvucci",
+        "nameIdentifiers": [],
+        "affiliations": [
+          "University of Urbino, Italy"
+        ],
+        "source": "meta:citation_author(+citation_author_institution/+citation_author_orcid)"
+      }
+    ],
+    "contributors": [],
+    "fundingReferences": [],
+    "alternateIdentifiers": [
+      {
+        "value": "https://journals.francoangeli.it/index.php/exioa/article/view/23220",
+        "alternateIdentifierType": "URL",
+        "source": "meta:citation_abstract_html_url"
+      }
+    ],
+    "relatedIdentifiers": [],
+    "dates": [
+      {
+        "value": "2026-07-21",
+        "dateType": "Available",
+        "source": "EILT_Master_migrazione_SEMPLIFICATO.xlsx"
+      },
+      {
+        "value": "2026-07-21",
+        "dateType": "Issued",
+        "source": "EILT_Master_migrazione_SEMPLIFICATO.xlsx"
+      },
+      {
+        "value": "2026-06-24",
+        "dateType": "Accepted",
+        "source": "EILT_Master_migrazione_SEMPLIFICATO.xlsx"
+      }
+    ],
+    "datesByType": {
+      "Available": "2026-07-21",
+      "Issued": "2026-07-21",
+      "Accepted": "2026-06-24"
+    },
+    "language": {
+      "value": "en",
+      "source": "EILT_Master_migrazione_SEMPLIFICATO.xlsx"
+    },
+    "publisher": {
+      "value": "FrancoAngeli.it",
+      "source": "dom:#customblock-publisher"
+    },
+    "resourceType": {
+      "value": "journal article",
+      "resourceTypeGeneral": "literature",
+      "uri": "http://purl.org/coar/resource_type/c_6501",
+      "source": "meta:DC.Type",
+      "local_article_type": "Saggi e ricerche"
+    },
+    "descriptions": [
+      {
+        "value": "This study explores the role of self-assessment in higher education, with particular attention to its pedagogical value and students’ perceptions within the university context. Grounded in the post-Bologna Process reforms, self-assessment is conceptualized as a formative and metacognitive practice that fosters learners’ awareness, autonomy, and responsibility in their learning processes. It is framed not merely as a technical procedure but as a complex educational competence involving cognitive, reflective, and identity-related dimensions. The research adopts a descriptive quantitative approach based on a survey combining dichotomous and Likert-type items administered at the University of Urbino during the 2024-2025 academic year. A total of 1,030 student responses were analyzed through descriptive statistics focusing on three dimensions: prior experience with self-assessment, perceived usefulness, and the need for supporting tools. Results show moderate and uneven levels of experience across age groups, without significant developmental patterns. In contrast, perceptions of usefulness are consistently high, exceeding 80% in all groups, alongside a strong demand for structured guidance tools. Findings highlight a misalignment between limited exposure to self-assessment practices and students’ strong recognition of their educational value. This pattern suggests that self-assessment is still not systematically integrated into university teaching, despite being widely perceived as beneficial. The study concludes that greater institutional integration of self-assessment, supported by clear criteria, teacher mediation, and structured tools, is essential to enhance student engagement, metacognitive development, and lifelong learning competencies.",
+        "lang": "en",
+        "source": "EILT_Master_migrazione_SEMPLIFICATO.xlsx"
+      }
+    ],
+    "format": {
+      "value": "application/pdf",
+      "source": "meta:DC.Format"
+    },
+    "resourceIdentifier": {
+      "value": "10.3280/exioa1-2026oa23220",
+      "identifierType": "DOI",
+      "source": "EILT_Master_migrazione_SEMPLIFICATO.xlsx"
+    },
+    "accessRights": {
+      "value": "open access",
+      "rightsURI": "http://purl.org/coar/access_right/c_abf2",
+      "source": "dom:copyrightModal"
+    },
+    "source": {
+      "journal_title": "Excellence and Innovation in Learning and Teaching",
+      "journal_title_raw": "Excellence and Innovation in Learning and Teaching - Open Access",
+      "journal_title_source": "meta:citation_journal_title",
+      "journal_abbrev": "EXIOA",
+      "issn": "2499-507X",
+      "uri": "https://journals.francoangeli.it/index.php/exioa",
+      "volume": "11",
+      "issue": "1",
+      "source_string": "Excellence and Innovation in Learning and Teaching - Open Access",
+      "source_string_source": "meta:citation_journal_title",
+      "issue_year": "2026",
+      "issue_title": "Formazione superiore per competenze digitali e trasversali: approcci innovativi",
+      "issue_designation": "1",
+      "is_special_issue": false
+    },
+    "subjects": [
+      {
+        "value": "Self-assessment",
+        "lang": "en",
+        "source": "EILT_Master_migrazione_SEMPLIFICATO.xlsx"
+      },
+      {
+        "value": "Higher education",
+        "lang": "en",
+        "source": "EILT_Master_migrazione_SEMPLIFICATO.xlsx"
+      },
+      {
+        "value": "Metacognition",
+        "lang": "en",
+        "source": "EILT_Master_migrazione_SEMPLIFICATO.xlsx"
+      },
+      {
+        "value": "Student autonomy",
+        "lang": "en",
+        "source": "EILT_Master_migrazione_SEMPLIFICATO.xlsx"
+      },
+      {
+        "value": "Formative assessment",
+        "lang": "en",
+        "source": "EILT_Master_migrazione_SEMPLIFICATO.xlsx"
+      }
+    ],
+    "licenseCondition": {
+      "value": "Creative Commons Attribution - Non-Commercial - No Derivatives 4.0 License (CC BY-NC-ND 4.0)",
+      "uri": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+      "source": "EILT_Master_migrazione_SEMPLIFICATO.xlsx"
+    },
+    "copyright": {
+      "holder": "FrancoAngeli",
+      "holder_source": "EILT_Master_migrazione_SEMPLIFICATO.xlsx",
+      "year": 2026,
+      "year_source": "EILT_Master_migrazione_SEMPLIFICATO.xlsx"
+    },
+    "coverage": null,
+    "size": null,
+    "geoLocation": [],
+    "resourceVersion": null,
+    "files": [
+      {
+        "url": "https://journals.francoangeli.it/index.php/exioa/article/download/23220/4348",
+        "mimeType": "application/pdf",
+        "accessRightsURI": "http://purl.org/coar/access_right/c_abf2",
+        "objectType": "fulltext",
+        "source": "EILT_Master_migrazione_SEMPLIFICATO.xlsx"
+      }
+    ],
+    "citation": {
+      "citationTitle": "Excellence and Innovation in Learning and Teaching",
+      "citationVolume": "11",
+      "citationIssue": "1",
+      "citationStartPage": "97",
+      "citationEndPage": "108",
+      "citationEdition": null,
+      "citationConferencePlace": null,
+      "citationConferenceDate": null,
+      "citationString": "Salvucci, M. (2026). Self-Assessment in Higher Education: Students’ Experience, Perceived Usefulness, and Support Needs. Excellence and Innovation in Learning and Teaching - Open Access , (1). https://doi.org/10.3280/exioa1-2026oa23220",
+      "articleTitleEcho": "Self-Assessment in Higher Education: Students’ Experience, Perceived Usefulness, and Support Needs"
+    },
+    "audience": null,
+    "references": {
+      "items": [
+        "Andrade H., & Du Y. (2007). Student responses to criteria-referenced self-assessment. Assessment & Evaluation in Higher Education, 32: 159-181. Doi: 10.1080/02602930600801928.",
+        "Asadoorian J. & Batty H. (2005). An evidence-based model of effective self-assessment for directing professional learning. Journal of Dental Education, 69(12): 1315-1323. Doi: 10.1002/j.0022-0337.2005.69.12.tb04030.x.",
+        "Blanche P. (1988). Self-assessment of foreign language competences: Implications for teachers and researchers. RELC Journal, 19(1): 75-93. Doi: 10.1177/003368828801900105.",
+        "Boud D. & Falchikov N. (1989). Quantitative studies of student self-assessment in higher education: A critical analysis of findings. Higher Education, 18(5): 529-549. Doi: 10.1007/bf00138746.",
+        "Boud D. (1995). Enhancing learning through self-assessment. London: Kogan Page.",
+        "Cardinet J. (1988). La maîtrise, communication réussie. In: Huberman M. (éd.). Assurer la réussite des apprentissages scolaires? Les propositions de la pédagogie de maîtrise. Paris & Neuchâtel: Delachaux & Niestlé.",
+        "Coggi C. (2005). Valutare gli studenti. Problemi teorici e prassi nella facoltà. In: Coggi C. (a cura di). Per migliorare la didattica universitaria (pp. 205-238). Lecce: Pensa Multimedia.",
+        "D’Ugo R. (2014). PraDISI: una scala di valutazione per la qualità della didattica delle scuole dell’infanzia italiane. RELAdEI. Revista Latinoamericana de Educación Infantil, 3(1): 157-168.",
+        "Doria B., & Grion V. (2020). Self-assessment in the university context: a systematic review. Form@re – Open Journal per la formazione in rete, 20(1): 78-92. Doi: 10.13128/form-8247.",
+        "Felisatti E. (2019). La valutazione all’Università: riflessioni dal passato e prospettive per il futuro. Giornale Italiano della Ricerca Educativa, 12: 15-28.",
+        "Harris M. (1997). Self-assessment of language learning in formal settings. English Language Teaching Journal, 51(1): 12-20. Doi: 10.1093/elt/51.1.12.",
+        "Leach L. (2012). Optional self-assessment: some tensions and dilemmas. Assessment and Evaluation in Higher Education, 37(2): 137-147. Doi: 10.1080/02602938.2010.515013.",
+        "Liang J. (2006, March). Overview of self-assessment in the second language writing classroom. Paper presented at the TESOL Convention, Tampa, FL.",
+        "Lipari D. (1995). Progettazione e valutazione nei processi formativi. Roma: Edizioni Lavoro.",
+        "Mariani L. (2013), Il ruolo dell’autovalutazione come competenza da costruire. Lingua e Nuova Didattica, XLII(2).",
+        "McNamee G., & Jie-Qi C. (2005). Dissolving the line between assessment and teaching. Educational Leadership, 63(3): 72-77.",
+        "Montalbetti K. (2025). Promuovere l’autovalutazione: dal setting formativo all’aula scolastica. Excellence and Innovation in Learning and Teaching, 1: 45-64. Doi: 10.3280/exioa1-2025oa20581.",
+        "Nicchia E., Parmigiani D., Murgia E., & Pario M. (2025). Formative assessment in Higher Education: supporting student learning through self-assessment and peer assessment. Italian Journal of Educational Research, S.I., 86­100. Doi: 10.7346/sird-1S2025-p86.",
+        "Nieminen J. H., & Boud D. (2024). Placing authenticity at the heart of student self-assessment: an integrative review. Teaching in Higher Education, 30(3): 640-662. Doi: 10.1080/13562517.2024.2367669.",
+        "Salvucci M., & Susta M. (2026). Divari percettivi tra docenti e studenti nei processi valutativi universitari. Pedagogia più Didattica, 12(1): 94-108. Doi: 10.14605/PD1212606.",
+        "Teh S.T. (2006). Implementing student self-assessment: Tools for learning and reflection. Paper presented at the 2006 College Teaching and Learning Conference, Clute Institute for Academic Research.",
+        "Trinchero R. (2020). Il ruolo dell’autovalutazione degli apprendimenti nella formazione universitaria. Spunti dalla ricerca sul campo. Form@re - Open Journal per la formazione in rete, 20(1): 93-114. Doi: 10.13128/form-8245.",
+        "Visceglia D. (2024). L’importanza del processo di autovalutazione nella scuola primaria. Riflessioni, strategie e strumenti. Personae, 3(1): 34-43.",
+        "Zohar A. (2004). Higher order thinking in science classrooms: Students’ learning and teachers' professional development. Dordrecht: Kluwer Academic Publishers."
+      ],
+      "count": 24,
+      "source": "meta:citation_reference"
+    }
+  },
+  "internal": {
+    "object_ID": "2499-507X_23220",
+    "article_ID": "23220",
+    "slug": "23220",
+    "journal_key": "2499-507X",
+    "raw_identifiers": {
+      "DC.Identifier": "23220",
+      "url_slug": "23220"
+    },
+    "resource_language": "en",
+    "title_variants": [
+      {
+        "value": "Self-Assessment in Higher Education: Students’ Experience, Perceived Usefulness, and Support Needs",
+        "lang": "en",
+        "role": "main",
+        "source": "EILT_Master_migrazione_SEMPLIFICATO.xlsx"
+      }
+    ],
+    "metadata_languages": {
+      "resource_language": "en",
+      "title_literal_languages": [
+        "en"
+      ],
+      "description_literal_languages": [
+        "en"
+      ],
+      "subject_literal_languages_raw": [
+        "en"
+      ],
+      "all_literal_languages": [
+        "en"
+      ]
+    },
+    "internal_dates": {
+      "submitted": "2026-04-15",
+      "accepted": "2026-06-24",
+      "created": "2026-07-21",
+      "modified": "2026-07-21",
+      "issued": "2026-07-21",
+      "available": "2026-07-21",
+      "submitted_page": "2026-07-06",
+      "submitted_pdf": null,
+      "accepted_page": null,
+      "accepted_pdf": null
+    },
+    "resolved_metadata": {
+      "title": {
+        "field": "title",
+        "page_value": "Self-Assessment in Higher Education: Students’ Experience, Perceived Usefulness, and Support Needs",
+        "pdf_value": null,
+        "chosen_value": "Self-Assessment in Higher Education: Students’ Experience, Perceived Usefulness, and Support Needs",
+        "chosen_source": "page",
+        "discrepancy": true,
+        "ai_reason": "PDF non offre un valore utilizzabile.",
+        "confidence": 0.95,
+        "controversial": false
+      },
+      "submitted": {
+        "field": "submitted_date",
+        "page_value": "2026-07-06",
+        "pdf_value": null,
+        "chosen_value": "2026-07-06",
+        "chosen_source": "page",
+        "discrepancy": true,
+        "ai_reason": "PDF non offre un valore utilizzabile.",
+        "confidence": 0.95,
+        "controversial": false
+      },
+      "accepted": {
+        "field": "accepted_date",
+        "page_value": null,
+        "pdf_value": null,
+        "chosen_value": null,
+        "chosen_source": "none",
+        "discrepancy": false,
+        "ai_reason": "Valore assente in entrambe le fonti.",
+        "confidence": 1.0,
+        "controversial": false
+      },
+      "copyright_holder": {
+        "field": "copyright_holder",
+        "page_value": "Excellence and Innovation in Learning and Teaching - Open Access",
+        "pdf_value": "FrancoAngeli",
+        "chosen_value": "FrancoAngeli",
+        "chosen_source": "pdf",
+        "discrepancy": true,
+        "ai_reason": "Il copyright dichiarato in prima pagina PDF è normalmente più affidabile della landing page; valori tipo autori sono sospetti.",
+        "confidence": 0.97,
+        "controversial": false
+      },
+      "copyright_year": {
+        "field": "copyright_year",
+        "page_value": "2026",
+        "pdf_value": null,
+        "chosen_value": "2026",
+        "chosen_source": "page",
+        "discrepancy": true,
+        "ai_reason": "PDF non offre un valore utilizzabile.",
+        "confidence": 0.95,
+        "controversial": false
+      },
+      "license_url": {
+        "field": "license_url",
+        "page_value": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+        "pdf_value": "http://creativecommons.org",
+        "chosen_value": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+        "chosen_source": "page",
+        "discrepancy": true,
+        "ai_reason": "L'URL di licenza della landing page è in genere più pulito; il PDF aiuta solo se la pagina è vuota.",
+        "confidence": 0.9,
+        "controversial": false
+      }
+    },
+    "pdf_assets": {
+      "viewer_url": "https://journals.francoangeli.it/index.php/exioa/article/view/23220/4348",
+      "effective_download_url": "https://journals.francoangeli.it/index.php/exioa/article/download/23220/4348",
+      "local_relative_path": "2499-507X_23220.pdf",
+      "saved": true,
+      "sha256": "47e50281bfa64094c32c31a494edc936f831f3adf5b0b7c0419e910458999673",
+      "mimeType": "application/pdf",
+      "http_status": 200,
+      "size_bytes": 730929,
+      "source": "meta:citation_pdf_url",
+      "error": null
+    },
+    "ben_editorial_issue": {
+      "year": "2026",
+      "volume": "11",
+      "issue": "1",
+      "ojs_issue_id": "1713",
+      "is_special_issue": false,
+      "issue_designation": "1",
+      "issue_id": "2026-v11-n1",
+      "issue_label": "Vol. 11, No. 1 (2026)",
+      "issue_title": "Formazione superiore per competenze digitali e trasversali: approcci innovativi",
+      "issue_url": "https://journals.francoangeli.it/index.php/exioa/issue/view/1713"
+    },
+    "ben_migration_v3": {
+      "master": "EILT_Master_migrazione_SEMPLIFICATO.xlsx",
+      "master_sha256": "26a1eed130be7be16621597eab028fe615871809f14fa339ff2bb84c3e1fc5e5",
+      "source_json_sha256": "400e360d7a231bedb3e20a398b02cb04090f4033c4a6b8a9373706a01a3d67c5",
+      "generated_at_utc": "2026-12-08T12:53:55Z",
+      "original_title": "Self-Assessment in Higher Education: Students’ Experience, Perceived Usefulness, and Support Needs",
+      "original_citation": "Salvucci, M. (2026). Self-Assessment in Higher Education: Students’ Experience, Perceived Usefulness, and Support Needs. Excellence and Innovation in Learning and Teaching - Open Access , (1). https://doi.org/10.3280/exioa1-2026oa23220",
+      "title_language": "en",
+      "notes": "2026: metadati dal JSON originale; date e pagine verificate nei PDF (pagine fisiche 1–2 e sequenza marginale). Volume 11 inferito dalla serie annuale; fascicolo da censimento. Vedere Conflitti e registro EILT_2026_verificato.json.",
+      "bilingual_provenance": "{\"Titolo EN\":\"JSON originale: article/title/descriptions/subjects\",\"Abstract EN\":\"JSON originale: article/title/descriptions/subjects\",\"Keywords EN\":\"JSON originale: article/title/descriptions/subjects\"}",
+      "source_validation": {
+        "openaire_profile": {
+          "schema_loaded": true,
+          "schema_profile_name": "OpenAIRE Guidelines for Literature Repository Managers v4.0.0",
+          "missing_mandatory": [],
+          "compatibility_notes": [],
+          "notes": [
+            "Validation is limited to high-confidence mandatory field presence checks and export-profile compatibility checks.",
+            "The JSON may retain richer internal data outside the direct OpenAIRE export slice."
+          ]
+        },
+        "internal_output_schema": {
+          "schema_loaded": true,
+          "validator_available": true,
+          "valid": true,
+          "errors": [],
+          "schema_title": "SEA OJS/OpenAIRE extractor output profile v2.0",
+          "notes": []
+        }
+      },
+      "policy": "Reviewed Excel fields override extracted fields, including empty optional fields. Raw extraction evidence and earlier resolution logs are historical, not current validation."
+    }
+  },
+  "validation": {
+    "openaire_profile": {
+      "schema_loaded": false,
+      "notes": [
+        "Historical source validation retained in internal.ben_migration_v3; no fresh OpenAIRE validation claimed."
+      ]
+    },
+    "internal_output_schema": {
+      "schema_loaded": true,
+      "validator_available": true,
+      "valid": true,
+      "errors": [],
+      "schema_title": "SEA OJS/OpenAIRE extractor output profile v2.0",
+      "notes": [
+        "Validated during BEN migration against bundled schema v2."
+      ]
+    }
+  },
+  "unmapped": {
+    "raw_meta_snapshot": {
+      "citation_journal_title": [
+        "Excellence and Innovation in Learning and Teaching - Open Access"
+      ],
+      "citation_journal_abbrev": [
+        "EXIOA"
+      ],
+      "citation_issn": [
+        "2499-507X"
+      ],
+      "citation_author": [
+        "Marta Salvucci"
+      ],
+      "citation_author_institution": [
+        "University of Urbino, Italy"
+      ],
+      "citation_author_orcid": [],
+      "citation_title": [
+        "Self-Assessment in Higher Education: Students’ Experience, Perceived Usefulness, and Support Needs"
+      ],
+      "citation_language": [
+        "en"
+      ],
+      "citation_date": [
+        "2026/07/21"
+      ],
+      "citation_volume": [],
+      "citation_issue": [
+        "1"
+      ],
+      "citation_doi": [
+        "10.3280/exioa1-2026oa23220"
+      ],
+      "citation_abstract_html_url": [
+        "https://journals.francoangeli.it/index.php/exioa/article/view/23220"
+      ],
+      "citation_keywords": [
+        "Self-assessment",
+        "Higher education",
+        "Metacognition",
+        "Student autonomy",
+        "Formative assessment"
+      ],
+      "citation_pdf_url": [
+        "https://journals.francoangeli.it/index.php/exioa/article/download/23220/4348"
+      ],
+      "citation_reference_count": 24,
+      "DC.Date.created": [
+        "2026-07-21"
+      ],
+      "DC.Date.dateSubmitted": [
+        "2026-07-06"
+      ],
+      "DC.Date.issued": [
+        "2026-07-21"
+      ],
+      "DC.Date.modified": [
+        "2026-07-21"
+      ],
+      "DC.Description_count": 2,
+      "DC.Format": [
+        "application/pdf"
+      ],
+      "DC.Identifier": [
+        "23220"
+      ],
+      "DC.Identifier.DOI": [
+        "10.3280/exioa1-2026oa23220"
+      ],
+      "DC.Identifier.URI": [
+        "https://journals.francoangeli.it/index.php/exioa/article/view/23220"
+      ],
+      "DC.Language": [
+        "en"
+      ],
+      "DC.Rights": [
+        "Copyright (c) 2026 Excellence and Innovation in Learning and Teaching - Open Access",
+        ""
+      ],
+      "DC.Source": [
+        "Excellence and Innovation in Learning and Teaching - Open Access"
+      ],
+      "DC.Source.ISSN": [
+        "2499-507X"
+      ],
+      "DC.Source.Volume": [],
+      "DC.Source.Issue": [
+        "1"
+      ],
+      "DC.Subject_count": 5,
+      "DC.Title": [
+        "Self-Assessment in Higher Education: Students’ Experience, Perceived Usefulness, and Support Needs"
+      ],
+      "DC.Title.Alternative": [
+        "Self-Assessment in Higher Education: Students’ Experience, Perceived Usefulness, and Support Needs"
+      ],
+      "DC.Type": [
+        "Text.Serial.Journal"
+      ],
+      "DC.Type.articleType": [
+        "Esperienze e pratiche"
+      ]
+    },
+    "creator_raw": {
+      "citation_author": [
+        "Marta Salvucci"
+      ],
+      "citation_author_institution": [
+        "University of Urbino, Italy"
+      ],
+      "citation_author_orcid": [],
+      "DC.Creator.PersonalName": [
+        "Marta Salvucci"
+      ]
+    },
+    "description_raw": {
+      "DC.Description": [
+        {
+          "content": "This study explores the role of self-assessment in higher education, with particular attention to its pedagogical value and students’ perceptions within the university context. Grounded in the post-Bologna Process reforms, self-assessment is conceptualized as a formative and metacognitive practice that fosters learners’ awareness, autonomy, and responsibility in their learning processes. It is framed not merely as a technical procedure but as a complex educational competence involving cognitive, reflective, and identity-related dimensions. The research adopts a descriptive quantitative approach based on a survey combining dichotomous and Likert-type items administered at the University of Urbino during the 2024-2025 academic year. A total of 1,030 student responses were analyzed through descriptive statistics focusing on three dimensions: prior experience with self-assessment, perceived usefulness, and the need for supporting tools. Results show moderate and uneven levels of experience across age groups, without significant developmental patterns. In contrast, perceptions of usefulness are consistently high, exceeding 80% in all groups, alongside a strong demand for structured guidance tools. Findings highlight a misalignment between limited exposure to self-assessment practices and students’ strong recognition of their educational value. This pattern suggests that self-assessment is still not systematically integrated into university teaching, despite being widely perceived as beneficial. The study concludes that greater institutional integration of self-assessment, supported by clear criteria, teacher mediation, and structured tools, is essential to enhance student engagement, metacognitive development, and lifelong learning competencies.",
+          "attrs": {
+            "name": "DC.Description",
+            "xml:lang": "en",
+            "content": "This study explores the role of self-assessment in higher education, with particular attention to its pedagogical value and students’ perceptions within the university context. Grounded in the post-Bologna Process reforms, self-assessment is conceptualized as a formative and metacognitive practice that fosters learners’ awareness, autonomy, and responsibility in their learning processes. It is framed not merely as a technical procedure but as a complex educational competence involving cognitive, reflective, and identity-related dimensions.\nThe research adopts a descriptive quantitative approach based on a survey combining dichotomous and Likert-type items administered at the University of Urbino during the 2024-2025 academic year. A total of 1,030 student responses were analyzed through descriptive statistics focusing on three dimensions: prior experience with self-assessment, perceived usefulness, and the need for supporting tools. Results show moderate and uneven levels of experience across age groups, without significant developmental patterns. In contrast, perceptions of usefulness are consistently high, exceeding 80% in all groups, alongside a strong demand for structured guidance tools.\nFindings highlight a misalignment between limited exposure to self-assessment practices and students’ strong recognition of their educational value. This pattern suggests that self-assessment is still not systematically integrated into university teaching, despite being widely perceived as beneficial. The study concludes that greater institutional integration of self-assessment, supported by clear criteria, teacher mediation, and structured tools, is essential to enhance student engagement, metacognitive development, and lifelong learning competencies."
+          }
+        },
+        {
+          "content": "This study explores the role of self-assessment in higher education, with particular attention to its pedagogical value and students’ perceptions within the university context. Grounded in the post-Bologna Process reforms, self-assessment is conceptualized as a formative and metacognitive practice that fosters learners’ awareness, autonomy, and responsibility in their learning processes. It is framed not merely as a technical procedure but as a complex educational competence involving cognitive, reflective, and identity-related dimensions. The research adopts a descriptive quantitative approach based on a survey combining dichotomous and Likert-type items administered at the University of Urbino during the 2024-2025 academic year. A total of 1,030 student responses were analyzed through descriptive statistics focusing on three dimensions: prior experience with self-assessment, perceived usefulness, and the need for supporting tools. Results show moderate and uneven levels of experience across age groups, without significant developmental patterns. In contrast, perceptions of usefulness are consistently high, exceeding 80% in all groups, alongside a strong demand for structured guidance tools. Findings highlight a misalignment between limited exposure to self-assessment practices and students’ strong recognition of their educational value. This pattern suggests that self-assessment is still not systematically integrated into university teaching, despite being widely perceived as beneficial. The study concludes that greater institutional integration of self-assessment, supported by clear criteria, teacher mediation, and structured tools, is essential to enhance student engagement, metacognitive development, and lifelong learning competencies.",
+          "attrs": {
+            "name": "DC.Description",
+            "xml:lang": "it",
+            "content": "This study explores the role of self-assessment in higher education, with particular attention to its pedagogical value and students’ perceptions within the university context. Grounded in the post-Bologna Process reforms, self-assessment is conceptualized as a formative and metacognitive practice that fosters learners’ awareness, autonomy, and responsibility in their learning processes. It is framed not merely as a technical procedure but as a complex educational competence involving cognitive, reflective, and identity-related dimensions.\nThe research adopts a descriptive quantitative approach based on a survey combining dichotomous and Likert-type items administered at the University of Urbino during the 2024-2025 academic year. A total of 1,030 student responses were analyzed through descriptive statistics focusing on three dimensions: prior experience with self-assessment, perceived usefulness, and the need for supporting tools. Results show moderate and uneven levels of experience across age groups, without significant developmental patterns. In contrast, perceptions of usefulness are consistently high, exceeding 80% in all groups, alongside a strong demand for structured guidance tools.\nFindings highlight a misalignment between limited exposure to self-assessment practices and students’ strong recognition of their educational value. This pattern suggests that self-assessment is still not systematically integrated into university teaching, despite being widely perceived as beneficial. The study concludes that greater institutional integration of self-assessment, supported by clear criteria, teacher mediation, and structured tools, is essential to enhance student engagement, metacognitive development, and lifelong learning competencies."
+          }
+        }
+      ],
+      "citation_abstract": null
+    },
+    "subject_raw": {
+      "citation_keywords": [
+        {
+          "content": "Self-assessment",
+          "attrs": {
+            "name": "citation_keywords",
+            "xml:lang": "it",
+            "content": "Self-assessment"
+          }
+        },
+        {
+          "content": "Higher education",
+          "attrs": {
+            "name": "citation_keywords",
+            "xml:lang": "it",
+            "content": "Higher education"
+          }
+        },
+        {
+          "content": "Metacognition",
+          "attrs": {
+            "name": "citation_keywords",
+            "xml:lang": "it",
+            "content": "Metacognition"
+          }
+        },
+        {
+          "content": "Student autonomy",
+          "attrs": {
+            "name": "citation_keywords",
+            "xml:lang": "it",
+            "content": "Student autonomy"
+          }
+        },
+        {
+          "content": "Formative assessment",
+          "attrs": {
+            "name": "citation_keywords",
+            "xml:lang": "it",
+            "content": "Formative assessment"
+          }
+        }
+      ],
+      "DC.Subject": []
+    },
+    "file_raw": {
+      "items": [
+        {
+          "url": "https://journals.francoangeli.it/index.php/exioa/article/download/23220/4348",
+          "mimeType": "application/pdf",
+          "accessRightsURI": "http://purl.org/coar/access_right/c_abf2",
+          "objectType": "fulltext",
+          "source": "meta:citation_pdf_url"
+        }
+      ],
+      "raw_pdf_url": "https://journals.francoangeli.it/index.php/exioa/article/download/23220/4348",
+      "raw_dom_pdf_url": "https://journals.francoangeli.it/index.php/exioa/article/view/23220/4348",
+      "viewer_url": "https://journals.francoangeli.it/index.php/exioa/article/view/23220/4348",
+      "effective_download_url": "https://journals.francoangeli.it/index.php/exioa/article/download/23220/4348",
+      "raw_dc_format": "application/pdf",
+      "effective_source": "meta:citation_pdf_url"
+    },
+    "pdf_editorial_dates": {
+      "submitted_pdf": null,
+      "accepted_pdf": null,
+      "copyright_holder_pdf": "FrancoAngeli",
+      "copyright_year_pdf": null,
+      "license_url_pdf": "http://creativecommons.org",
+      "embedded_metadata": {
+        "title": null,
+        "author": null,
+        "subject": null,
+        "creator": "Adobe InDesign CS6 (Macintosh)",
+        "producer": "Adobe PDF Library 10.0.1",
+        "keywords": null,
+        "creation_date": "2026-07-21",
+        "mod_date": "2026-07-21"
+      },
+      "front_text_excerpt": "Esperienze e pratiche Excellence and Innovation in Learning and Teaching (ISSNe 2499-507X), 2026, 1 Doi: 10.3280/exioa1-2026oa23220 Self-Assessment in Higher Education: Students’ Experience, Perceived Usefulness, and Support Needs Marta Salvucci * Abstract This study explores the role of self-a ssessment in higher education, with particular attention to its pedagogical value and students’ perceptions within the university context. Grounded in the post-Bologna Process reforms, self- assessment is conceptuali zed as a formative and metacognitive practice that fosters learners’ awareness, autonomy, and responsibility in their learning processes. It is framed not merely as a technical procedure but as a complex educational competence involving cognitiv e, reflective, and identity-related dimensions. The research adopts a descriptive quantitative approach based on a survey combining dichotomous and Likert-type items administered at the University of Urbino during the 2024-2025 academic year. A total of 1,030 student responses were analyzed through de scriptive statistics focusing on three dimensions: prior experience with self-assessment, perceived usefulness, and the need for supporting tools. Results show moderate and uneven levels of experience across age groups, without significant developmental patterns. In contrast, perceptions of usefulness are consistently high, exceeding 80% in all groups, alongside a strong demand for structured guidance tools. Findings highlight a misalignment between limited exposure to self-assessment practices and students’ strong recognition of their educational value. This pattern suggests that self-assessment is s till not systematically integrated into university teaching, despite being widely perceived as beneficial. The study concludes that greater institutional integration of self-assessment, supported by clear criteria, teacher mediation, and structured tools, is essential to enhance student engagement, metacognitive de velopment, and lifelong learning competencies. * University of Urbino, Italy. E-mail: marta.salvucci@uniurb.it. Copyright © FrancoAngeli This work is released under Creative Commons Attribution - Non-Commercial – No Derivatives License. For terms and conditions of usage please see: http://creativecommons.org",
+      "source": "C:\\dev\\SCRAPER\\EILT_2026_acquisizione\\tentativi\\23220\\20261207_192557_9829d38a\\output\\2499-507X\\23220\\2499-507X_23220.pdf",
+      "error": null
+    },
+    "page_rights": {
+      "copyright_holder_page": "Excellence and Innovation in Learning and Teaching - Open Access",
+      "copyright_year_page": 2026,
+      "raw_dc_rights": [
+        "Copyright (c) 2026 Excellence and Innovation in Learning and Teaching - Open Access"
+      ]
+    },
+    "resolution_log": {
+      "title": {
+        "field": "title",
+        "page_value": "Self-Assessment in Higher Education: Students’ Experience, Perceived Usefulness, and Support Needs",
+        "pdf_value": null,
+        "chosen_value": "Self-Assessment in Higher Education: Students’ Experience, Perceived Usefulness, and Support Needs",
+        "chosen_source": "page",
+        "discrepancy": true,
+        "ai_reason": "PDF non offre un valore utilizzabile.",
+        "confidence": 0.95,
+        "controversial": false
+      },
+      "submitted": {
+        "field": "submitted_date",
+        "page_value": "2026-07-06",
+        "pdf_value": null,
+        "chosen_value": "2026-07-06",
+        "chosen_source": "page",
+        "discrepancy": true,
+        "ai_reason": "PDF non offre un valore utilizzabile.",
+        "confidence": 0.95,
+        "controversial": false
+      },
+      "accepted": {
+        "field": "accepted_date",
+        "page_value": null,
+        "pdf_value": null,
+        "chosen_value": null,
+        "chosen_source": "none",
+        "discrepancy": false,
+        "ai_reason": "Valore assente in entrambe le fonti.",
+        "confidence": 1.0,
+        "controversial": false
+      },
+      "copyright_holder": {
+        "field": "copyright_holder",
+        "page_value": "Excellence and Innovation in Learning and Teaching - Open Access",
+        "pdf_value": "FrancoAngeli",
+        "chosen_value": "FrancoAngeli",
+        "chosen_source": "pdf",
+        "discrepancy": true,
+        "ai_reason": "Il copyright dichiarato in prima pagina PDF è normalmente più affidabile della landing page; valori tipo autori sono sospetti.",
+        "confidence": 0.97,
+        "controversial": false
+      },
+      "copyright_year": {
+        "field": "copyright_year",
+        "page_value": "2026",
+        "pdf_value": null,
+        "chosen_value": "2026",
+        "chosen_source": "page",
+        "discrepancy": true,
+        "ai_reason": "PDF non offre un valore utilizzabile.",
+        "confidence": 0.95,
+        "controversial": false
+      },
+      "license_url": {
+        "field": "license_url",
+        "page_value": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+        "pdf_value": "http://creativecommons.org",
+        "chosen_value": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+        "chosen_source": "page",
+        "discrepancy": true,
+        "ai_reason": "L'URL di licenza della landing page è in genere più pulito; il PDF aiuta solo se la pagina è vuota.",
+        "confidence": 0.9,
+        "controversial": false
+      }
+    },
+    "pdf_ai_resolution": null,
+    "raw_dc_rights": [
+      "Copyright (c) 2026 Excellence and Innovation in Learning and Teaching - Open Access"
+    ],
+    "tdm_notice": "FrancoAngeli - All rights for Text and Data Mining (TDM), AI training, and all similar technologies are reserved.",
+    "dc_context": {
+      "dc_type": "Text.Serial.Journal",
+      "dc_article_type": "Esperienze e pratiche",
+      "meta_generator": "Open Journal Systems 3.3.0.16"
+    },
+    "html_title": "Self-Assessment in Higher Education: Students’ Experience, Perceived Usefulness, and Support Needs | Excellence and Innovation in Learning and Teaching - Open Access",
+    "warnings": [],
+    "warning_objects": [],
+    "ai_diagnostics": null,
+    "transport": {
+      "requested_url": "https://journals.francoangeli.it/index.php/exioa/article/view/23220",
+      "final_url": "https://journals.francoangeli.it/index.php/exioa/article/view/23220",
+      "http_status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "last_modified_header": null,
+      "etag_header": null,
+      "retrieved_at_utc": "2026-12-07T18:25:57Z"
+    },
+    "schema_profile_name": "OpenAIRE Guidelines for Literature Repository Managers v4.0.0",
+    "internal_schema_title": "SEA OJS/OpenAIRE extractor output profile v2.0",
+    "locale_sweep": {
+      "enabled": true,
+      "generated_at_utc": "2026-12-07T18:25:58Z",
+      "variants": [
+        {
+          "locale": "en_US",
+          "lang": "en",
+          "status": "ok",
+          "set_locale_url": "https://journals.francoangeli.it/index.php/exioa/user/setLocale/en_US?source=%2Findex.php%2Fexioa%2Farticle%2Fview%2F23220",
+          "final_url": "https://journals.francoangeli.it/index.php/exioa/article/view/23220",
+          "added_titles": 0,
+          "added_descriptions": 0,
+          "added_subjects": 5,
+          "raw_counts": {
+            "title_variants": 1,
+            "descriptions": 1,
+            "subjects": 5
+          }
+        },
+        {
+          "locale": "it_IT",
+          "lang": "it",
+          "status": "ok",
+          "set_locale_url": "https://journals.francoangeli.it/index.php/exioa/user/setLocale/it_IT?source=%2Findex.php%2Fexioa%2Farticle%2Fview%2F23220",
+          "final_url": "https://journals.francoangeli.it/index.php/exioa/article/view/23220",
+          "added_titles": 1,
+          "added_descriptions": 1,
+          "added_subjects": 0,
+          "raw_counts": {
+            "title_variants": 1,
+            "descriptions": 1,
+            "subjects": 5
+          }
+        }
+      ],
+      "policy": "Localized OJS pages are harvested through /user/setLocale links. Literal fields from localized pages are added as candidates for titles, descriptions, and subjects; hard bibliographic fields are not overwritten by locale sweep."
+    },
+    "pdf_compare_temp_path": "C:\\dev\\SCRAPER\\EILT_2026_acquisizione\\tentativi\\23220\\20261207_192557_9829d38a\\temp\\2499-507X\\23220\\2499-507X_23220.pdf_compare.json",
+    "pdf_first_page_merge": {
+      "generated_at_utc": "2026-12-07T18:25:59Z",
+      "source_pdf_path": "C:\\dev\\SCRAPER\\EILT_2026_acquisizione\\tentativi\\23220\\20261207_192557_9829d38a\\output\\2499-507X\\23220\\2499-507X_23220.pdf",
+      "mode": "rule_based_pdf_merge",
+      "page_candidates": {
+        "title": "Self-Assessment in Higher Education: Students’ Experience, Perceived Usefulness, and Support Needs",
+        "submitted_date": "2026-07-06",
+        "accepted_date": null,
+        "copyright_holder": "Excellence and Innovation in Learning and Teaching - Open Access",
+        "copyright_year": "2026",
+        "license_url": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+        "publisher": "FrancoAngeli.it",
+        "journal_title": "Excellence and Innovation in Learning and Teaching - Open Access",
+        "resource_language": "en",
+        "creator_names": [
+          "Marta Salvucci"
+        ]
+      },
+      "pdf_first_page": {
+        "pdf_path": "C:\\dev\\SCRAPER\\EILT_2026_acquisizione\\tentativi\\23220\\20261207_192557_9829d38a\\output\\2499-507X\\23220\\2499-507X_23220.pdf",
+        "generated_at_utc": "2026-12-07T18:25:59Z",
+        "reader_available": true,
+        "embedded_metadata": {
+          "title": null,
+          "author": null,
+          "subject": null,
+          "creator": "Adobe InDesign CS6 (Macintosh)",
+          "producer": "Adobe PDF Library 10.0.1",
+          "keywords": null,
+          "creation_date": "2026-07-21",
+          "mod_date": "2026-07-21"
+        },
+        "front_text_excerpt": "Esperienze e pratiche Excellence and Innovation in Learning and Teaching (ISSNe 2499-507X), 2026, 1 Doi: 10.3280/exioa1-2026oa23220 Self-Assessment in Higher Education: Students’ Experience, Perceived Usefulness, and Support Needs Marta Salvucci * Abstract This study explores the role of self-a ssessment in higher education, with particular attention to its pedagogical value and students’ perceptions within the university context. Grounded in the post-Bologna Process reforms, self- assessment is conceptuali zed as a formative and metacognitive practice that fosters learners’ awareness, autonomy, and responsibility in their learning processes. It is framed not merely as a technical procedure but as a complex educational competence involving cognitiv e, reflective, and identity-related dimensions. The research adopts a descriptive quantitative approach based on a survey combining dichotomous and Likert-type items administered at the University of Urbino during the 2024-2025 academic year. A total of 1,030 student responses were analyzed through de scriptive statistics focusing on three dimensions: prior experience with self-assessment, perceived usefulness, and the need for supporting tools. Results show moderate and uneven levels of experience across age groups, without significant developmental patterns. In contrast, perceptions of usefulness are consistently high, exceeding 80% in all groups, alongside a strong demand for structured guidance tools. Findings highlight a misalignment between limited exposure to self-assessment practices and students’ strong recognition of their educational value. This pattern suggests that self-assessment is s till not systematically integrated into university teaching, despite being widely perceived as beneficial. The study concludes that greater institutional integration of self-assessment, supported by clear criteria, teacher mediation, and structured tools, is essential to enhance student engagement, metacognitive de velopment, and lifelong learning competencies. * University of Urbino, Italy. E-mail: marta.salvucci@uniurb.it. Copyright © FrancoAngeli This work is released under Creative Commons Attribution - Non-Commercial – No Derivatives License. For terms and conditions of usage please see: http://creativecommons.org",
+        "body_language_sample_page": 3,
+        "body_text_excerpt": "99 When appropriately implemented, student self-assessment extends beyond a merely procedural assessment function; it significantly enhances the learning process by fostering deeper cognitive and metacognitive engagement. By encouraging learners to become more aware of their own thinking, it naturally strengthens their ability to monitor an d regulate their own progress (Zohar, 2004). This shift often leads to a greater sense of autonomy and ownership, as students begin to feel a genuine responsibility for their learning outcomes (Asadoorian & Batty, 2005), which in turn fuels higher motivation and a much clearer orientation toward their goals (Liang, 2006). Beyond enhancing motivation, self-assessment enables students to identify specific gaps in their understanding. Once these gaps are identified, they can take targeted corrective actions that make their overall learning strategies far more effective (Liang, 2006). This constant loop of reflection stimulates a deeper connection with the course content, pushing students toward the kind of higher-order thinking and meaningful engagement that defines deeper forms of academic engagement and higher-order th inking (Teh, 2006). Ultimately, this benefit extends to the instructors as well; it provides them with a deeper insight into students’ learning needs (Blanche, 1988), creating a more holistic educational environment that has the po tential to raise academic achievement across age groups (Harris, 1997). One of the central debates in the literature concerns the tension between the Paradigm of Accuracy (Harris, 1997 ) and the Paradigm of Authenticity (Nieminen & Boud, 2024). The Paradigm of Accuracy, which is deeply rooted in psychological traditions, focuses primarily on how reliable a student's judgment is by measuring the correlation between thei r grades and those of their teachers (Boud & Falchikov, 1989). This perspec tive is often preoccupied with the \"accuracy trap,\" particularly the Dunning-Kruger Effect, where evidence suggests that lower-performing students tend to overestimate their own competence, while cultural norms of modesty might lead others to under-rate their performance (Asadoorian & Batty, 2005). On the other hand, the Paradigm of Authenticity challenges this focus on numerical precision, arguing that forced self-assessment can often feel mechanical or like simply “jumping through hoops.” Instead, it proposes Ontological Authenticity as the core metric: the idea that self-assessment should help students understand “who they are becoming” as professionals rather than just what they know (N ieminen & Boud, 2024). In this sense, it becomes an eminently metacognitive activity, it concerns the student's ability to “step back” from themselves to obj ectify and reflect on their own lived experience (Mariani, 2013). Copyright © FrancoAngeli This work is released under Creative Commons Attribution - Non-Commercial – No Derivatives License. For terms and conditions of usage please see: http://creativecommons.org",
+        "body_language_guess": "en",
+        "regex_candidates": {
+          "title": null,
+          "submitted_date": null,
+          "accepted_date": null,
+          "copyright_holder": "FrancoAngeli",
+          "copyright_year": null,
+          "license_url": "http://creativecommons.org"
+        },
+        "error": null
+      },
+      "pdf_fields": {
+        "title": {
+          "value": null,
+          "confidence": 0.0,
+          "evidence": null,
+          "well_formed": false,
+          "use_allowed": false
+        },
+        "submitted_date": {
+          "value": null,
+          "confidence": 0.0,
+          "evidence": null
+        },
+        "accepted_date": {
+          "value": null,
+          "confidence": 0.0,
+          "evidence": null
+        },
+        "copyright_holder": {
+          "value": "FrancoAngeli",
+          "confidence": 0.97,
+          "evidence": null
+        },
+        "copyright_year": {
+          "value": null,
+          "confidence": 0.0,
+          "evidence": null
+        },
+        "license_url": {
+          "value": "http://creativecommons.org",
+          "confidence": 0.9,
+          "evidence": null
+        }
+      },
+      "comparisons": {
+        "title": {
+          "page_value": "Self-Assessment in Higher Education: Students’ Experience, Perceived Usefulness, and Support Needs",
+          "pdf_value": null,
+          "preferred_source": "page",
+          "chosen_value": "Self-Assessment in Higher Education: Students’ Experience, Perceived Usefulness, and Support Needs",
+          "confidence": 0.95,
+          "controversial": false,
+          "reason": "PDF non offre un valore utilizzabile."
+        },
+        "submitted_date": {
+          "page_value": "2026-07-06",
+          "pdf_value": null,
+          "preferred_source": "page",
+          "chosen_value": "2026-07-06",
+          "confidence": 0.95,
+          "controversial": false,
+          "reason": "PDF non offre un valore utilizzabile."
+        },
+        "accepted_date": {
+          "page_value": null,
+          "pdf_value": null,
+          "preferred_source": "none",
+          "chosen_value": null,
+          "confidence": 1.0,
+          "controversial": false,
+          "reason": "Valore assente in entrambe le fonti."
+        },
+        "copyright_holder": {
+          "page_value": "Excellence and Innovation in Learning and Teaching - Open Access",
+          "pdf_value": "FrancoAngeli",
+          "preferred_source": "pdf",
+          "chosen_value": "FrancoAngeli",
+          "confidence": 0.97,
+          "controversial": false,
+          "reason": "Il copyright dichiarato in prima pagina PDF è normalmente più affidabile della landing page; valori tipo autori sono sospetti."
+        },
+        "copyright_year": {
+          "page_value": "2026",
+          "pdf_value": null,
+          "preferred_source": "page",
+          "chosen_value": "2026",
+          "confidence": 0.95,
+          "controversial": false,
+          "reason": "PDF non offre un valore utilizzabile."
+        },
+        "license_url": {
+          "page_value": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+          "pdf_value": "http://creativecommons.org",
+          "preferred_source": "page",
+          "chosen_value": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+          "confidence": 0.9,
+          "controversial": false,
+          "reason": "L'URL di licenza della landing page è in genere più pulito; il PDF aiuta solo se la pagina è vuota."
+        }
+      },
+      "ai_raw": null
+    },
+    "conflict_log_temp_path": "C:\\dev\\SCRAPER\\EILT_2026_acquisizione\\tentativi\\23220\\20261207_192557_9829d38a\\temp\\2499-507X\\23220\\2499-507X_23220.conflicts.json",
+    "locale_quality": {
+      "canonical_language_hint": {
+        "value": "en",
+        "source": "pdf:body_language_guess",
+        "hints": {
+          "pdf_body_language": "en",
+          "article_language": "en",
+          "internal_resource_language": "en",
+          "description_language_guess": "en"
+        }
+      },
+      "resource_language_normalisation": {
+        "original_article_language": "en",
+        "original_internal_language": "en",
+        "chosen_language": "en",
+        "chosen_source": "pdf:body_language_guess",
+        "note": "Resource language normalised after comparing metadata, literal content, and PDF/body-language hints."
+      },
+      "false_multilingual_literals_removed": {
+        "title_variants": [
+          {
+            "field": "title_variants",
+            "reason": "exact_duplicate_cross_language",
+            "dropped_lang": "it",
+            "kept_lang": "en",
+            "value_preview": "Self-Assessment in Higher Education: Students’ Experience, Perceived Usefulness, and Support Needs",
+            "dropped_source": "locale:it_IT:meta:citation_title",
+            "kept_source": "meta:citation_title"
+          }
+        ],
+        "descriptions": [
+          {
+            "field": "descriptions",
+            "reason": "exact_duplicate_cross_language",
+            "dropped_lang": "it",
+            "kept_lang": "en",
+            "value_preview": "This study explores the role of self-assessment in higher education, with particular attention to its pedagogical value and students’ perceptions within the uni",
+            "dropped_source": "locale:it_IT:meta:DC.Description",
+            "kept_source": "meta:DC.Description"
+          }
+        ],
+        "subjects": [
+          {
+            "field": "subjects",
+            "reason": "identical_keyword_set_cross_language",
+            "dropped_lang": "it",
+            "kept_lang": "en",
+            "values": [
+              "Self-assessment",
+              "Higher education",
+              "Metacognition",
+              "Student autonomy",
+              "Formative assessment"
+            ]
+          }
+        ]
+      }
+    }
+  }
+}
